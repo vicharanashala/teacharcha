@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4297
+   "count": 4300
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -94,6 +94,20 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
+  },
+  {
+   "title": "Promoting Entrepreneurship for Making Aatam Nirbhar Bharat",
+   "organiser": "NITTTR Chandigarh",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2026-11-07",
+   "end": "2026-12-11",
+   "brochure": "",
+   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
+   "apply_note": "Apply on the NITTTR Chandigarh site",
+   "source": "NITTTR Chandigarh",
+   "running": true,
+   "theme": "Social sciences, commerce and law"
   },
   {
    "title": "52nd Faculty Inductiojn Programme",
@@ -862,7 +876,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Research methods and writing"
   },
   {
@@ -876,7 +890,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "New teacher induction"
   },
   {
@@ -890,7 +904,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Teaching, curriculum and NEP"
   },
   {
@@ -904,7 +918,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "New teacher induction"
   },
   {
@@ -918,7 +932,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -932,7 +946,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
@@ -946,7 +960,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -960,7 +974,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -974,7 +988,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Research methods and writing"
   },
   {
@@ -988,7 +1002,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1002,7 +1016,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1016,7 +1030,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Research methods and writing"
   },
   {
@@ -1030,7 +1044,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Environment and sustainability"
   },
   {
@@ -1044,7 +1058,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -1058,7 +1072,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1072,7 +1086,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1086,7 +1100,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
@@ -1100,7 +1114,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
@@ -1114,7 +1128,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Leadership and administration"
   },
   {
@@ -1286,7 +1300,7 @@
    "theme": "AI, data and digital"
   },
   {
-   "title": "Gender Sensitization (Online)",
+   "title": "1-Week Short Term Course on Gender Sensitization (Online)",
    "organiser": "University of Mysore",
    "type": "Short Term Programme / FDP",
    "mode": "Online",
@@ -1410,20 +1424,6 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Wellbeing, health and yoga"
-  },
-  {
-   "title": "Multilingualism in the IKS Framework",
-   "organiser": "Pt. Ravishankar Shukla University",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-02",
-   "end": "2026-12-17",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Indian Knowledge Systems"
   },
   {
    "title": "INTERDISCIPLINARY REFRESHER COURSE IN CHALLENGES IN SUSTAINING THE ENVIRONMENTAL ECOSYSTEM IN A CHANGING CLIMATE",
@@ -1614,7 +1614,7 @@
    "mode": "Online",
    "start": "2026-12-07",
    "end": "2026-12-19",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261012161333.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1642,7 +1642,7 @@
    "mode": "Physical",
    "start": "2026-12-07",
    "end": "2026-12-12",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261119232947.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261130124517.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1732,20 +1732,6 @@
    "source": "NITTTR Chandigarh",
    "running": false,
    "theme": "AI, data and digital"
-  },
-  {
-   "title": "Promoting Entrepreneurship for Making Aatam Nirbhar Bharat",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": false,
-   "theme": "Social sciences, commerce and law"
   },
   {
    "title": "Hybrid Machining Processes",
@@ -2056,20 +2042,6 @@
    "theme": "Social sciences, commerce and law"
   },
   {
-   "title": "Refresher Course in Education",
-   "organiser": "University of Jammu",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-08",
-   "end": "2026-12-21",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Teaching, curriculum and NEP"
-  },
-  {
    "title": "Refresher Course in Commerce, Management, Economics & Tourism",
    "organiser": "University of Kashmir",
    "type": "Refresher Course",
@@ -2180,6 +2152,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Multidisciplinary and general"
+  },
+  {
+   "title": "Multilingualism in the IKS Framework",
+   "organiser": "Pt. Ravishankar Shukla University",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2026-12-10",
+   "end": "2026-12-23",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Indian Knowledge Systems"
   },
   {
    "title": "Online Refresher Course in Environment Studies (IDC) (10.12.2026 to 23.12.2026)",
@@ -2398,7 +2384,7 @@
    "mode": "Online",
    "start": "2026-12-14",
    "end": "2027-01-12",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261125171029.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261130141320.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2558,6 +2544,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Wellbeing, health and yoga"
+  },
+  {
+   "title": "Refresher Course in Education",
+   "organiser": "University of Jammu",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2026-12-15",
+   "end": "2026-12-29",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261130122258.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Teaching, curriculum and NEP"
   },
   {
    "title": "Yoga and Wellness (Offline)",
@@ -2754,6 +2754,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "AI, data and digital"
+  },
+  {
+   "title": "Research Methodology",
+   "organiser": "Indian Institute of Teacher Education (IITE), Gandhinagar",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2026-12-19",
+   "end": "2027-01-23",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Research methods and writing"
   },
   {
    "title": "Faculty Induction Program -14",
