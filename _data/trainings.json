@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4304
+   "count": 4307
   },
   "NITTTR Chandigarh": {
    "ok": true,
-   "count": 49
+   "count": 50
   }
  },
  "programmes": [
@@ -348,20 +348,6 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "Frontiers in Physical Science",
-   "organiser": "Hansraj College, New Delhi",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-11-27",
-   "end": "2026-12-03",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
-  },
-  {
    "title": "Faculty Induction Programme",
    "organiser": "Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram",
    "type": "Faculty Induction Programme",
@@ -388,20 +374,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Social sciences, commerce and law"
-  },
-  {
-   "title": "Mind-Body Wellness: “A Multidisciplinary Approach through Physical Education and Yoga” (off-line)",
-   "organiser": "Punjabi University",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-11-27",
-   "end": "2026-12-03",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260417162338.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Wellbeing, health and yoga"
   },
   {
    "title": "RC in Teaching Young Adults (All disciplines)",
@@ -1030,7 +1002,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Environment and sustainability"
   },
   {
@@ -1044,7 +1016,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Research methods and writing"
   },
   {
@@ -1058,7 +1030,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Teaching, curriculum and NEP"
   },
   {
@@ -1072,7 +1044,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -1482,20 +1454,6 @@
    "theme": "AI, data and digital"
   },
   {
-   "title": "GURU-DAKSHTA Faculty Induction Programme",
-   "organiser": "University of Rajasthan",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2026-12-07",
-   "end": "2027-01-02",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "New teacher induction"
-  },
-  {
    "title": "Rishi Intelligence to Artificial Intelligence",
    "organiser": "Centre for Professional Development in Higher Education (CPDHE), University of Delhi",
    "type": "Short Term Programme / FDP",
@@ -1838,7 +1796,7 @@
    "mode": "Physical",
    "start": "2026-12-14",
    "end": "2026-12-19",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261102115935.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261203101528.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2006,7 +1964,7 @@
    "mode": "Online",
    "start": "2026-12-15",
    "end": "2026-12-31",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261127161141.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261203161324.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2166,6 +2124,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Wellbeing, health and yoga"
+  },
+  {
+   "title": "Research Methodology & Publication Ethics",
+   "organiser": "Sri Venkateswara University, Tirupati",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2026-12-17",
+   "end": "2026-12-23",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Research methods and writing"
   },
   {
    "title": "Rethinking Teaching and Learning in the NEP 2020 Era",
@@ -2852,6 +2824,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "New teacher induction"
+  },
+  {
+   "title": "Frontiers in Physical and Chemical Science",
+   "organiser": "Hansraj College, New Delhi",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-01-05",
+   "end": "2027-01-11",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Sciences and engineering"
   },
   {
    "title": "Artificial Intelligence & Its Application in Engineering Domain",
@@ -4002,6 +3988,20 @@
    "theme": "New teacher induction"
   },
   {
+   "title": "Data-Driven Decision-Making and Business Analytics",
+   "organiser": "Berhampur University, Berhampur",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-02-01",
+   "end": "2027-02-06",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261203145906.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Multidisciplinary and general"
+  },
+  {
    "title": "Digital Pedagogy and E-Content development",
    "organiser": "Bhagat Phool Singh Mahila Vishwavidyalaya, Sonipat",
    "type": "Refresher Course",
@@ -4036,7 +4036,7 @@
    "mode": "Physical",
    "start": "2027-02-01",
    "end": "2027-02-06",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261125103506.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261203140524.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -4812,6 +4812,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Social sciences, commerce and law"
+  },
+  {
+   "title": "GURU-DAKSHTA Faculty Induction Programme",
+   "organiser": "University of Rajasthan",
+   "type": "Faculty Induction Programme",
+   "mode": "Physical",
+   "start": "2027-02-15",
+   "end": "2027-03-13",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
   },
   {
    "title": "Digital Linguistics & Literature(Linguistics,Language & Literature,Computational Linguistics,Computer Science,Information Technology)",
