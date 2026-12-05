@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4307
+   "count": 4311
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -514,132 +514,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Research methods and writing"
-  },
-  {
-   "title": "Smart and Secure Web Development: An AI Approach",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Hybrid",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "brochure": "https://fdp.nitttrchd.ac.in/fdp2025/Upload/2026-2027/HBCSE-2/HBCSE-2_HBCSE-2.pdf",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
-   "title": "Python for Data Science : A Project Based Approach",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Hybrid",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
-   "title": "Methods of Research and Publication Ethics",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "Research methods and writing"
-  },
-  {
-   "title": "Sustainable Development Goals and Natural Resource Management",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "brochure": "https://fdp.nitttrchd.ac.in/fdp2025/Upload/2026-2027/EE-4/EE-4_CouseContentsSTC.pdf",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "Environment and sustainability"
-  },
-  {
-   "title": "From Theory to Practice Microstrip Patch Antenna Design",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Hybrid",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "Sciences and engineering"
-  },
-  {
-   "title": "AI Tools for teaching learning and research",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
-   "title": "Certificate Programme on Video Production Techniques for Influencers Module III Editing for Impact Post Production Mastery",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
-   "title": "Role of Women in Herbal and Medicinal Plants Ayurveda and Wellness for all",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
-   "title": "Role of Women in Herbal and Medicinal Plants, Ayurveda and Wellness for all",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Hybrid",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
   },
   {
    "title": "Academic Leadership in Educational Institutions",
@@ -1222,7 +1096,7 @@
    "mode": "Online",
    "start": "2026-12-07",
    "end": "2026-12-11",
-   "brochure": "",
+   "brochure": "https://fdp.nitttrchd.ac.in/fdp2025/Upload/2026-2027/ICT-48/ICT-48_TimeTable_pdf.pdf",
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
@@ -2112,6 +1986,20 @@
    "theme": "AI, data and digital"
   },
   {
+   "title": "AI and Machine Learning for Sustainable Development: From Intelligent Systems to Real-World Applications",
+   "organiser": "Indian Institute of Technology Patna, Patna",
+   "type": "Short Term Programme / FDP",
+   "mode": "Hybrid",
+   "start": "2026-12-17",
+   "end": "2026-12-23",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "AI, data and digital"
+  },
+  {
    "title": "STP on Dealing with Mental Health issues in Higher Education Institutes (All disciplines)",
    "organiser": "Panjab University",
    "type": "Short Term Programme / FDP",
@@ -2292,6 +2180,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Languages, literature and arts"
+  },
+  {
+   "title": "Accreditation and Ranking",
+   "organiser": "Coimbatore Institute of Technology, Coimbatore",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2026-12-24",
+   "end": "2026-12-30",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261204165513.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Leadership and administration"
   },
   {
    "title": "Refresher Course in Commerce and Management",
@@ -2798,6 +2700,20 @@
    "theme": "AI, data and digital"
   },
   {
+   "title": "Emerging Frontiers in Biological Sciences: Innovations, Challenges and Opportunities",
+   "organiser": "Berhampur University, Berhampur",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2027-01-05",
+   "end": "2027-01-20",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261204160308.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Sciences and engineering"
+  },
+  {
    "title": "Short Term Programee in Education 4.0",
    "organiser": "Bharatidasan University",
    "type": "Short Term Programme / FDP",
@@ -3148,20 +3064,6 @@
    "theme": "Sciences and engineering"
   },
   {
-   "title": "Four-Week Faculty Induction Programme (FIP)",
-   "organiser": "Assam University, Silchar",
-   "type": "Faculty Induction Programme",
-   "mode": "Hybrid",
-   "start": "2027-01-11",
-   "end": "2027-02-03",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "New teacher induction"
-  },
-  {
    "title": "Institutional Leadership and ranking strategies",
    "organiser": "Bhagat Phool Singh Mahila Vishwavidyalaya, Sonipat",
    "type": "Refresher Course",
@@ -3207,7 +3109,7 @@
    "title": "Refresher Course on Biotechnology for Sustainable Development (ID)",
    "organiser": "Guru Ghasidas Vishwavidyalaya, Bilaspur",
    "type": "Refresher Course",
-   "mode": "Physical",
+   "mode": "Online",
    "start": "2027-01-11",
    "end": "2027-01-23",
    "brochure": "",
@@ -3482,6 +3384,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Teaching, curriculum and NEP"
+  },
+  {
+   "title": "हिंदी में रोजगार और नवाचार के अवसर",
+   "organiser": "Kendriya Hindi Sansthan",
+   "type": "Refresher Course",
+   "mode": "Hybrid",
+   "start": "2027-01-18",
+   "end": "2027-01-30",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261204142130.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Languages, literature and arts"
   },
   {
    "title": "Indian Knowledge System",
@@ -3862,6 +3778,20 @@
    "theme": "Environment and sustainability"
   },
   {
+   "title": "Four-Week Faculty Induction Programme (FIP)",
+   "organiser": "Assam University, Silchar",
+   "type": "Faculty Induction Programme",
+   "mode": "Hybrid",
+   "start": "2027-01-28",
+   "end": "2027-02-20",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
+  },
+  {
    "title": "Media & Communication Studies (Visual / Mass Communication, Electronic Media, Journalism",
    "organiser": "Bharatidasan University",
    "type": "Refresher Course",
@@ -4036,7 +3966,7 @@
    "mode": "Physical",
    "start": "2027-02-01",
    "end": "2027-02-06",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261203140524.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261205124609.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
