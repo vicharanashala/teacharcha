@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4311
+   "count": 4312
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -11,20 +11,6 @@
   }
  },
  "programmes": [
-  {
-   "title": "52nd Faculty Inductiojn Programme",
-   "organiser": "University of Jammu",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-11-09",
-   "end": "2026-12-05",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
   {
    "title": "17th Faculty Induction Programme",
    "organiser": "Mizoram University, Aizawl",
@@ -390,20 +376,6 @@
    "theme": "Teaching, curriculum and NEP"
   },
   {
-   "title": "Reaffirming the Recent Trends in Advanced Research Methodology with Special Reference to the Mandates of ANRF As Envisaged in NEP 2020",
-   "organiser": "Assam University, Silchar",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-11-30",
-   "end": "2026-12-05",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261012111318.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Research methods and writing"
-  },
-  {
    "title": "Faculty Induction Programme",
    "organiser": "Bangalore University",
    "type": "Faculty Induction Programme",
@@ -416,20 +388,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "NEP-2020 and Classroom Dynamics for Teachers of Higher Educational Institutions",
-   "organiser": "Central University of Rajasthan, Ajmer",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-11-30",
-   "end": "2026-12-05",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Teaching, curriculum and NEP"
   },
   {
    "title": "13th Faculty Induction Programme [Guru Dakshta(FIP)]",
@@ -486,48 +444,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "AI, data and digital"
-  },
-  {
-   "title": "Biomedical Microsystems: Design, Fabrication and Translational Applications",
-   "organiser": "Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-11-30",
-   "end": "2026-12-05",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
-  },
-  {
-   "title": "Theory and Application of Statistical Learning and Stochastic Processes",
-   "organiser": "Indian Institute of Technology Mandi",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-11-30",
-   "end": "2026-12-05",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Research methods and writing"
-  },
-  {
-   "title": "Academic Leadership in Educational Institutions",
-   "organiser": "University of Lucknow",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-11-30",
-   "end": "2026-12-05",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Leadership and administration"
   },
   {
    "title": "Faculty Induction Programme",
@@ -920,20 +836,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Social sciences, commerce and law"
-  },
-  {
-   "title": "6th Guru Dakshta (Faculty Induction Programme)",
-   "organiser": "Central University of Haryana",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2026-12-07",
-   "end": "2027-01-02",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "New teacher induction"
   },
   {
    "title": "Refresher Course in Life Sciences",
@@ -2140,6 +2042,20 @@
    "theme": "New teacher induction"
   },
   {
+   "title": "6th Guru Dakshta (Faculty Induction Programme)",
+   "organiser": "Central University of Haryana",
+   "type": "Faculty Induction Programme",
+   "mode": "Physical",
+   "start": "2026-12-21",
+   "end": "2027-01-18",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
+  },
+  {
    "title": "STP on AI-Enabled Quantitative and Qualitative Data Analysis in Social Science Research",
    "organiser": "Iswar Saran PG College, University of Allahabad, Prayagraj",
    "type": "Short Term Programme / FDP",
@@ -2706,7 +2622,7 @@
    "mode": "Online",
    "start": "2027-01-05",
    "end": "2027-01-20",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261204160308.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261205133854.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -3006,6 +2922,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Social sciences, commerce and law"
+  },
+  {
+   "title": "Reading Environment & Development Key Texts",
+   "organiser": "Indian Institute of Technology Hyderabad",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-01-08",
+   "end": "2027-01-10",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261205162212.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Environment and sustainability"
   },
   {
    "title": "Refresher Course in 'Artificial Intelligence in Tourism, Commerce and Management'",
