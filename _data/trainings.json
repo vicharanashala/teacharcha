@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
@@ -614,20 +614,6 @@
    "theme": "Social sciences, commerce and law"
   },
   {
-   "title": "English & Linguistics (ID)",
-   "organiser": "Bharathiar University",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-02",
-   "end": "2026-12-15",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260603131234.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Languages, literature and arts"
-  },
-  {
    "title": "Tamil",
    "organiser": "Bharathiar University",
    "type": "Refresher Course",
@@ -635,6 +621,20 @@
    "start": "2026-12-02",
    "end": "2026-12-15",
    "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260603160952.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": true,
+   "theme": "Languages, literature and arts"
+  },
+  {
+   "title": "English & Linguistics (ID)",
+   "organiser": "Bharathiar University",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2026-12-02",
+   "end": "2026-12-15",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260603131234.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -848,7 +848,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -862,7 +862,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Teaching, curriculum and NEP"
   },
   {
@@ -876,7 +876,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
@@ -890,7 +890,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -904,7 +904,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -918,7 +918,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -932,7 +932,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Research methods and writing"
   },
   {
@@ -946,7 +946,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Languages, literature and arts"
   },
   {
@@ -960,7 +960,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -974,7 +974,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "New teacher induction"
   },
   {
@@ -988,7 +988,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Wellbeing, health and yoga"
   },
   {
@@ -1002,7 +1002,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1016,7 +1016,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -1030,7 +1030,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -1044,7 +1044,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1058,7 +1058,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Leadership and administration"
   },
   {
@@ -1072,7 +1072,7 @@
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -1086,7 +1086,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Leadership and administration"
   },
   {
@@ -1100,7 +1100,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Wellbeing, health and yoga"
   },
   {
@@ -1114,7 +1114,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
@@ -1128,7 +1128,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Wellbeing, health and yoga"
   },
   {
@@ -1142,7 +1142,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
@@ -1156,7 +1156,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "New teacher induction"
   },
   {
@@ -1170,7 +1170,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -1184,7 +1184,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Teaching, curriculum and NEP"
   },
   {
@@ -1198,7 +1198,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1212,7 +1212,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Wellbeing, health and yoga"
   },
   {
@@ -1226,7 +1226,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -2297,7 +2297,7 @@
    "title": "Short Term Course on Sustainability, Climate Change and Green Practices",
    "organiser": "Guru Ghasidas Vishwavidyalaya, Bilaspur",
    "type": "Short Term Programme / FDP",
-   "mode": "Physical",
+   "mode": "Online",
    "start": "2027-01-04",
    "end": "2027-01-09",
    "brochure": "",
@@ -2510,7 +2510,7 @@
    "mode": "Physical",
    "start": "2027-01-04",
    "end": "2027-01-09",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261120125935.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261207131255.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
