@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4312
+   "count": 4313
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -178,20 +178,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Biological Sciences",
-   "organiser": "Sant Gadge Baba Amravati University",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-11-23",
-   "end": "2026-12-07",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
   },
   {
    "title": "Faculty Induction Programme - 15",
@@ -404,20 +390,6 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "STP-Use of AI in Teaching and Research in Higher Education (Residential)",
-   "organiser": "Goa University",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-11-30",
-   "end": "2026-12-07",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
    "title": "Refresher Course on Integration of Indian Knowledge System in Higher Education",
    "organiser": "Guru Ghasidas Vishwavidyalaya, Bilaspur",
    "type": "Refresher Course",
@@ -600,20 +572,6 @@
    "theme": "AI, data and digital"
   },
   {
-   "title": "1-Week Short Term Course on Gender Sensitization (Online)",
-   "organiser": "University of Mysore",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-01",
-   "end": "2026-12-07",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Social sciences, commerce and law"
-  },
-  {
    "title": "Tamil",
    "organiser": "Bharathiar University",
    "type": "Refresher Course",
@@ -682,6 +640,20 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Languages, literature and arts"
+  },
+  {
+   "title": "Guru Dakshta(FIP)",
+   "organiser": "Indian Institute of Technology Kharagpur, Kharagpur",
+   "type": "Faculty Induction Programme",
+   "mode": "Physical",
+   "start": "2026-12-02",
+   "end": "2026-12-29",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261208104004.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": true,
+   "theme": "New teacher induction"
   },
   {
    "title": "Building a sustainable Future: Energy Conservation, Climate Action and Green Growth",
@@ -1240,7 +1212,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1254,7 +1226,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1268,7 +1240,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -1282,7 +1254,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Environment and sustainability"
   },
   {
@@ -1296,7 +1268,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -1310,7 +1282,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -1334,7 +1306,7 @@
    "mode": "Online",
    "start": "2026-12-09",
    "end": "2026-12-22",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261125151352.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1460,7 +1432,7 @@
    "mode": "Physical",
    "start": "2026-12-12",
    "end": "2026-12-17",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261012152611.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2146,7 +2118,7 @@
    "mode": "Physical",
    "start": "2026-12-28",
    "end": "2027-01-10",
-   "brochure": "",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261207151945.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -3812,7 +3784,7 @@
    "mode": "Physical",
    "start": "2027-01-28",
    "end": "2027-02-03",
-   "brochure": "",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261208125752.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -3890,13 +3862,13 @@
    "theme": "Teaching, curriculum and NEP"
   },
   {
-   "title": "\"Climate Resilience, Water Resource Management and Environmental Sustainability: Interdisciplinary Perspectives and Emerging Approaches\"",
+   "title": "Climate Resilience Water Resource Management and Environmental Sustainability: Interdisciplinary Perspectives and Emerging Approaches",
    "organiser": "Hemvati Nandan Bahuguna University",
    "type": "Short Term Programme / FDP",
    "mode": "Physical",
    "start": "2027-02-01",
    "end": "2027-02-06",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261205124609.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261208105842.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -4266,20 +4238,6 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "AI, data and digital"
-  },
-  {
-   "title": "Emerging Trends",
-   "organiser": "Mahatma Gandhi Kashi Vidyapeeth , Varanasi",
-   "type": "Refresher Course",
-   "mode": "Physical",
-   "start": "2027-02-08",
-   "end": "2027-02-20",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Multidisciplinary and general"
   },
   {
    "title": "Academic Administrator's Workshop (Section Officer and above)",
@@ -4772,6 +4730,20 @@
    "theme": "Environment and sustainability"
   },
   {
+   "title": "Emerging Trends",
+   "organiser": "Mahatma Gandhi Kashi Vidyapeeth , Varanasi",
+   "type": "Refresher Course",
+   "mode": "Physical",
+   "start": "2027-02-18",
+   "end": "2027-03-03",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Multidisciplinary and general"
+  },
+  {
    "title": "Online - RC in Teaching & Research in Social Sciences (Social Science & Humanities disciplines)",
    "organiser": "Panjab University",
    "type": "Refresher Course",
@@ -4996,20 +4968,6 @@
    "theme": "Sciences and engineering"
   },
   {
-   "title": "Artificial Intelligent",
-   "organiser": "Mahatma Gandhi Kashi Vidyapeeth , Varanasi",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2027-03-01",
-   "end": "2027-03-13",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "AI, data and digital"
-  },
-  {
    "title": "Innovative Pedagogy for ECE Laboratory Courses Using Free Simulation Tools",
    "organiser": "NITTTR Chandigarh",
    "type": "Short Term Programme / FDP",
@@ -5114,6 +5072,20 @@
    "mode": "Online",
    "start": "2027-03-03",
    "end": "2027-03-10",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "AI, data and digital"
+  },
+  {
+   "title": "Artificial Intelligent",
+   "organiser": "Mahatma Gandhi Kashi Vidyapeeth , Varanasi",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2027-03-08",
+   "end": "2027-03-20",
    "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
