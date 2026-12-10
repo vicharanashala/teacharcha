@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4315
+   "count": 4319
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -11,20 +11,6 @@
   }
  },
  "programmes": [
-  {
-   "title": "17th Faculty Induction Programme",
-   "organiser": "Mizoram University, Aizawl",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2026-11-12",
-   "end": "2026-12-09",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
   {
    "title": "2nd Residential Faculty Induction Programme (FIP)/Orientation Programme (OP)/Guru-Dakshta (24 Working Days)",
    "organiser": "Gujarat University",
@@ -234,20 +220,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Interdisciplinary Refresher Course on \"Advanced Instrumentation Techniques (Chemistry, Physics, Material Science, Life Sciences & Pharmaceutical Sciences)\"",
-   "organiser": "Guru Jambheshwar University of Science and Technology",
-   "type": "Refresher Course",
-   "mode": "Physical",
-   "start": "2026-11-26",
-   "end": "2026-12-09",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261111125055.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
   },
   {
    "title": "Faculty Induction Programme -28",
@@ -570,20 +542,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Building a sustainable Future: Energy Conservation, Climate Action and Green Growth",
-   "organiser": "Indira Gandhi National Open University (IGNOU), Delhi",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-02",
-   "end": "2026-12-09",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Environment and sustainability"
   },
   {
    "title": "Refresher Course in Languages: Theory to Practice (Hindi/Sanskrit/Punjabi/English)",
@@ -964,20 +922,6 @@
    "theme": "Leadership and administration"
   },
   {
-   "title": "Enhancement of Cognitive Skills, Neuroplasticity and Brain Fitness for Academic Excellence",
-   "organiser": "Pt. Ravishankar Shukla University",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Wellbeing, health and yoga"
-  },
-  {
    "title": "Indian Knowledge Sysytem",
    "organiser": "Rani Durgawati Vishwavidyalaya",
    "type": "Short Term Programme / FDP",
@@ -1268,7 +1212,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -1282,7 +1226,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
@@ -1296,7 +1240,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Environment and sustainability"
   },
   {
@@ -1642,26 +1586,12 @@
    "mode": "Online",
    "start": "2026-12-15",
    "end": "2026-12-29",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261130122258.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Teaching, curriculum and NEP"
-  },
-  {
-   "title": "Yoga and Wellness (Offline)",
-   "organiser": "University of Mysore",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-15",
-   "end": "2026-12-21",
    "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
    "running": false,
-   "theme": "Wellbeing, health and yoga"
+   "theme": "Teaching, curriculum and NEP"
   },
   {
    "title": "Professional Development Of Non Academic Staff of Colleges",
@@ -1846,13 +1776,13 @@
    "theme": "Indian Knowledge Systems"
   },
   {
-   "title": "Refresher Course on \"Teacher Education: Present Challenges and Future Prospects in the Context of NEP 2020\"",
+   "title": "Refresher Course on \"Teacher and Higher Education: Present Challenges and Future Prospects in the Context of NEP 2020\"",
    "organiser": "Assam University, Silchar",
    "type": "Refresher Course",
    "mode": "Hybrid",
    "start": "2026-12-18",
    "end": "2026-12-30",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261126114345.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210115313.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1984,6 +1914,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Social sciences, commerce and law"
+  },
+  {
+   "title": "Chemical, Metallurgical and Material Science",
+   "organiser": "Indian Institute of Technology (BHU), Varanasi",
+   "type": "Indian Knowledge Systems",
+   "mode": "Hybrid",
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Sciences and engineering"
   },
   {
    "title": "Quantum Computing and Communication: Hands-on Learning",
@@ -2171,10 +2115,10 @@
    "title": "Genome Engineering Technologies: Concepts, Applications and Recent Advances",
    "organiser": "Indian Institute of Technology Mandi",
    "type": "Refresher Course",
-   "mode": "Physical",
+   "mode": "Hybrid",
    "start": "2027-01-04",
    "end": "2027-01-16",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260929165328.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210100809.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2252,6 +2196,20 @@
    "theme": "Social sciences, commerce and law"
   },
   {
+   "title": "Transforming Teacher Education in india: integrating NEP 2020 and indian knowledge system with regional roots (Residential)",
+   "organiser": "Maharaja Sayaji Rao University, Gujarat",
+   "type": "Refresher Course",
+   "mode": "Physical",
+   "start": "2027-01-04",
+   "end": "2027-01-18",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210140947.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Indian Knowledge Systems"
+  },
+  {
    "title": "Learning Physics through Experiments",
    "organiser": "NITTTR Chandigarh",
    "type": "Short Term Programme / FDP",
@@ -2322,20 +2280,6 @@
    "theme": "Wellbeing, health and yoga"
   },
   {
-   "title": "Innovative Assessment strategies : An Advanced Evaluation Approach. (MD)",
-   "organiser": "Saurashtra University",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2027-01-04",
-   "end": "2027-01-09",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Teaching, curriculum and NEP"
-  },
-  {
    "title": "STP on use of IoT in day-to-day life (MD)",
    "organiser": "Saurashtra University",
    "type": "Short Term Programme / FDP",
@@ -2370,7 +2314,7 @@
    "mode": "Physical",
    "start": "2027-01-04",
    "end": "2027-01-09",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261207131255.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210160543.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -3190,6 +3134,20 @@
    "theme": "Teaching, curriculum and NEP"
   },
   {
+   "title": "FDP on \"Recent Advances in Pharmaceutical Sciences: Drug Discovery in the Age of Generative AI\"",
+   "organiser": "Indian Institute of Technology (BHU), Varanasi",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-01-18",
+   "end": "2027-01-23",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210113307.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "AI, data and digital"
+  },
+  {
    "title": "समकालीन हिंदी साहित्य एवं विमर्श",
    "organiser": "Iswar Saran PG College, University of Allahabad, Prayagraj",
    "type": "Refresher Course",
@@ -3330,6 +3288,20 @@
    "theme": "Languages, literature and arts"
   },
   {
+   "title": "Enhancement of Cognitive Skills, Neuroplasticity and Brain Fitness for Academic Excellence",
+   "organiser": "Pt. Ravishankar Shukla University",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-01-18",
+   "end": "2027-01-23",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Wellbeing, health and yoga"
+  },
+  {
    "title": "Faculty Induction Programme-136",
    "organiser": "Saurashtra University",
    "type": "Faculty Induction Programme",
@@ -3350,6 +3322,20 @@
    "mode": "Online",
    "start": "2027-01-18",
    "end": "2027-01-30",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Indian Knowledge Systems"
+  },
+  {
+   "title": "Emerging Areas of Research in Indian Knowledge Systems under NEP 2020",
+   "organiser": "Tezpur University, Tezpur",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-01-18",
+   "end": "2027-01-25",
    "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
@@ -3428,13 +3414,27 @@
    "theme": "AI, data and digital"
   },
   {
+   "title": "Yoga and Wellness (Offline)",
+   "organiser": "University of Mysore",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-01-19",
+   "end": "2027-01-25",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Wellbeing, health and yoga"
+  },
+  {
    "title": "Guru-Dakshta Faculty Induction Program (FIP-15)",
    "organiser": "Gauhati University, Guwahati",
    "type": "Faculty Induction Programme",
    "mode": "Physical",
    "start": "2027-01-20",
-   "end": "2027-02-23",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260406104113.pdf",
+   "end": "2027-02-24",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210155009.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -4148,7 +4148,7 @@
    "mode": "Online",
    "start": "2027-02-08",
    "end": "2027-02-20",
-   "brochure": "",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210111528.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -4162,7 +4162,7 @@
    "mode": "Physical",
    "start": "2027-02-08",
    "end": "2027-02-20",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261209170825.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210111429.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -4588,6 +4588,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Sciences and engineering"
+  },
+  {
+   "title": "Innovative Assessment strategies : An Advanced Evaluation Approach. (MD)",
+   "organiser": "Saurashtra University",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-02-15",
+   "end": "2027-02-20",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Teaching, curriculum and NEP"
   },
   {
    "title": "Commerce, Applied Economics, Economics & Management (MD)",
