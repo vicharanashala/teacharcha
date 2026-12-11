@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4319
+   "count": 4321
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -262,20 +262,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Social Sciences (Off-line)",
-   "organiser": "Punjabi University",
-   "type": "Refresher Course",
-   "mode": "Physical",
-   "start": "2026-11-27",
-   "end": "2026-12-10",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Social sciences, commerce and law"
   },
   {
    "title": "RC in Teaching Young Adults (All disciplines)",
@@ -654,20 +640,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Research methods and writing"
-  },
-  {
-   "title": "Information & Communication Technology and Communication Skills (Non Teaching Staff)",
-   "organiser": "University of Lucknow",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-04",
-   "end": "2026-12-10",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Teaching, curriculum and NEP"
   },
   {
    "title": "Refresher Course Gender Studies",
@@ -1152,7 +1124,7 @@
    "mode": "Online",
    "start": "2026-12-09",
    "end": "2026-12-22",
-   "brochure": "",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261211120810.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1254,7 +1226,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Languages, literature and arts"
   },
   {
@@ -1268,7 +1240,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Environment and sustainability"
   },
   {
@@ -1284,20 +1256,6 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Sciences and engineering"
-  },
-  {
-   "title": "Refresher Course in Kannada",
-   "organiser": "Bangalore University",
-   "type": "Refresher Course",
-   "mode": "Physical",
-   "start": "2026-12-14",
-   "end": "2026-12-28",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Languages, literature and arts"
   },
   {
    "title": "Faculty Induction Programme (Guru Dakshta) (FIP-O-03)",
@@ -1779,10 +1737,10 @@
    "title": "Refresher Course on \"Teacher and Higher Education: Present Challenges and Future Prospects in the Context of NEP 2020\"",
    "organiser": "Assam University, Silchar",
    "type": "Refresher Course",
-   "mode": "Hybrid",
+   "mode": "Online",
    "start": "2026-12-18",
    "end": "2026-12-30",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210115313.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261211140402.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2952,6 +2910,20 @@
    "theme": "Leadership and administration"
   },
   {
+   "title": "FDP on Emerging Approaches to Teaching, Learning and Institutional Practices",
+   "organiser": "Tripura University",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-01-11",
+   "end": "2027-01-18",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261211200843.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Teaching, curriculum and NEP"
+  },
+  {
    "title": "Guru Dakshta (FIP)",
    "organiser": "University of Lucknow",
    "type": "Faculty Induction Programme",
@@ -3090,6 +3062,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Social sciences, commerce and law"
+  },
+  {
+   "title": "Refresher Course in Kannada",
+   "organiser": "Bangalore University",
+   "type": "Refresher Course",
+   "mode": "Physical",
+   "start": "2027-01-18",
+   "end": "2027-01-30",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Languages, literature and arts"
   },
   {
    "title": "Indian knowledge System",
@@ -3328,6 +3314,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Indian Knowledge Systems"
+  },
+  {
+   "title": "18th STP : Digital Empowerment: Mastering ICT Tools and Techniques for Innovative Teaching, Learning, and High-Impact Research",
+   "organiser": "Shri Ram College of Commerce (SRCC), Delhi",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-01-18",
+   "end": "2027-01-23",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261211162246.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "AI, data and digital"
   },
   {
    "title": "Emerging Areas of Research in Indian Knowledge Systems under NEP 2020",
