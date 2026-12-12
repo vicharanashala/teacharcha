@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
@@ -262,20 +262,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "RC in Teaching Young Adults (All disciplines)",
-   "organiser": "Panjab University",
-   "type": "Refresher Course",
-   "mode": "Physical",
-   "start": "2026-11-28",
-   "end": "2026-12-11",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Teaching, curriculum and NEP"
   },
   {
    "title": "Faculty Induction Programme",
@@ -768,20 +754,6 @@
    "theme": "Languages, literature and arts"
   },
   {
-   "title": "Optical Technologies for High-Capacity Networks",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Hybrid",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "brochure": "https://fdp.nitttrchd.ac.in/fdp2025/Upload/2026-2027/ID-26/ID-26_Optical%20Tech.for%20High%20Cap.%20Networks%20.pdf",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "Sciences and engineering"
-  },
-  {
    "title": "Faculty Induction Training Programme for Newly Recruited Teachers",
    "organiser": "NITTTR Chandigarh",
    "type": "Short Term Programme / FDP",
@@ -794,90 +766,6 @@
    "source": "NITTTR Chandigarh",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Developing Healthy Work Culture at Workplace",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Hybrid",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "Wellbeing, health and yoga"
-  },
-  {
-   "title": "Open Source Teaching Learning Tools",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "brochure": "https://fdp.nitttrchd.ac.in/fdp2025/Upload/2026-2027/ICT-48/ICT-48_TimeTable_pdf.pdf",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
-   "title": "Promoting Entrepreneurship for Making Aatam Nirbhar Bharat",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "Social sciences, commerce and law"
-  },
-  {
-   "title": "Hybrid Machining Processes",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Hybrid",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "Sciences and engineering"
-  },
-  {
-   "title": "Certificate Programme on Video Production Techniques for Influencers Module IV Growing your influence and Making Money",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
-   "title": "Mastering the Metrics Academic Audit and Leadership for Institutional Ranking NBA NAAC and NIRF Guidelines",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Hybrid",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "Leadership and administration"
   },
   {
    "title": "Orientation Short-term Training Program for “The Non-Academic Staff of Higher Educational Institutions”",
@@ -1254,7 +1142,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -2636,7 +2524,7 @@
    "mode": "Physical",
    "start": "2027-01-06",
    "end": "2027-02-15",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260605154138.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
