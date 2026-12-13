@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
@@ -18,20 +18,6 @@
    "mode": "Physical",
    "start": "2026-11-16",
    "end": "2026-12-13",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
-   "title": "FIP-18, Faculty Induction Programme",
-   "organiser": "Himachal Pradesh University",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2026-11-16",
-   "end": "2026-12-12",
    "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
@@ -60,20 +46,6 @@
    "mode": "Physical",
    "start": "2026-11-16",
    "end": "2026-12-14",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
-   "title": "Faculty Induction Program",
-   "organiser": "University of Mumbai",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-11-16",
-   "end": "2026-12-12",
    "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
@@ -292,20 +264,6 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "Refresher Course on Integration of Indian Knowledge System in Higher Education",
-   "organiser": "Guru Ghasidas Vishwavidyalaya, Bilaspur",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-11-30",
-   "end": "2026-12-12",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
    "title": "CBPAI Foundation (Batch-II)",
    "organiser": "IIT Ropar",
    "type": "Capacity Building: Artificial Intelligence",
@@ -460,20 +418,6 @@
    "theme": "AI, data and digital"
   },
   {
-   "title": "Tamil",
-   "organiser": "Bharathiar University",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-02",
-   "end": "2026-12-15",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260603160952.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Languages, literature and arts"
-  },
-  {
    "title": "English & Linguistics (ID)",
    "organiser": "Bharathiar University",
    "type": "Refresher Course",
@@ -481,6 +425,20 @@
    "start": "2026-12-02",
    "end": "2026-12-15",
    "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260603131234.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": true,
+   "theme": "Languages, literature and arts"
+  },
+  {
+   "title": "Tamil",
+   "organiser": "Bharathiar University",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2026-12-02",
+   "end": "2026-12-15",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260603160952.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -698,34 +656,6 @@
    "theme": "Sciences and engineering"
   },
   {
-   "title": "Community Engagement (All Disciplines)",
-   "organiser": "Kurukshetra University, Kurukshetra",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Social sciences, commerce and law"
-  },
-  {
-   "title": "MOOCs Development from Basics to Practice with AI Integration",
-   "organiser": "Maharaja Sayaji Rao University, Gujarat",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261130124517.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
    "title": "Research Methodology",
    "organiser": "Mahatma Gandhi Kashi Vidyapeeth , Varanasi",
    "type": "Refresher Course",
@@ -768,34 +698,6 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "Orientation Short-term Training Program for “The Non-Academic Staff of Higher Educational Institutions”",
-   "organiser": "National Institute of Technology, Warangal",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261123161621.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Leadership and administration"
-  },
-  {
-   "title": "Indian Knowledge Sysytem",
-   "organiser": "Rani Durgawati Vishwavidyalaya",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
    "title": "Hybrid Refresher Course in Yoga",
    "organiser": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
    "type": "Refresher Course",
@@ -808,20 +710,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Wellbeing, health and yoga"
-  },
-  {
-   "title": "Indian Knowledge System",
-   "organiser": "Sant Gadge Baba Amravati University",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
   },
   {
    "title": "19th Faculty Induction Programme",
@@ -852,34 +740,6 @@
    "theme": "Sciences and engineering"
   },
   {
-   "title": "Leading the Modern University: Leadership, Governance and Transformation in Higher Education",
-   "organiser": "University of Hyderabad",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261120122011.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Teaching, curriculum and NEP"
-  },
-  {
-   "title": "Development of Mooc's & LMS",
-   "organiser": "University of Jammu",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
    "title": "Education, Psychology & Physical Education (MD)",
    "organiser": "University of Lucknow",
    "type": "Refresher Course",
@@ -892,20 +752,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Wellbeing, health and yoga"
-  },
-  {
-   "title": "ARTIFICIAL INTELLIGENCE IN BIOMEDICAL SCIENCES",
-   "organiser": "University of Madras",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
   },
   {
    "title": "Rishi Intelligence to Artificial Intelligence",
@@ -4030,20 +3876,6 @@
    "theme": "AI, data and digital"
   },
   {
-   "title": "Refresher Course (RC-O-07) on Foreign Languages, Cultural Studies and Indian Knowledge System",
-   "organiser": "Central University of Gujarat",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2027-02-08",
-   "end": "2027-02-20",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210111528.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
    "title": "Refresher Course (RC-P-01) on Inclusive Education, Teacher Education and Research: Reforms, Innovations and Emerging Trends in the Light of NEP 2020",
    "organiser": "Central University of Gujarat",
    "type": "Refresher Course",
@@ -4056,6 +3888,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Research methods and writing"
+  },
+  {
+   "title": "Refresher Course (RC-O-07) on Foreign Languages, Cultural Studies and Indian Knowledge System",
+   "organiser": "Central University of Gujarat",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2027-02-08",
+   "end": "2027-02-20",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210111528.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Indian Knowledge Systems"
   },
   {
    "title": "Fifth Faculty Induction Programme (Offline)",
