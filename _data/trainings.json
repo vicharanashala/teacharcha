@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4321
+   "count": 4320
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -11,20 +11,6 @@
   }
  },
  "programmes": [
-  {
-   "title": "2nd Residential Faculty Induction Programme (FIP)/Orientation Programme (OP)/Guru-Dakshta (24 Working Days)",
-   "organiser": "Gujarat University",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2026-11-16",
-   "end": "2026-12-13",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
   {
    "title": "Faculty Induction Programme II (Hybrid Mode)",
    "organiser": "National Institute of Educational Planning and Administration, New Delhi",
@@ -262,20 +248,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "CBPAI Foundation (Batch-II)",
-   "organiser": "IIT Ropar",
-   "type": "Capacity Building: Artificial Intelligence",
-   "mode": "Online",
-   "start": "2026-11-30",
-   "end": "2026-12-13",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261116173305.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
   },
   {
    "title": "Faculty Induction Programme",
@@ -628,20 +600,6 @@
    "theme": "Teaching, curriculum and NEP"
   },
   {
-   "title": "Residential STP on Bridging Bharatiya Traditional wisdom and Modern Management. (6 Working Days)",
-   "organiser": "Gujarat University",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-07",
-   "end": "2026-12-13",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
    "title": "Chemistry: A journey from Fundaments to Innovations",
    "organiser": "Indian Institute of Teacher Education (IITE), Gandhinagar",
    "type": "Refresher Course",
@@ -724,20 +682,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "FDP on Genomics Life Sciences",
-   "organiser": "Savitribai Phule Pune University, Pune",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-13",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
   },
   {
    "title": "Education, Psychology & Physical Education (MD)",
@@ -1002,7 +946,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "New teacher induction"
   },
   {
@@ -1016,7 +960,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1030,7 +974,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -1044,7 +988,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1058,7 +1002,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -1072,7 +1016,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1086,7 +1030,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1100,7 +1044,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -1114,7 +1058,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Languages, literature and arts"
   },
   {
@@ -1128,7 +1072,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
@@ -1142,7 +1086,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "New teacher induction"
   },
   {
@@ -1156,7 +1100,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Research methods and writing"
   },
   {
@@ -1170,7 +1114,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Teaching, curriculum and NEP"
   },
   {
@@ -1184,21 +1128,21 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
    "title": "Short Term Course in ICT and AI Tools",
    "organiser": "University of Rajasthan",
    "type": "Short Term Programme / FDP",
-   "mode": "Physical",
+   "mode": "Hybrid",
    "start": "2026-12-14",
    "end": "2026-12-19",
    "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1236,26 +1180,12 @@
    "mode": "Online",
    "start": "2026-12-15",
    "end": "2026-12-31",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261203161324.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
-   "title": "Gurudakshata-02-2026-27",
-   "organiser": "Pt. Ravishankar Shukla University",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-12-15",
-   "end": "2027-01-20",
    "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
    "running": false,
-   "theme": "New teacher induction"
+   "theme": "Indian Knowledge Systems"
   },
   {
    "title": "FDP on Mental Health Challanges- Role of a Teacher",
@@ -1642,7 +1572,7 @@
    "mode": "Physical",
    "start": "2026-12-28",
    "end": "2027-01-10",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261207151945.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2588,6 +2518,20 @@
    "theme": "Environment and sustainability"
   },
   {
+   "title": "Gurudakshata-02-2026-27",
+   "organiser": "Pt. Ravishankar Shukla University",
+   "type": "Faculty Induction Programme",
+   "mode": "Online",
+   "start": "2027-01-11",
+   "end": "2027-02-08",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
+  },
+  {
    "title": "Online Short Term Course on New Laws in India (11.01.2027 to 16.01.2027)",
    "organiser": "Sambalpur University, Burla, Sambalpur",
    "type": "Short Term Programme / FDP",
@@ -3062,20 +3006,6 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "AI, data and digital"
-  },
-  {
-   "title": "Emerging Areas of Research in Indian Knowledge Systems under NEP 2020",
-   "organiser": "Tezpur University, Tezpur",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2027-01-18",
-   "end": "2027-01-25",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Indian Knowledge Systems"
   },
   {
    "title": "“Intersectionality, Law and Policy Frameworks”",
@@ -3896,7 +3826,7 @@
    "mode": "Online",
    "start": "2027-02-08",
    "end": "2027-02-20",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210111528.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -3980,7 +3910,7 @@
    "mode": "Online",
    "start": "2027-02-08",
    "end": "2027-02-12",
-   "brochure": "",
+   "brochure": "https://fdp.nitttrchd.ac.in/fdp2025/Upload/2026-2027/ICT-55/ICT-55_ICT-55_Course_Contents_and_Outcomes.pdf",
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
