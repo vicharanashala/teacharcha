@@ -3,11 +3,11 @@
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4327
+   "count": 4330
   },
   "NITTTR Chandigarh": {
    "ok": true,
-   "count": 51
+   "count": 52
   }
  },
  "programmes": [
@@ -768,6 +768,20 @@
    "theme": "AI, data and digital"
   },
   {
+   "title": "Geospatial Intelligence and GeoAI Applications for Sustainable Living and Resilient Communities in Higher Education",
+   "organiser": "Indian Institute of Technology Kharagpur, Kharagpur",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2026-12-14",
+   "end": "2026-12-26",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261216121756.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": true,
+   "theme": "AI, data and digital"
+  },
+  {
    "title": "Multiphysics Finite Element Method and Physics-Informed Neural Networks (PINNs)",
    "organiser": "Indian Institute of Technology Mandi",
    "type": "Short Term Programme / FDP",
@@ -1082,7 +1096,7 @@
    "mode": "Online",
    "start": "2026-12-17",
    "end": "2026-12-24",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261201160703.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1138,12 +1152,26 @@
    "mode": "Online",
    "start": "2026-12-18",
    "end": "2026-12-30",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261211140402.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Teaching, curriculum and NEP"
+  },
+  {
+   "title": "Financial Analytics for Entrepreneurship: AI-Driven Insights and Strategic Decision-Making",
+   "organiser": "Indian Institute of Technology Kharagpur, Kharagpur",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2026-12-18",
+   "end": "2026-12-30",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261216145928.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "AI, data and digital"
   },
   {
    "title": "TEACHING WITH TECHNOLOGY IN HIGHER EDUCATION",
@@ -1412,6 +1440,20 @@
    "theme": "AI, data and digital"
   },
   {
+   "title": "Refresher Course on “Tibetan Studies and Buddhist Knowledge Traditions: Texts, Transmission and Contemporary Relevance”",
+   "organiser": "Assam University, Silchar",
+   "type": "Refresher Course",
+   "mode": "Physical",
+   "start": "2027-01-04",
+   "end": "2027-01-16",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261216135129.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Multidisciplinary and general"
+  },
+  {
    "title": "Interdisciplinary Life Sciences",
    "organiser": "Central University of Haryana",
    "type": "Refresher Course",
@@ -1530,7 +1572,7 @@
    "mode": "Physical",
    "start": "2027-01-04",
    "end": "2027-01-09",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261215123350.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1656,7 +1698,7 @@
    "mode": "Online",
    "start": "2027-01-04",
    "end": "2027-01-16",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261125181641.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
