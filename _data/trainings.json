@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
@@ -12,20 +12,6 @@
  },
  "programmes": [
   {
-   "title": "Faculty Induction Programme",
-   "organiser": "Jamia Millia Islamia",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-11-18",
-   "end": "2026-12-16",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261009171141.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
    "title": "Guru Dakshta - Faculty Induction Program",
    "organiser": "Coimbatore Institute of Technology, Coimbatore",
    "type": "Faculty Induction Programme",
@@ -33,20 +19,6 @@
    "start": "2026-11-19",
    "end": "2026-12-19",
    "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
-   "title": "Faculty Induction Programme-11",
-   "organiser": "Guru Jambheshwar University of Science and Technology",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2026-11-19",
-   "end": "2026-12-16",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261001114854.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -276,20 +248,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Refresher course on Data Science and Computational Methods in Economic Research",
-   "organiser": "Guru Ghasidas Vishwavidyalaya, Bilaspur",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-03",
-   "end": "2026-12-16",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
   },
   {
    "title": "Refresher Course on Modern Engineering Approaches for Sustainable Development",
@@ -1030,7 +988,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Teaching, curriculum and NEP"
   },
   {
@@ -1044,11 +1002,11 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
-   "title": "AI and Machine Learning for Sustainable Development: From Intelligent Systems to Real-World Applications",
+   "title": "AI and Machine Learning for SustainableDevelopment: FromIntelligent Systems to Real-World Applications",
    "organiser": "Indian Institute of Technology Patna, Patna",
    "type": "Short Term Programme / FDP",
    "mode": "Hybrid",
@@ -1058,7 +1016,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1072,7 +1030,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Wellbeing, health and yoga"
   },
   {
@@ -1086,7 +1044,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Research methods and writing"
   },
   {
@@ -1100,7 +1058,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Teaching, curriculum and NEP"
   },
   {
@@ -1114,7 +1072,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1128,7 +1086,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Wellbeing, health and yoga"
   },
   {
@@ -1142,7 +1100,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
