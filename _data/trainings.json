@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4330
+   "count": 4340
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -248,48 +248,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Refresher Course on Modern Engineering Approaches for Sustainable Development",
-   "organiser": "Guru Ghasidas Vishwavidyalaya, Bilaspur",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-04",
-   "end": "2026-12-17",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Environment and sustainability"
-  },
-  {
-   "title": "Research Methodology and Statistical Analysis",
-   "organiser": "Ranchi University",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-04",
-   "end": "2026-12-17",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Research methods and writing"
-  },
-  {
-   "title": "Refresher Course Gender Studies",
-   "organiser": "Utkal University, Bhubaneswar",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-04",
-   "end": "2026-12-17",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Social sciences, commerce and law"
   },
   {
    "title": "Refresher Course in Life Sciences",
@@ -628,20 +586,6 @@
    "theme": "Environment and sustainability"
   },
   {
-   "title": "Advances in Materials Processing and Characterization",
-   "organiser": "Indian Institute of Teacher Education (IITE), Gandhinagar",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-12",
-   "end": "2026-12-17",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
-  },
-  {
    "title": "Faculty Induction Programme (Guru Dakshta) (FIP-O-03)",
    "organiser": "Central University of Gujarat",
    "type": "Faculty Induction Programme",
@@ -964,20 +908,6 @@
    "theme": "Indian Knowledge Systems"
   },
   {
-   "title": "Faculty Induction Programme(Residential)-16",
-   "organiser": "Guru Nanak Dev University",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2026-12-16",
-   "end": "2027-01-12",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
    "title": "Accreditation and Ranking of Higher Education Institutions",
    "organiser": "Bharatidasan University",
    "type": "Short Term Programme / FDP",
@@ -998,7 +928,7 @@
    "mode": "Online",
    "start": "2026-12-17",
    "end": "2026-12-31",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261104143300.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1018,20 +948,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "AI, data and digital"
-  },
-  {
-   "title": "STP on Dealing with Mental Health issues in Higher Education Institutes (All disciplines)",
-   "organiser": "Panjab University",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-17",
-   "end": "2026-12-23",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Wellbeing, health and yoga"
   },
   {
    "title": "Research Methodology & Publication Ethics",
@@ -1114,7 +1030,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Teaching, curriculum and NEP"
   },
   {
@@ -1128,7 +1044,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -1142,11 +1058,11 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
-   "title": "Research Methodology",
+   "title": "Research Methodology (Saturday only)",
    "organiser": "Indian Institute of Teacher Education (IITE), Gandhinagar",
    "type": "Short Term Programme / FDP",
    "mode": "Online",
@@ -1698,7 +1614,7 @@
    "mode": "Physical",
    "start": "2027-01-04",
    "end": "2027-01-09",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210160543.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261217121742.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1712,7 +1628,7 @@
    "mode": "Physical",
    "start": "2027-01-04",
    "end": "2027-01-09",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261120130758.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261217121903.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2252,6 +2168,20 @@
    "theme": "Environment and sustainability"
   },
   {
+   "title": "Academic Writing for Research Scholars",
+   "organiser": "Indian Institute of Technology (BHU), Varanasi",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-01-11",
+   "end": "2027-01-16",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Research methods and writing"
+  },
+  {
    "title": "Startups and Innovation Management for Rural Entrepreneurship",
    "organiser": "NITTTR Chandigarh",
    "type": "Short Term Programme / FDP",
@@ -2742,6 +2672,20 @@
    "theme": "Indian Knowledge Systems"
   },
   {
+   "title": "Faculty Induction Programme",
+   "organiser": "Shri Mata Vaishno Devi University, Jammu",
+   "type": "Faculty Induction Programme",
+   "mode": "Physical",
+   "start": "2027-01-18",
+   "end": "2027-02-18",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
+  },
+  {
    "title": "18th STP : Digital Empowerment: Mastering ICT Tools and Techniques for Innovative Teaching, Learning, and High-Impact Research",
    "organiser": "Shri Ram College of Commerce (SRCC), Delhi",
    "type": "Short Term Programme / FDP",
@@ -2847,6 +2791,20 @@
    "start": "2027-01-20",
    "end": "2027-02-24",
    "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261210155009.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
+  },
+  {
+   "title": "Faculty Induction Programme(Online)-16",
+   "organiser": "Guru Nanak Dev University",
+   "type": "Faculty Induction Programme",
+   "mode": "Online",
+   "start": "2027-01-20",
+   "end": "2027-02-16",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -3232,6 +3190,20 @@
    "theme": "Teaching, curriculum and NEP"
   },
   {
+   "title": "Multidisciplinary Refresher Course on AI for Teaching, Research, and Publishing",
+   "organiser": "Central University of Kerala",
+   "type": "Refresher Course",
+   "mode": "Physical",
+   "start": "2027-02-01",
+   "end": "2027-02-13",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "AI, data and digital"
+  },
+  {
    "title": "Climate Resilience Water Resource Management and Environmental Sustainability: Interdisciplinary Perspectives and Emerging Approaches",
    "organiser": "Hemvati Nandan Bahuguna University",
    "type": "Short Term Programme / FDP",
@@ -3244,6 +3216,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Environment and sustainability"
+  },
+  {
+   "title": "Geography and Geospatial Intelligence for Sustainable Development Goals (SDGs) and Viksit Bharat@2047 (Interdisciplinary)",
+   "organiser": "Indira Gandhi National Open University (IGNOU), Delhi",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2027-02-01",
+   "end": "2027-02-13",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "AI, data and digital"
   },
   {
    "title": "Faculty Induction Programme /Orientation Program “Guru Dakshta Program”",
@@ -3400,7 +3386,7 @@
    "theme": "Research methods and writing"
   },
   {
-   "title": "Refresher Course (Residential) in Basic & Applied Sciences [Agriculture, Anthropology, Biological Sciences, Biotechnology, Chemistry, Dietetics and Nutrition, Geological Sciences, Health Sciences, Inf",
+   "title": "Refresher Course (Online) in Basic & Applied Sciences [Agriculture, Anthropology, Biological Sciences, Biotechnology, Chemistry, Dietetics and Nutrition, Geological Sciences, Health Sciences, Inf",
    "organiser": "Guru Nanak Dev University",
    "type": "Refresher Course",
    "mode": "Online",
@@ -3636,6 +3622,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "AI, data and digital"
+  },
+  {
+   "title": "FDP on Computational Methods in Materials and Metallurgical Engineering",
+   "organiser": "Indian Institute of Technology (BHU), Varanasi",
+   "type": "Short Term Programme / FDP",
+   "mode": "Hybrid",
+   "start": "2027-02-08",
+   "end": "2027-02-13",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Sciences and engineering"
   },
   {
    "title": "Academic Administrator's Workshop (Section Officer and above)",
@@ -4184,6 +4184,20 @@
    "theme": "Research methods and writing"
   },
   {
+   "title": "Short Term Programme on Academic Writing",
+   "organiser": "Central University of Kerala",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-02-22",
+   "end": "2027-02-27",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Multidisciplinary and general"
+  },
+  {
    "title": "Newer Trends, Themes & Perspectives in Sciences, Engineering & Technology",
    "organiser": "Himachal Pradesh University",
    "type": "Refresher Course",
@@ -4196,6 +4210,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Sciences and engineering"
+  },
+  {
+   "title": "Refresher Course on Advanced Research Methodology",
+   "organiser": "Indian Institute of Technology (BHU), Varanasi",
+   "type": "Refresher Course",
+   "mode": "Hybrid",
+   "start": "2027-02-22",
+   "end": "2027-02-27",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Research methods and writing"
   },
   {
    "title": "Refresher Course in 'Emerging Trends in Technology and Cyber Security'",
@@ -4338,7 +4366,7 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "Disaster Management (Offline)",
+   "title": "Research 360°: Methodology, Visibility and Guideship (Offline)",
    "organiser": "University of Kerala, Thiruvananthapuram",
    "type": "Short Term Programme / FDP",
    "mode": "Physical",
@@ -4349,7 +4377,7 @@
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
    "running": false,
-   "theme": "Environment and sustainability"
+   "theme": "Research methods and writing"
   },
   {
    "title": "Social Sciences",
