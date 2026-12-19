@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4340
+   "count": 4348
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -320,20 +320,6 @@
    "theme": "Languages, literature and arts"
   },
   {
-   "title": "Faculty Induction Training Programme for Newly Recruited Teachers",
-   "organiser": "NITTTR Chandigarh",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-07",
-   "end": "2026-12-18",
-   "brochure": "",
-   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
-   "apply_note": "Apply on the NITTTR Chandigarh site",
-   "source": "NITTTR Chandigarh",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
    "title": "Hybrid Refresher Course in Yoga",
    "organiser": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
    "type": "Refresher Course",
@@ -472,6 +458,20 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Teaching, curriculum and NEP"
+  },
+  {
+   "title": "Refresher Course on Interdisciplinary Perspective in Teaching & Research",
+   "organiser": "Osmania University",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2026-12-09",
+   "end": "2026-12-23",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261218120814.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": true,
+   "theme": "Research methods and writing"
   },
   {
    "title": "Refresher Course in Arts. Language and Literature (Interdiscplinary)",
@@ -656,20 +656,6 @@
    "theme": "Social sciences, commerce and law"
   },
   {
-   "title": "CBPAI Advance",
-   "organiser": "IIT Ropar",
-   "type": "Capacity Building: Artificial Intelligence",
-   "mode": "Online",
-   "start": "2026-12-14",
-   "end": "2026-12-18",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261117101703.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
    "title": "Geospatial Intelligence and GeoAI Applications for Sustainable Living and Resilient Communities in Higher Education",
    "organiser": "Indian Institute of Technology Kharagpur, Kharagpur",
    "type": "Refresher Course",
@@ -696,6 +682,20 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "AI, data and digital"
+  },
+  {
+   "title": "Radio Astronomy Winter School",
+   "organiser": "Inter University Centre for Astronomy and Astrophysics, Pune",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2026-12-14",
+   "end": "2026-12-24",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261218142153.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": true,
+   "theme": "Multidisciplinary and general"
   },
   {
    "title": "Inter Disciplinary Refresher Course in Social Sciences (Economics, Political Science, History, Sociology, Social Work, Journalism and Mass Communication, Anthropology, Philosophy and Library and Infor",
@@ -1072,7 +1072,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Research methods and writing"
   },
   {
@@ -1102,6 +1102,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "New teacher induction"
+  },
+  {
+   "title": "STEM -2",
+   "organiser": "INDIAN INSTITUTE OF TECHNOLOGY, CHENNAI",
+   "type": "Capacity Building: STEM",
+   "mode": "Physical",
+   "start": "2026-12-21",
+   "end": "2026-12-29",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Sciences and engineering"
   },
   {
    "title": "STP on AI-Enabled Quantitative and Qualitative Data Analysis in Social Science Research",
@@ -1152,7 +1166,7 @@
    "mode": "Physical",
    "start": "2026-12-24",
    "end": "2026-12-30",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261204165513.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1242,6 +1256,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Teaching, curriculum and NEP"
+  },
+  {
+   "title": "पाठ्यचर्या में भारतीय ज्ञान परंपरा का समावेशन (Integration of Indian Knowledge Systems (IKS) into Curriculum)",
+   "organiser": "Mahatma Gandhi Antarrashtriya Hindi Vishwavidyalaya, Wardha",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2026-12-29",
+   "end": "2027-01-04",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Indian Knowledge Systems"
   },
   {
    "title": "134 Faculty Induction Programme (All disciplines)",
@@ -1524,7 +1552,7 @@
    "theme": "Sciences and engineering"
   },
   {
-   "title": "Digital Pedagogy",
+   "title": "Module 1 Introduction to Digital Pedagogy and its various aspects (Certification Course)",
    "organiser": "NITTTR Chandigarh",
    "type": "Short Term Programme / FDP",
    "mode": "Hybrid",
@@ -1614,7 +1642,7 @@
    "mode": "Physical",
    "start": "2027-01-04",
    "end": "2027-01-09",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261217121742.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261219105130.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -1628,7 +1656,7 @@
    "mode": "Physical",
    "start": "2027-01-04",
    "end": "2027-01-09",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261217121903.pdf",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261219105342.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2356,12 +2384,26 @@
    "mode": "Physical",
    "start": "2027-01-13",
    "end": "2027-01-27",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261028145012.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Sciences and engineering"
+  },
+  {
+   "title": "Guru Dakshta(Faculty Induction Programme)",
+   "organiser": "Mahatma Gandhi Antarrashtriya Hindi Vishwavidyalaya, Wardha",
+   "type": "Faculty Induction Programme",
+   "mode": "Online",
+   "start": "2027-01-13",
+   "end": "2027-02-13",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261218161011.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
   },
   {
    "title": "Faculty Induction Programme (Guru Dakshta) - XI",
@@ -2675,7 +2717,7 @@
    "title": "Faculty Induction Programme",
    "organiser": "Shri Mata Vaishno Devi University, Jammu",
    "type": "Faculty Induction Programme",
-   "mode": "Physical",
+   "mode": "Online",
    "start": "2027-01-18",
    "end": "2027-02-18",
    "brochure": "",
@@ -3140,7 +3182,7 @@
    "mode": "Physical",
    "start": "2027-01-29",
    "end": "2027-02-25",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261028144944.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -3190,6 +3232,20 @@
    "theme": "Teaching, curriculum and NEP"
   },
   {
+   "title": "Commerce;Management;Economics and Vocational Education: Transforming Padegogy, Research and Skill Development",
+   "organiser": "Central University of Jammu",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2027-02-01",
+   "end": "2027-02-13",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Research methods and writing"
+  },
+  {
    "title": "Multidisciplinary Refresher Course on AI for Teaching, Research, and Publishing",
    "organiser": "Central University of Kerala",
    "type": "Refresher Course",
@@ -3224,7 +3280,7 @@
    "mode": "Online",
    "start": "2027-02-01",
    "end": "2027-02-13",
-   "brochure": "",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261218150531.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -3398,6 +3454,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Wellbeing, health and yoga"
+  },
+  {
+   "title": "School on Optical Astronomy Techniques",
+   "organiser": "Inter University Centre for Astronomy and Astrophysics, Pune",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-02-02",
+   "end": "2027-02-12",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261218142459.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Sciences and engineering"
   },
   {
    "title": "Development of Indian Sciences: Perspectives from Mathematics, Medicines and Physical Sciences",
