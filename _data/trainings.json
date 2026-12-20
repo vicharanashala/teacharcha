@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4348
+   "count": 4347
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -11,20 +11,6 @@
   }
  },
  "programmes": [
-  {
-   "title": "Guru Dakshta - Faculty Induction Program",
-   "organiser": "Coimbatore Institute of Technology, Coimbatore",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-11-19",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
   {
    "title": "Faculty Induction Programme",
    "organiser": "Hansraj College, New Delhi",
@@ -250,90 +236,6 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "Refresher Course in Life Sciences",
-   "organiser": "Central University of Kerala",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
-  },
-  {
-   "title": "Multidisciplinary Refresher Course (Online) on Innovative Pedagogical Approaches in Higher Education Addressing Learning Needs as per NEP-2020",
-   "organiser": "Central University of Rajasthan, Ajmer",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Teaching, curriculum and NEP"
-  },
-  {
-   "title": "Chemistry: A journey from Fundaments to Innovations",
-   "organiser": "Indian Institute of Teacher Education (IITE), Gandhinagar",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
-  },
-  {
-   "title": "Research Methodology",
-   "organiser": "Mahatma Gandhi Kashi Vidyapeeth , Varanasi",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Research methods and writing"
-  },
-  {
-   "title": "Comparative Literature",
-   "organiser": "Maulana Azad National Urdu University, Hyderabad",
-   "type": "Refresher Course",
-   "mode": "Physical",
-   "start": "2026-12-07",
-   "end": "2026-12-19",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260610170717.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Languages, literature and arts"
-  },
-  {
-   "title": "Hybrid Refresher Course in Yoga",
-   "organiser": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
-   "type": "Refresher Course",
-   "mode": "Hybrid",
-   "start": "2026-12-07",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Wellbeing, health and yoga"
-  },
-  {
    "title": "19th Faculty Induction Programme",
    "organiser": "Sardar Patel University",
    "type": "Faculty Induction Programme",
@@ -346,20 +248,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Education, Psychology & Physical Education (MD)",
-   "organiser": "University of Lucknow",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-07",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Wellbeing, health and yoga"
   },
   {
    "title": "Refresher Course on Digital Pedagogy, AI and Technology Enhanced Learning",
@@ -600,34 +488,6 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "Artificial Intelligence and the Future of Higher Education: Transforming Teaching, Research and Academic Practice",
-   "organiser": "Central University of Haryana",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261127131546.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
-   "title": "STC in Entrepreneurship, Startups, and Industry-Academia Collaboration",
-   "organiser": "Dr. Babasaheb Ambedkar Marathwada University, Chhatrapati Sambhajinagar",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Social sciences, commerce and law"
-  },
-  {
    "title": "Online Short Term Course on Digital Professors: Transforming Higher Education with ICT (6 Working Days)",
    "organiser": "Gujarat University",
    "type": "Short Term Programme / FDP",
@@ -642,20 +502,6 @@
    "theme": "AI, data and digital"
   },
   {
-   "title": "Human Rights & Social Inclusion",
-   "organiser": "Himachal Pradesh University",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Social sciences, commerce and law"
-  },
-  {
    "title": "Geospatial Intelligence and GeoAI Applications for Sustainable Living and Resilient Communities in Higher Education",
    "organiser": "Indian Institute of Technology Kharagpur, Kharagpur",
    "type": "Refresher Course",
@@ -663,20 +509,6 @@
    "start": "2026-12-14",
    "end": "2026-12-26",
    "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261216121756.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
-   "title": "Multiphysics Finite Element Method and Physics-Informed Neural Networks (PINNs)",
-   "organiser": "Indian Institute of Technology Mandi",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261203101528.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -712,34 +544,6 @@
    "theme": "Social sciences, commerce and law"
   },
   {
-   "title": "भारतीय भाषा, साहित्य एवं लोक में ज्ञान परंपरा",
-   "organiser": "Kendriya Hindi Sansthan",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261102121728.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Languages, literature and arts"
-  },
-  {
-   "title": "Reimagining Higher Education through Indian Knowledge Systems: Curriculum Integration and Pedagogical Transformation",
-   "organiser": "National Institute of Educational Planning and Administration, New Delhi",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
    "title": "Faculty Induction Program (Guru Dakshta)",
    "organiser": "National Institute of Technology, Warangal",
    "type": "Faculty Induction Programme",
@@ -752,62 +556,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Short Term Course in Research Methodology",
-   "organiser": "Patna University, Patna",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Research methods and writing"
-  },
-  {
-   "title": "Professional Development Programme for Non-Teaching Staff",
-   "organiser": "Savitribai Phule Pune University, Pune",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Teaching, curriculum and NEP"
-  },
-  {
-   "title": "Towards Inclusive Excellence :Gender Sensitization in Academia",
-   "organiser": "University of Lucknow",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Social sciences, commerce and law"
-  },
-  {
-   "title": "Short Term Course in ICT and AI Tools",
-   "organiser": "University of Rajasthan",
-   "type": "Short Term Programme / FDP",
-   "mode": "Hybrid",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
   },
   {
    "title": "MOOCs, E-content Development and Open Educational Resources",
@@ -1083,20 +831,6 @@
    "start": "2026-12-21",
    "end": "2027-01-19",
    "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261102140245.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "New teacher induction"
-  },
-  {
-   "title": "6th Guru Dakshta (Faculty Induction Programme)",
-   "organiser": "Central University of Haryana",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2026-12-21",
-   "end": "2027-01-18",
-   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -3582,7 +3316,7 @@
    "theme": "Research methods and writing"
   },
   {
-   "title": "27- Residential Faculty Induction Programme",
+   "title": "27- Hybrid Faculty Induction Programme",
    "organiser": "Aligarh Muslim University",
    "type": "Faculty Induction Programme",
    "mode": "Hybrid",
