@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4347
+   "count": 4350
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -11,20 +11,6 @@
   }
  },
  "programmes": [
-  {
-   "title": "Faculty Induction Programme",
-   "organiser": "Hansraj College, New Delhi",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-11-20",
-   "end": "2026-12-20",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
   {
    "title": "Faculty Induction Programme - 15",
    "organiser": "Bharathiar University",
@@ -264,20 +250,6 @@
    "theme": "AI, data and digital"
   },
   {
-   "title": "Materials Science, Nanotechnology and Emerging Applications",
-   "organiser": "Hemvati Nandan Bahuguna University",
-   "type": "Refresher Course",
-   "mode": "Hybrid",
-   "start": "2026-12-08",
-   "end": "2026-12-20",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
-  },
-  {
    "title": "Refresher Course in Library and Information Science – Reskilling of LIS Professionals",
    "organiser": "Pondicherry University, Puducherry",
    "type": "Refresher Course",
@@ -486,20 +458,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Online Short Term Course on Digital Professors: Transforming Higher Education with ICT (6 Working Days)",
-   "organiser": "Gujarat University",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
   },
   {
    "title": "Geospatial Intelligence and GeoAI Applications for Sustainable Living and Resilient Communities in Higher Education",
@@ -834,7 +792,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "New teacher induction"
   },
   {
@@ -848,7 +806,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -862,7 +820,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -876,7 +834,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Research methods and writing"
   },
   {
@@ -1292,7 +1250,7 @@
    "mode": "Hybrid",
    "start": "2027-01-04",
    "end": "2027-01-08",
-   "brochure": "",
+   "brochure": "https://fdp.nitttrchd.ac.in/fdp2025/Upload/2026-2027/CERT-6-I/CERT-6-I_Certificate%20Programme%20on%20Digital%20Pedagogy%2010.3.2026.pdf",
    "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
    "apply_note": "Apply on the NITTTR Chandigarh site",
    "source": "NITTTR Chandigarh",
@@ -1636,6 +1594,20 @@
    "theme": "Teaching, curriculum and NEP"
   },
   {
+   "title": "Sustainable Development Goals (SDGs) in Higher Education",
+   "organiser": "Biju Patnaik University of Technology",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-01-06",
+   "end": "2027-01-12",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Environment and sustainability"
+  },
+  {
    "title": "Refresher Course in IKS : Foundation and Relevance to Modern Management",
    "organiser": "Devi Ahilya University",
    "type": "Refresher Course",
@@ -1810,7 +1782,7 @@
    "mode": "Physical",
    "start": "2027-01-08",
    "end": "2027-01-10",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261205162212.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2230,6 +2202,20 @@
    "mode": "Online",
    "start": "2027-01-18",
    "end": "2027-01-30",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Indian Knowledge Systems"
+  },
+  {
+   "title": "Short Term on Indian Knowledge System (IKS)",
+   "organiser": "Devi Ahilya University",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-01-18",
+   "end": "2027-01-23",
    "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
@@ -2992,6 +2978,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "AI, data and digital"
+  },
+  {
+   "title": "Multidisciplinary Online Short Term Programme on Environmental Consciousness and Sustainable Development",
+   "organiser": "Central University of Rajasthan, Ajmer",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-02-01",
+   "end": "2027-02-06",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Environment and sustainability"
   },
   {
    "title": "Climate Resilience Water Resource Management and Environmental Sustainability: Interdisciplinary Perspectives and Emerging Approaches",
