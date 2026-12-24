@@ -923,6 +923,16 @@ $tr-colours: (
 .ta-tr-card-count { margin-top: auto; padding-top: 0.4rem; font-size: 0.9rem; strong { font-size: 1.6rem; margin-right: 0.15rem; } }
 .ta-tr-card-sub { font-size: 0.8rem; opacity: 0.85; }
 
+// Starting soon strip
+.ta-tr-soon {
+  display: flex; align-items: center; gap: 1rem; width: 100%; margin-top: 1.4rem; padding: 1rem 1.2rem; border: 0; border-radius: 14px;
+  background: var(--tr-bg); color: var(--tr-ink); font: inherit; text-align: left; cursor: pointer;
+  > i:first-child { font-size: 2rem; }
+  > i:last-child { margin-left: auto; font-size: 1.3rem; }
+  &:hover { box-shadow: 0 10px 22px rgba(20, 52, 58, 0.14); }
+  &:focus-visible { outline: 3px solid var(--tr-ink); outline-offset: 2px; }
+}
+
 // An opened group
 .ta-tr-open {
   margin: 1.4rem 0 1rem; padding: 1rem 1.2rem; border-radius: 14px; background: var(--tr-bg); color: var(--tr-ink);

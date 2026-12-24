@@ -85,6 +85,17 @@ description: Faculty training programmes and FDPs running across India, gathered
     p.length = p.days <= 8 ? LENGTHS[0] : p.days <= 16 ? LENGTHS[1] : LENGTHS[2];
     p.month = MONTHS[+p.start.slice(5, 7) - 1] + ' ' + p.start.slice(0, 4);
   });
+  // "Starting soon" = starts after today and within the next 14 days, by the visitor's own date.
+  function stamp(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  var SOON = 'Starting in the next two weeks';
+  var now = new Date(), today = stamp(now), limit = stamp(new Date(now.getFullYear(), now.getMonth(), now.getDate() + 14));
+  function isSoon(p) { return p.start > today && p.start <= limit; }
+  function calendarLink(p) {
+    var after = new Date(p.end + 'T00:00:00Z'); after.setUTCDate(after.getUTCDate() + 1);
+    return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(p.title) +
+      '&dates=' + p.start.replace(/-/g, '') + '/' + after.toISOString().slice(0, 10).replace(/-/g, '') +
+      '&details=' + encodeURIComponent(p.organiser + ' (' + p.mode + '). ' + p.apply_note + ': ' + p.link + ' Check the dates with the organiser.');
+  }
   function fill(select, key) {
     all.map(function (p) { return p[key]; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).sort()
       .forEach(function (v) { var o = document.createElement('option'); o.value = v; o.textContent = v; select.appendChild(o); });
@@ -121,7 +132,8 @@ description: Faculty training programmes and FDPs running across India, gathered
       '<p class="ta-tr-org">' + esc(p.organiser) + '</p>' +
       '<p class="ta-tr-foot"><span class="ta-tr-tag">' + esc(state.by === 'theme' ? p.type : p.theme) + '</span>' +
         '<a href="' + esc(p.link) + '" target="_blank" rel="noopener noreferrer">Apply <i class="ph ph-arrow-square-out" aria-hidden="true"></i><span class="ta-visually-hidden"> (' + esc(p.apply_note) + ', opens in a new tab)</span></a>' +
-        (p.brochure ? '<a href="' + esc(p.brochure) + '" target="_blank" rel="noopener noreferrer">Brochure</a>' : '') + '</p>' +
+        (p.brochure ? '<a href="' + esc(p.brochure) + '" target="_blank" rel="noopener noreferrer">Brochure</a>' : '') +
+        '<a href="' + esc(calendarLink(p)) + '" target="_blank" rel="noopener noreferrer">Add to Google Calendar<span class="ta-visually-hidden"> (opens in a new tab)</span></a></p>' +
       '</article>';
   }
   function list(items, look, title, back) {
@@ -142,12 +154,15 @@ description: Faculty training programmes and FDPs running across India, gathered
     if (state.by === 'length') order = LENGTHS.filter(function (k) { return groups[k]; });
     if (state.by === 'month' && groups['Under way now']) order = ['Under way now'].concat(order.filter(function (k) { return k !== 'Under way now'; }));
 
+    var soon = hits.filter(isSoon);
+    if (state.group === SOON) { view.innerHTML = list(soon, ['c2', 'ph-calendar-check'], SOON, true); return; }
     if (state.group) {
       var i = order.indexOf(state.group);
       view.innerHTML = list(groups[state.group] || [], lookOf(state.group, Math.max(i, 0)), state.group, true);
       return;
     }
-    view.innerHTML = '<p class="ta-tr-count">' + plural(hits.length) + ' in ' + order.length + ' groups. Pick one to see its programmes.</p>' +
+    view.innerHTML = (soon.length ? '<button type="button" class="ta-tr-soon c2" data-group="' + SOON + '"><i class="ph-duotone ph-calendar-check" aria-hidden="true"></i><span><strong>' + SOON + '</strong><br>' + plural(soon.length) + '. Check whether applications are still open.</span><i class="ph ph-arrow-right" aria-hidden="true"></i></button>' : '') +
+      '<p class="ta-tr-count">' + plural(hits.length) + ' in ' + order.length + ' groups. Pick one to see its programmes.</p>' +
       '<div class="ta-tr-cards">' + order.map(function (k, i) {
         var look = lookOf(k, i), g = groups[k];
         var online = g.filter(function (p) { return p.mode === 'Online'; }).length;

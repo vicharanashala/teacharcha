@@ -57,10 +57,23 @@ description: Classroom situations, useful readings and teachers' own work. Maint
   </div>
 </section>
 
+{% assign upcoming = site.data.trainings.programmes | where: "running", false %}
+<section class="ta-section">
+  <h2>Looking for an FDP or refresher course?</h2>
+  <article class="ta-training">
+    <i class="ph ph-calendar-check" aria-hidden="true"></i>
+    <div>
+      <h3>{{ upcoming.size }} upcoming faculty trainings, in one place</h3>
+      <p>Programmes from across India, gathered from public pages and updated every day. Search by topic, mode or month, then apply on the organiser's own site.</p>
+      <a class="ta-button" href="{{ '/trainings/' | relative_url }}">Find a training</a>
+    </div>
+  </article>
+</section>
+
 {% assign latest = site.resources | sort: "added" | reverse | first %}
 {% if latest %}
 <section class="ta-section">
-  <h2>This week's situation</h2>
+  <h2>Step into a classroom moment</h2>
   <div class="ta-resource-list">
     {% include resource-card.html resource=latest %}
   </div>

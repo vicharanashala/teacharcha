@@ -20,6 +20,17 @@ collections:
     output: true
     permalink: /resources/:name/
 
+# Picture shown when a link to the site is shared (WhatsApp, LinkedIn and so on).
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/images/share-preview.png
+        width: 1200
+        height: 630
+        alt: "Teacharcha: every teacher knows the what do I do now moment"
+
 plugins:
   - jekyll-feed
   - jekyll-seo-tag

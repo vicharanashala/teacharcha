@@ -5,7 +5,7 @@
   </div>
 </footer>
 
-<!-- Visit counter. To switch it on, put the GoatCounter code in _config.yml (goatcounter). -->
+<!-- Visit counter. To switch it on, put the GoatCounter code in _config.yml (goatcounter). Until then nothing shows. -->
 {% if site.goatcounter and site.goatcounter != "" %}
   <p class="ta-visits" id="ta-visits" hidden><i class="ph ph-eye" aria-hidden="true"></i> <strong id="ta-visits-count"></strong> page visits so far</p>
   <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -19,6 +19,4 @@
       })
       .catch(function () {});
   </script>
-{% else %}
-  <p class="ta-visits"><i class="ph ph-eye" aria-hidden="true"></i> Visit count starts at launch</p>
 {% endif %}

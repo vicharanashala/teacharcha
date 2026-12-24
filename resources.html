@@ -5,6 +5,7 @@ permalink: /resources/
 description: Training programmes and FDPs for teachers, with readings, podcasts and videos.
 ---
 
+{% assign upcoming = site.data.trainings.programmes | where: "running", false %}
 <section class="ta-page-hero">
   <p class="ta-kicker">Resources</p>
   <h1>What do you need today?</h1>
@@ -14,7 +15,7 @@ description: Training programmes and FDPs for teachers, with readings, podcasts 
 <nav class="ta-paths" aria-label="Types of resources">
   <a class="ta-path" href="#training">
     <i class="ph ph-graduation-cap" aria-hidden="true"></i>
-    <span><strong>Training programmes and FDPs</strong><small>400+ FDPs across India, updated daily</small></span>
+    <span><strong>Training programmes and FDPs</strong><small>{{ upcoming.size }} upcoming, updated daily</small></span>
     <i class="ph ph-arrow-down ta-path-go" aria-hidden="true"></i>
   </a>
   <a class="ta-path ta-path-warm" href="#readings">
@@ -30,7 +31,7 @@ description: Training programmes and FDPs for teachers, with readings, podcasts 
     <i class="ph ph-calendar-check" aria-hidden="true"></i>
     <div>
       <h3>Find a faculty training</h3>
-      <p>{{ site.data.trainings.programmes | size }} refresher courses, short-term programmes and FDPs from across India, gathered from public pages and updated every day. Search by topic, mode or month.</p>
+      <p>{{ upcoming.size }} upcoming refresher courses, short-term programmes and FDPs from across India, gathered from public pages and updated every day. Search by topic, mode or month.</p>
       <a class="ta-button" href="{{ '/trainings/' | relative_url }}">See all current trainings</a>
     </div>
   </article>
