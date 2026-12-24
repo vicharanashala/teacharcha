@@ -1,6 +1,7 @@
 ---
 layout: resource
 published: true
+ai_note: "This story was written by AI. Please don't treat it as a rule."
 title: "Report number 41"
 teaser: "It's 9:40 at night, and Asha ma'am has reached a report that is far too good for the student who wrote it. What would you do?"
 scene: "report-41-scene.svg"
