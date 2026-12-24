@@ -16,7 +16,7 @@ layout: default
   </header>
 
   {% if page.ai_note %}
-    <p class="ta-tr-note ta-ai-note"><i class="ph ph-info" aria-hidden="true"></i> <span>{{ page.ai_note | escape }} If something looks wrong or could be better, <a href="https://vicharanashala.ai/contact/">report it or suggest a change</a>.</span></p>
+    <p class="ta-tr-note ta-ai-note"><i class="ph ph-info" aria-hidden="true"></i> <span>{{ page.ai_note | escape }} If something looks wrong or could be better, <a href="{% if site.community_form and site.community_form != '' %}{{ site.community_form }}{% else %}https://vicharanashala.ai/contact/{% endif %}">report it or suggest a change</a>.</span></p>
   {% endif %}
 
   <section class="ta-choose">
