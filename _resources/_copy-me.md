@@ -67,6 +67,8 @@ ideas:
   - day: "Which day of the story"
     heading: "Key idea"
     text: "One line in our own words."
+support_note: ""   # Only for sensitive topics: where to find help. Leave out otherwise.
+ai_note: ""  # Optional. A disclaimer shown under the opening. A link to report or suggest changes is added after it.
 graphic: ""
 graphic_description: ""
 try_this: "One small thing a teacher can do this week."
