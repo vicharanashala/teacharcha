@@ -1,0 +1,26 @@
+<!-- "Your turn": invites teachers to answer the story, and shows replies whose writers have agreed.
+     Replies live in the story's own file, under "replies". Only those with permission_given: true appear. -->
+{% if site.community_form and site.community_form != "" %}
+  {% assign answer_link = site.community_form %}
+{% else %}
+  {% assign answer_link = "https://vicharanashala.ai/contact/" %}
+{% endif %}
+{% assign replies = page.replies | where: "permission_given", true %}
+<section class="ta-turn" id="your-turn">
+  <p class="ta-kicker">Your turn</p>
+  <h2>{{ page.your_turn | default: "Has this happened in your class? What did you do?" | escape }}</h2>
+  {% if replies and replies.size > 0 %}
+    <div class="ta-replies">
+      {% for reply in replies %}
+        <figure class="ta-reply">
+          <blockquote>{{ reply.text | escape }}</blockquote>
+          <figcaption>{{ reply.name | default: "A teacher" | escape }}{% if reply.teaches %}, {{ reply.teaches | escape }}{% endif %}</figcaption>
+        </figure>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>Two or three lines are enough. What went wrong is as useful as what worked.</p>
+  {% endif %}
+  <a class="ta-button ta-button-warm" href="{{ answer_link }}">Share what you did</a>
+  <p class="ta-turn-note">The lab team reads every reply. We show it here only if you agree, with your name or without it. Please leave out names of students and colleagues.</p>
+</section>

@@ -120,4 +120,5 @@ graphic: "ai-future-of-pedagogy.svg"
 graphic_description: "Two paths from the same lab report. In the crutch path, AI writes the analysis, the report looks perfect, and Lalita can't explain it. In the scaffold path, AI explains the manual, Lalita works out the analysis, and she can explain and defend it."
 
 try_this: "Pick one assignment. If AI could do it in a minute, change one thing so the thinking shows: a short log, a viva, or an AI answer to argue with."
+your_turn: "Have you had a Report number 41? What did you do?"
 ---
