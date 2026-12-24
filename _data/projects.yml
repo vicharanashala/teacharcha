@@ -25,3 +25,25 @@
 #   link: "https://the-open-link-to-the-resource"
 #   image: ""
 #   permission_given: false
+
+- title: "Line Integrals and Work Done"
+  teacher: "Dr. N. Vigneswar"
+  institution: "Srinivasa Ramanujan Centre, SASTRA Deemed University, Kumbakonam"
+  subject: "Mathematics"
+  level: "First-year engineering"
+  type: "Interactive lesson"
+  summary: "One force, three paths, three different answers. Students work through the example step by step, check it with a calculator, then try a quiz and a worksheet. Fits a 50 to 60 minute class."
+  link: "https://vicharanashala.github.io/teacharcha/projects/line-integrals/"
+  image: "line-integrals.png"
+  permission_given: true   # by email, 24 December 2026, with name and institution
+
+- title: "The Mutual Fund Classroom Lab"
+  teacher: "Devdatta Tare"
+  institution: "Gondwana University, Gadchiroli"
+  subject: "Commerce"
+  level: "B.Com and M.Com"
+  type: "Interactive lesson"
+  summary: "Students divide an imaginary ₹1,00,000 among three kinds of funds and defend their choice, then see how time and cost change the result. Includes a quiz and a teacher guide for 60 to 90 minutes. For learning only, not investment advice."
+  link: "https://vicharanashala.github.io/teacharcha/projects/mutual-fund-lab/"
+  image: "mutual-fund-lab.png"
+  permission_given: true   # by email, 24 December 2026, with name and institution

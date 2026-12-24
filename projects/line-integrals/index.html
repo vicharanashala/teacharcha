@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering Mathematics | Line Integrals and Work Done</title>
+<style>
+:root{--navy:#17324d;--teal:#087e8b;--light:#eef6f7;--ink:#243342;--muted:#5c6b78;--line:#d7e1e6;--gold:#f2b84b;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#f5f8fa}
+header{background:linear-gradient(125deg,#17324d,#087e8b);color:white;padding:34px 18px}
+header .wrap,main{max-width:980px;margin:auto}
+header p{color:#e0edf1;margin:7px 0}
+h1{margin:10px 0 4px;font-size:clamp(1.8rem,4vw,2.55rem);line-height:1.2}
+h2{color:var(--navy);margin:0 0 12px;font-size:1.35rem}
+h3{color:var(--navy);margin:18px 0 8px}
+main{padding:22px 16px 48px}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;margin:16px 0;box-shadow:0 3px 12px #17324d0c}
+.tag{display:inline-block;background:#dff2f1;color:#075d66;padding:4px 10px;border-radius:20px;font-size:.85rem;font-weight:bold}
+.formula{background:var(--light);border-left:4px solid var(--teal);padding:13px 16px;border-radius:8px;font-size:1.08rem;font-weight:bold;overflow-wrap:anywhere;margin:12px 0}
+.small{color:var(--muted);font-size:.93rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+label{display:block;font-weight:bold;margin:8px 0 4px}
+select,input{width:100%;padding:10px;border:1px solid #aebdc6;border-radius:8px;font-size:1rem;background:white;color:var(--ink)}
+button{background:var(--teal);color:white;border:0;padding:11px 16px;border-radius:8px;font-size:1rem;font-weight:bold;cursor:pointer;margin:8px 6px 0 0}
+button.secondary{background:#e8eff3;color:var(--navy)}
+button:hover{filter:brightness(.95)}
+table{border-collapse:collapse;width:100%;margin-top:12px}
+th,td{padding:9px;border:1px solid var(--line);text-align:left}
+th{background:var(--light)}
+.question{padding:14px 0;border-top:1px solid var(--line)}
+.option{display:flex;gap:9px;align-items:flex-start;font-weight:normal;margin:7px 0}
+.option input{width:auto;margin-top:5px}
+.answer{font-weight:bold;color:#075d66}
+.callout{background:#fff8e8;border-left:4px solid var(--gold);padding:12px 15px;border-radius:8px}
+footer{text-align:center;color:var(--muted);padding:20px}
+a{color:#087e8b}
+@media(max-width:600px){.card{padding:17px}.table-wrap{overflow-x:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="tag">Semester I · Unit IV · Vector Calculus</span>
+<h1>Line Integrals and Work Done by a Force</h1>
+<p>An interactive learning resource for first-year engineering students</p>
+</div></header>
+<main>
+<section class="card">
+<h2>1. Learning outcomes</h2>
+<p>After completing this resource, you should be able to:</p>
+<ul>
+<li>explain a line integral in the context of a force acting along a path;</li>
+<li>evaluate work using the line-integral expression;</li>
+<li>parameterise simple curves joining two points;</li>
+<li>compare work along different paths and discuss path dependence.</li>
+</ul>
+<p class="small"><b>Suggested use:</b> One 50–60 minute class. Students should know basic integration and vectors.</p>
+</section>
+
+<section class="card">
+<h2>2. The central idea</h2>
+<p>When a force varies from point to point, the work done while moving an object along a curve is found by adding the small contributions of force along the direction of motion.</p>
+<div class="formula">W = ∫<sub>C</sub> F · dr = ∫<sub>C</sub> (P dx + Q dy)</div>
+<p>For a two-dimensional force field <b>F = P(x,y)i + Q(x,y)j</b>, the curve C describes the path followed by the object. The dot product means that only the component of force along the small displacement contributes to work.</p>
+<div class="callout"><b>Key point:</b> If the work values along two paths with the same starting and ending points are different, the work is path-dependent.</div>
+</section>
+
+<section class="card">
+<h2>3. Worked example: compare three paths</h2>
+<p>Consider the force field <b>F = x² i + xy² j</b>. Calculate the work done in moving an object from <b>(0,0)</b> to <b>(1,1)</b> along each of the paths <b>y = x</b>, <b>y = x²</b> and <b>y = x³</b>.</p>
+<div class="callout"><b>Step 1 – Write the line-integral formula.</b><br>
+Here P(x,y) = x² and Q(x,y) = xy². Therefore,<br>
+<b>W = ∫<sub>C</sub> F · dr = ∫<sub>C</sub> (P dx + Q dy) = ∫<sub>C</sub> (x² dx + xy² dy).</b>
+</div>
+<h3>Step 2 – Use a common parameterisation</h3>
+<p>All three curves can be represented by <b>x = t, y = tⁿ</b>, with <b>0 ≤ t ≤ 1</b>. The values n = 1, 2 and 3 represent y = x, y = x² and y = x³, respectively.</p>
+<p>Differentiate the coordinates: <b>dx = dt</b> and <b>dy = n t<sup>n−1</sup> dt</b>.</p>
+<h3>Step 3 – Substitute into the force field and the line integral</h3>
+<p>Since x = t and y = tⁿ, we get <b>x² = t²</b> and <b>xy² = t · (tⁿ)² = t<sup>2n+1</sup></b>. Hence,</p>
+<div class="formula">W = ∫₀¹ [t²(1) + t<sup>2n+1</sup>(n t<sup>n−1</sup>)] dt<br>
+= ∫₀¹ (t² + n t<sup>3n</sup>) dt</div>
+<h3>Step 4 – Integrate</h3>
+<div class="formula">W = [t³/3 + n t<sup>3n+1</sup>/(3n+1)]₀¹<br>
+= 1/3 + n/(3n+1)</div>
+<h3>Step 5 – Evaluate each path</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Path</th><th>Substitution</th><th>Work calculation</th><th>Work done</th></tr></thead>
+<tbody>
+<tr><td><b>y = x</b><br>n = 1</td><td>x = t, y = t<br>dx = dt, dy = dt</td><td>1/3 + 1/(3·1+1)<br>= 1/3 + 1/4</td><td><b>7/12</b><br>≈ 0.5833</td></tr>
+<tr><td><b>y = x²</b><br>n = 2</td><td>x = t, y = t²<br>dx = dt, dy = 2t dt</td><td>1/3 + 2/(3·2+1)<br>= 1/3 + 2/7</td><td><b>13/21</b><br>≈ 0.6190</td></tr>
+<tr><td><b>y = x³</b><br>n = 3</td><td>x = t, y = t³<br>dx = dt, dy = 3t² dt</td><td>1/3 + 3/(3·3+1)<br>= 1/3 + 3/10</td><td><b>19/30</b><br>≈ 0.6333</td></tr>
+</tbody></table></div>
+<div class="callout"><b>Step 6 – Interpret the results.</b><br>
+All three paths have the same starting and ending points, but the calculated work values are different. Thus, the work depends on the path followed for this force field and these paths.</div>
+<p class="small"><b>Check your understanding:</b> In Step 3, identify where the factor n t<sup>n−1</sup> comes from. It is the derivative dy/dt and represents the change in the y-coordinate along the chosen path.</p>
+</section>
+
+<section class="card">
+<h2>4. Interactive path calculator</h2>
+<p>Choose one of the paths and calculate the work. The calculator uses the parameterisation x = t, y = tⁿ, for 0 ≤ t ≤ 1.</p>
+<div class="grid">
+<div><label for="path">Choose a path</label>
+<select id="path"><option value="1">y = x (n = 1)</option><option value="2">y = x² (n = 2)</option><option value="3">y = x³ (n = 3)</option></select></div>
+<div><label for="digits">Decimal places</label>
+<select id="digits"><option value="4">4</option><option value="6" selected>6</option><option value="8">8</option></select></div>
+</div>
+<button onclick="calculateWork()">Calculate work</button>
+<button class="secondary" onclick="resetCalculator()">Reset</button>
+<div id="calcResult" aria-live="polite"></div>
+<p class="small">Try all three paths. Compare the results and explain what they tell you about path dependence.</p>
+</section>
+
+<section class="card">
+<h2>5. Check your understanding</h2>
+<div class="question"><p><b>Q1.</b> In the expression W = ∫<sub>C</sub> F · dr, what does C represent?</p>
+<label class="option"><input type="radio" name="q1" value="a"> The path followed by the object</label>
+<label class="option"><input type="radio" name="q1" value="b"> The magnitude of the force only</label>
+<label class="option"><input type="radio" name="q1" value="c"> The final velocity of the object</label></div>
+<div class="question"><p><b>Q2.</b> For x = t and y = t², what is dy?</p>
+<label class="option"><input type="radio" name="q2" value="a"> dt</label>
+<label class="option"><input type="radio" name="q2" value="b"> 2t dt</label>
+<label class="option"><input type="radio" name="q2" value="c"> t² dt</label></div>
+<div class="question"><p><b>Q3.</b> If work between the same endpoints differs along two paths, what can we conclude?</p>
+<label class="option"><input type="radio" name="q3" value="a"> Work is path-dependent for those paths</label>
+<label class="option"><input type="radio" name="q3" value="b"> The force must be zero everywhere</label>
+<label class="option"><input type="radio" name="q3" value="c"> The endpoints are necessarily different</label></div>
+<button onclick="checkQuiz()">Check answers</button>
+<button class="secondary" onclick="resetQuiz()">Try again</button>
+<p id="quizResult" class="answer" aria-live="polite"></p>
+</section>
+
+<section class="card">
+<h2>6. Practice worksheet</h2>
+<ol>
+<li>For F = 2x i + 3y j, set up the line integral for the path y = x from (0,0) to (1,1). Evaluate it.</li>
+<li>For the force field F = x i + y j, evaluate the work along the straight-line path x = t, y = t from (0,0) to (1,1).</li>
+<li>Explain why parameterisation is useful when evaluating a line integral.</li>
+</ol>
+<p class="small"><b>Instruction:</b> Show the parameterisation, differentials, substitution and integration steps in your notebook.</p>
+</section>
+
+<section class="card">
+<h2>7. Engineering case for discussion</h2>
+<p><b>Scenario:</b> A small automated inspection robot moves from one point on a factory floor to another. During its motion, it experiences a position-dependent force due to an external field.</p>
+<ul>
+<li>Would the work done necessarily be the same if the robot follows two different routes?</li>
+<li>What mathematical information would you need to calculate the work along each route?</li>
+<li>How could comparing the work along two routes help an engineer understand the force field?</li>
+</ul>
+<p><b>Class activity:</b> Work in groups. Assign each group one of the three paths in Section 3. Each group presents its parameterisation and work calculation. Compare the results as a class.</p>
+</section>
+
+<section class="card">
+<h2>8. Reflection</h2>
+<p>In two or three sentences, explain the physical meaning of a line integral. Why is it important to specify the path when calculating work in a path-dependent force field?</p>
+</section>
+<footer>AI-assisted teaching-learning resource · First-Year Engineering Mathematics · Semester I</footer>
+</main>
+<script>
+function calculateWork(){
+ const n=Number(document.getElementById('path').value);
+ const digits=Number(document.getElementById('digits').value);
+ const work=1/3+n/(3*n+1);
+ const fraction=n===1?'7/12':n===2?'13/21':'19/30';
+ const path=n===1?'y = x':n===2?'y = x²':'y = x³';
+ document.getElementById('calcResult').innerHTML=
+ `<div class="formula"><b>Selected path:</b> ${path}<br>W = 1/3 + ${n}/(${3*n+1}) = ${fraction}<br><span class="answer">Work done ≈ ${work.toFixed(digits)}</span></div>`;
+}
+function resetCalculator(){document.getElementById('path').value='1';document.getElementById('digits').value='6';document.getElementById('calcResult').innerHTML='';}
+function checkQuiz(){
+ const key={q1:'a',q2:'b',q3:'a'};let score=0;let answered=0;
+ for(const q of Object.keys(key)){const choice=document.querySelector(`input[name="${q}"]:checked`);if(choice){answered++;if(choice.value===key[q])score++;}}
+ const msg=answered<3?'Please answer all three questions before checking.':`You scored ${score} out of 3. ${score===3?'Excellent work!':'Review the relevant sections and try again.'}`;
+ document.getElementById('quizResult').textContent=msg;
+}
+function resetQuiz(){document.querySelectorAll('input[type="radio"]').forEach(x=>x.checked=false);document.getElementById('quizResult').textContent='';}
+</script>
+</body>
+</html>
