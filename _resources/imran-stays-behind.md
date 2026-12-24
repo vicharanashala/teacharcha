@@ -6,6 +6,9 @@ ai_note: "This story was written by AI, and no counsellor has checked it. Please
 title: "Imran stays behind"
 teaser: "Class is over and the next one starts in ten minutes. Imran hasn't left his seat, and he is close to tears. What would you do?"
 scene: "imran-stays-behind-scene.svg"
+scene_focus: "72% 50%"
+home_heading: "Imran stays behind. Your next class starts in ten minutes."
+home_text: "He is close to tears. What would you do?"
 scene_description: "An empty classroom after a lecture. One bag is still on a bench, and the clock shows ten minutes to eleven."
 categories: ["Well-being", "Teaching and learning"]
 added: "2026-12-24"
@@ -31,6 +34,7 @@ bridge: "Keep your answer in mind and follow Asha's week."
 
 chapters:
   - day: "Monday, 10:52 am"
+    short: "Mon 10:52"
     title: "Ten minutes"
     story:
       - "Asha sits down on the next bench. She says she has noticed he's been away, and that she's glad he stayed. She asks what he meant, and listens."
@@ -39,6 +43,7 @@ chapters:
     answer: "She noticed, asked and listened. Imran now has one person who knows, and a time to meet."
 
   - day: "Monday, lunch break"
+    short: "Mon lunch"
     title: "Where do I stop?"
     story:
       - "Asha writes to Joseph sir. She doesn't name the student."
@@ -63,6 +68,7 @@ chapters:
     answer: "Listening and adjusting the work are within Asha's reach. Treatment belongs to someone trained for it."
 
   - day: "Monday, 4 pm"
+    short: "Mon 4 pm"
     title: "\"But I only want to talk to you\""
     story:
       - "Asha offers new dates for the two submissions. Then she brings up the counsellor, and Imran shakes his head. He trusts her, not a stranger."
@@ -78,6 +84,7 @@ chapters:
     answer: "In many colleges, nobody. One colleague who asks is a good start."
 
   - day: "Three weeks later"
+    short: "3 weeks later"
     title: "The third row"
     story:
       - "Imran is back, in the third row. He has submitted one report and still owes the other. Some mornings he doesn't come. He sees the counsellor every week, and he still says hello to Asha."
@@ -103,8 +110,14 @@ ideas:
     heading: "Teachers need care too"
     text: "Some teachers were distressed after supporting students. The review asks universities to support them as well."
 
-graphic: "listen-adjust-connect.svg"
-graphic_description: "Three steps a teacher can take. Listen: notice, ask and give time. Adjust: change a deadline or a task. Connect: with the student's permission, take them to trained help."
+three_circles:
+  - name: "Listen"
+    text: "Notice, ask, give ten minutes"
+  - name: "Adjust"
+    text: "Change a deadline or a task"
+  - name: "Connect"
+    text: "With permission, take them to trained help"
+three_circles_line: "You can be the first person they tell, without being the only one who helps."
 
 support_note: "If a student needs someone to talk to, Tele MANAS is the Government of India's free mental health helpline, open day and night: call 14416. If a student says they don't feel safe, or you aren't sure, stay with them, call 112 or your college's emergency contact, and tell your head of department. In an emergency, don't wait for the student's permission to call for help."
 

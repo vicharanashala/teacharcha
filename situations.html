@@ -1,0 +1,20 @@
+---
+layout: mist
+look: situations
+title: Situations
+permalink: /situations/
+description: Classroom moments to think through, each with a reading that helps.
+---
+{% assign newest = site.resources | sort: "added" | reverse %}{% assign first = newest | first %}
+<div class="hero"><div><h1>What would you do?</h1><p class="lead">Step into a classroom moment, make your call, then see what a good reading adds to it.</p><a class="btn" href="#{{ first.slug }}">Start with the newest</a></div>
+<div class="stage"><span class="ring r1"></span><span class="ring r2"></span>{% for s in newest limit: 2 %}<a class="door d{{ forloop.index }}" href="#{{ s.slug }}"><i><img src="{{ '/assets/images/resources/' | append: s.scene | relative_url }}" alt="" style="object-position:{{ s.scene_focus | default: '50% 50%' }}"></i><b>{{ s.title | escape }}</b></a>{% endfor %}</div></div>
+{% for s in newest %}
+{% assign lead_key = s.lead | default: "asha" %}{% assign lead = site.data.cast | where: "key", lead_key | first %}
+<section class="sit {% cycle 'one', 'two' %}" id="{{ s.slug }}"><div class="in"><div class="pic rv"><img src="{{ '/assets/images/resources/' | append: s.scene | relative_url }}" alt="{{ s.scene_description | escape }}"></div><div class="rv"><p class="time">{{ s.opening_day | escape }}</p><h2>{{ s.title | escape }}</h2>{% for p in s.case %}<p class="t">{{ p | escape }}</p>{% endfor %}<h3>{{ s.ask | default: "What would you do?" | escape }}</h3>
+<div class="ch">{% for choice in s.choices %}<details name="{{ s.slug }}"><summary>{{ choice.label | escape }}</summary><div><p>{{ choice.cost | escape }}</p><p class="r">{{ choice.response | escape }}</p></div></details>{% endfor %}</div>
+<a class="btn" href="{{ s.url | relative_url }}">Follow {{ lead.short }}'s week</a>{% if s.ai_note %}<p class="ai">{{ s.ai_note | escape }}</p>{% endif %}</div></div></section>
+{% endfor %}
+<section class="how"><div class="in"><h2 class="rv">One moment, one week, one reading</h2><ol class="steps rv"><li><strong>Make your call</strong><span>Pick what you would do before you read on.</span></li><li><strong>Follow the week</strong><span>See what Asha tries, and what doesn't work.</span></li><li><strong>Meet the reading</strong><span>Find the research behind the story, and one thing to try.</span></li></ol></div></section>
+<section class="staff"><div class="in"><h2 class="rv">Meet the staffroom</h2><p class="t rv">Four teachers at one government college. Their stories are invented, and you may recognise every one of them.</p><div class="cast rv">{% for person in site.data.cast %}<div><i aria-hidden="true" class="who-{{ person.key }}">{{ person.initial | escape }}</i><strong>{{ person.name | escape }}</strong><span>{{ person.about | escape }}</span></div>{% endfor %}</div></div></section>
+<section class="end"><div class="in"><h2 class="rv">Would you rather think it through with others?</h2><p class="t rv">Bring a moment from your own class to a small circle of teachers.</p><a class="btn" href="{{ '/circles/' | relative_url }}">See how a circle works</a></div></section>
+<script>document.querySelectorAll('.sit').forEach(function(s){var a=s.querySelector('.btn'),u=a.getAttribute('href');s.querySelectorAll('details').forEach(function(d,i){d.addEventListener('toggle',function(){if(d.open)a.href=u+'?c='+i})})});</script>

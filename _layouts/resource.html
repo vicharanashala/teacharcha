@@ -1,119 +1,44 @@
 ---
-layout: default
+layout: mist
 ---
-<article class="ta-story">
-  <a class="ta-back" href="{{ '/resources/' | relative_url }}"><i class="ph ph-arrow-left" aria-hidden="true"></i> All situations</a>
+{% assign lead_key = page.lead | default: "asha" %}{% assign lead = site.data.cast | where: "key", lead_key | first %}
+{% assign form = "https://vicharanashala.ai/contact/" %}{% if site.community_form and site.community_form != "" %}{% assign form = site.community_form %}{% endif %}
+<div class="hero"><div><a class="back" href="{{ '/situations/' | relative_url }}">All situations</a><p class="time">{{ page.opening_day | escape }}</p><h1>{{ page.title | escape }}</h1>{% for p in page.case %}<p class="c">{{ p | escape }}</p>{% endfor %}</div>
+<div class="stage"><span class="ring r1"></span><span class="ring r2"></span><div class="round"><img src="{{ '/assets/images/resources/' | append: page.scene | relative_url }}" alt="{{ page.scene_description | escape }}" style="object-position:{{ page.scene_focus | default: '50% 50%' }}"></div></div></div>
 
-  <header class="ta-case">
-    <div class="ta-case-text">
-      <p class="ta-kicker">{{ page.opening_day | escape }}</p>
-      <h1>{{ page.title | escape }}</h1>
-      {% for paragraph in page.case %}<p>{{ paragraph | escape }}</p>{% endfor %}
-    </div>
-    {% if page.scene and page.scene != "" %}
-      <img src="{{ '/assets/images/resources/' | append: page.scene | relative_url }}" alt="{{ page.scene_description | escape }}">
-    {% endif %}
-  </header>
+<section class="choose" id="choose"><div class="in"><h2 class="rv">{{ page.ask | default: "What would you do?" | escape }}</h2><p class="t rv">Pick one before you read on.</p>
+<div class="cards">{% for choice in page.choices %}<button type="button" aria-pressed="false"><strong>{{ choice.label | escape }}</strong><span class="ans"><span>{{ choice.cost | escape }}</span><b>{{ choice.response | escape }}</b></span></button>{% endfor %}</div>
+<a class="btn go" href="#d0">Follow {{ lead.short }}'s week</a>
+{% if page.ai_note %}<p class="ai">{{ page.ai_note | escape }} If something looks wrong or could be better, <a href="{{ form }}" target="_blank" rel="noopener noreferrer">report it or suggest a change</a>.</p>{% endif %}</div></section>
 
-  {% if page.ai_note %}
-    <p class="ta-tr-note ta-ai-note"><i class="ph ph-info" aria-hidden="true"></i> <span>{{ page.ai_note | escape }} If something looks wrong or could be better, <a href="{% if site.community_form and site.community_form != '' %}{{ site.community_form }}{% else %}https://vicharanashala.ai/contact/{% endif %}">report it or suggest a change</a>.</span></p>
-  {% endif %}
+<div class="week"><nav class="rail" aria-label="The days of the story">{% for c in page.chapters %}{% assign n = forloop.index0 | modulo: 5 %}<a class="d{{ n }}" href="#d{{ forloop.index0 }}"><i></i><span>{{ c.short | default: c.day | escape }}</span></a>{% endfor %}</nav>
+{% for c in page.chapters %}{% assign n = forloop.index0 | modulo: 5 %}
+<section class="ch d{{ n }}" id="d{{ forloop.index0 }}"><div class="in"><div class="day"><p>{{ c.day | escape }}</p><h2>{{ c.title | escape }}</h2></div><div class="tx rv">{% for p in c.story %}<p>{{ p | escape }}</p>{% endfor %}
+{% if c.messages %}{% assign contact = site.data.cast | where: "key", c.chat_with | first %}<div class="chat rv" role="group" aria-label="Chat between {{ lead.short }} and {{ contact.name | escape }}"><div class="ct"><i class="who-{{ contact.key }}" aria-hidden="true">{{ contact.initial }}</i>{{ contact.name | escape }}</div>{% for m in c.messages %}{% assign person = site.data.cast | where: "key", m.who | first %}<p class="m{% if m.who == lead_key %} me{% endif %}" style="--n:{{ forloop.index0 }}"><span class="vh">{{ person.short | escape }}: </span>{{ m.text | escape }}<small>{{ m.time | escape }}</small></p>{% endfor %}</div>{% endif %}
+{% if c.answer %}<details class="pause"><summary><small>Pause and think</small>{{ c.question | escape }}<em>See one way to think about it</em></summary><p>{{ c.answer | escape }}</p></details>{% elsif c.question %}<div class="pause last"><small>Pause and think</small><b>{{ c.question | escape }}</b>{% if forloop.last %}<p id="mine" data-say="On {{ page.opening_day | split: ',' | first | escape }} you chose: " hidden></p>{% endif %}</div>{% endif %}</div></div></section>
+{% endfor %}</div>
 
-  <section class="ta-choose">
-    <h2>{{ page.ask | default: "What would you do?" | escape }}</h2>
-    <p>Pick one before you read on.</p>
-    <div class="ta-choices">
-      {% for choice in page.choices %}
-        <details name="what-would-you-do">
-          <summary><span class="ta-choice-letter" aria-hidden="true">{{ forloop.index }}</span><span class="ta-choice-text">{{ choice.label | escape }}{% if choice.cost %}<small>{{ choice.cost | escape }}</small>{% endif %}</span></summary>
-          <p>{{ choice.response | escape }}</p>
-        </details>
-      {% endfor %}
-    </div>
-  </section>
-
-  <section class="ta-bridge">
-    <p class="ta-kicker">Now follow the week</p>
-    <p>{{ page.bridge | escape }}</p>
-  </section>
-
-  <div class="ta-timeline">
-    {% for chapter in page.chapters %}
-      <section class="ta-chapter">
-        <p class="ta-day">{{ chapter.day | escape }}</p>
-        <h2>{{ chapter.title | escape }}</h2>
-        {% for paragraph in chapter.story %}<p>{{ paragraph | escape }}</p>{% endfor %}
-
-        {% if chapter.messages %}
-          {% assign contact = site.data.cast | where: "key", chapter.chat_with | first %}
-          <div class="ta-phone" role="group" aria-label="Chat between Asha and {{ contact.name | escape }}">
-            <div class="ta-phone-head">
-              <span class="ta-avatar ta-avatar-{{ contact.key | escape }}" aria-hidden="true">{{ contact.initial | escape }}</span>
-              <strong>{{ contact.name | escape }}</strong>
-            </div>
-            <div class="ta-chat">
-              {% for message in chapter.messages %}
-                {% assign person = site.data.cast | where: "key", message.who | first %}
-                <div class="ta-msg{% if message.who == 'asha' %} ta-msg-me{% endif %}">
-                  <span class="ta-visually-hidden">{{ person.short | escape }}: </span>
-                  <span class="ta-msg-text">{{ message.text | escape }}</span>
-                  <span class="ta-msg-time">{{ message.time | escape }}{% if message.who == 'asha' %} <span aria-hidden="true">✓✓</span>{% endif %}</span>
-                </div>
-              {% endfor %}
-            </div>
-          </div>
-        {% endif %}
-
-        {% if chapter.answer %}
-          <details class="ta-pause">
-            <summary><span class="ta-pause-label">Pause and think</span>{{ chapter.question | escape }}<span class="ta-pause-open">See one way to think about it</span></summary>
-            <p>{{ chapter.answer | escape }}</p>
-          </details>
-        {% elsif chapter.question %}
-          <div class="ta-pause ta-pause-final"><span class="ta-pause-label">Pause and think</span><p>{{ chapter.question | escape }}</p></div>
-        {% endif %}
-      </section>
-    {% endfor %}
-  </div>
-
-  <section class="ta-reading">
-    <p class="ta-kicker">The reading behind Asha's week</p>
-    <h2>{{ page.reading_title | escape }}</h2>
-    <p class="ta-resource-source">{{ page.source | escape }}</p>
-    {% if page.reading_intro %}<p>{{ page.reading_intro | escape }}</p>{% endif %}
-    {% if page.in_one_line %}<p class="ta-one-line">{{ page.in_one_line | escape }}</p>{% endif %}
-    {% if page.ideas %}
-      <div class="ta-ideas">
-        {% for idea in page.ideas %}
-          <div class="ta-idea">
-            <span class="ta-pause-label">{{ idea.day | escape }}</span>
-            <h3>{{ idea.heading | escape }}</h3>
-            <p>{{ idea.text | escape }}</p>
-          </div>
-        {% endfor %}
-      </div>
-    {% endif %}
-    {% if page.graphic and page.graphic != "" %}
-      <img class="ta-graphic" src="{{ '/assets/images/resources/' | append: page.graphic | relative_url }}" alt="{{ page.graphic_description | escape }}" loading="lazy">
-    {% endif %}
-  </section>
-
-  {% if page.support_note %}
-    <p class="ta-tr-note"><i class="ph ph-phone" aria-hidden="true"></i> <span>{{ page.support_note | escape }}</span></p>
-  {% endif %}
-
-  <section class="ta-try">
-    <i class="ph ph-hand-pointing" aria-hidden="true"></i>
-    <div>
-      <h2>Try this before next week</h2>
-      <p>{{ page.try_this | escape }}</p>
-      <a class="ta-button" href="{{ page.link | escape }}" target="_blank" rel="noopener noreferrer">Read the original<span class="ta-visually-hidden">: {{ page.reading_title | escape }} (opens in a new tab)</span></a>
-    </div>
-  </section>
-
-  {% include your-turn.html %}
-
-  {% include come-back.html %}
-
-  <p class="ta-rights-note">The story and its people are invented. All rights in the reading stay with its author and publisher. For changes or removal, please <a href="https://vicharanashala.ai/contact/">contact the lab</a>.</p>
-</article>
+{% if page.reading_title %}
+<section class="read"><div class="in"><p class="kick">The reading behind {{ lead.short }}'s week</p><h2>{{ page.reading_title | escape }}</h2><p class="src">{{ page.source | escape }}</p>{% if page.reading_intro %}<p class="t">{{ page.reading_intro | escape }}</p>{% endif %}{% if page.in_one_line %}<p class="one rv">{{ page.in_one_line | escape }}</p>{% endif %}
+{% if page.ideas %}<ol class="ideas rv">{% for idea in page.ideas %}{% assign n = forloop.index0 | modulo: 5 %}<li style="--a:{% case n %}{% when 0 %}#d99a6c{% when 1 %}#6f9cc2{% when 2 %}#6d957d{% when 3 %}#8f83b8{% else %}#d9ab4e{% endcase %}"><small>{{ idea.day | escape }}</small><strong>{{ idea.heading | escape }}</strong><span>{{ idea.text | escape }}</span></li>{% endfor %}</ol>{% endif %}</div></section>
+{% endif %}
+{% if page.three_circles %}
+<section class="lac"><div class="in"><ol class="rv">{% for item in page.three_circles %}<li style="--c:{% cycle 'three': '#cfe0ee', '#f6dfcb', '#d3e3cc' %}"><strong>{{ item.name | escape }}</strong><span>{{ item.text | escape }}</span></li>{% endfor %}</ol>{% if page.three_circles_line %}<p>{{ page.three_circles_line | escape }}</p>{% endif %}</div></section>
+{% elsif page.graphic and page.graphic != "" %}
+<section class="graphic"><div class="in"><img src="{{ '/assets/images/resources/' | append: page.graphic | relative_url }}" alt="{{ page.graphic_description | escape }}" loading="lazy"></div></section>
+{% endif %}
+{% if page.support_note %}
+<section class="help"><div class="in"><h2>If a student needs help now</h2><p>{{ page.support_note | escape | replace: "112", '<a href="tel:112">112</a>' | replace: "14416", '<a href="tel:14416">14416</a>' }}</p></div></section>
+{% endif %}
+{% if page.try_this %}<section class="try"><div class="in"><h2>Try this before next week</h2><p>{{ page.try_this | escape }}</p>{% if page.link %}<a class="btn" href="{{ page.link | escape }}" target="_blank" rel="noopener noreferrer">Read the original<span class="vh"> (opens in a new tab)</span></a>{% endif %}</div></section>{% endif %}
+{% include your-turn.html %}
+{% assign newest = site.resources | sort: "added" | reverse %}{% assign next = nil %}{% assign seen = false %}{% for s in newest %}{% if seen and next == nil %}{% assign next = s %}{% endif %}{% if s.url == page.url %}{% assign seen = true %}{% endif %}{% endfor %}{% if next == nil %}{% assign next = newest | first %}{% endif %}
+<section class="next"><div class="in">{% if next.url != page.url %}<a class="n" href="{{ next.url | relative_url }}"><img src="{{ '/assets/images/resources/' | append: next.scene | relative_url }}" alt="" loading="lazy"><span><span class="time">Next situation</span><h2>{{ next.title | escape }}</h2><p class="t">{{ next.teaser | escape }}</p><u>Step into this situation</u></span></a>{% endif %}</div>
+<p class="rights">The story and its people are invented. All rights in the reading stay with its author and publisher. For changes or removal, please <a href="https://vicharanashala.ai/contact/">contact the lab</a>.</p></section>
+<script>
+(function(){var box=document.querySelector('.cards'),b=[].slice.call(box.querySelectorAll('button')),m=document.getElementById('mine');
+function pick(i){box.classList.add('done');b.forEach(function(x,j){x.setAttribute('aria-pressed',i===j)});m.hidden=false;m.textContent=m.dataset.say+b[i].querySelector('strong').textContent+'.'}
+b.forEach(function(x,i){x.onclick=function(){pick(i)}});var c=new URLSearchParams(location.search).get('c');if(c!==null&&b[c])pick(+c);
+var r=document.querySelectorAll('.rail a'),s=document.querySelectorAll('.ch');
+var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)r.forEach(function(a,j){a.classList.toggle('on',s[j]===x.target)})})},{rootMargin:'-45% 0px -50% 0px'});s.forEach(function(x){o.observe(x)})})()
+</script>

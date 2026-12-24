@@ -14,6 +14,9 @@ goatcounter: ""
 # While it is empty, the Community page sends people to the lab's contact page.
 community_form: "https://docs.google.com/forms/d/e/1FAIpQLSfIac0q8LhGrmOu1TAXfT3lr6KWkgrKZYvJAZ9XRO_bONCOaQ/viewform"
 
+# Charcha Circles form. While it is empty, the Circles buttons use the community form above.
+circles_form: ""
+
 # Each reading is one file in the _resources folder.
 collections:
   resources:

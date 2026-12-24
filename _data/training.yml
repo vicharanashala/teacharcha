@@ -1,8 +1,9 @@
-# Training programmes and FDPs shown on the Resources page.
-# To add one, copy a block below and change its details. "topics" is optional.
+# Training programmes and FDPs shown at the top of the Trainings page.
+# To add one, copy a block below and change its details. "short" is the line on the card; "topics" is optional.
 - name: "GuruSetu"
   icon: "ph-graduation-cap"
   about: "Short lessons and faculty videos for teachers in Indian higher education, on teaching, assessment, research, careers, policy, well-being, inclusion and technology. Browse the nine areas below, and sign in with your email to watch."
+  short: "Short lessons and faculty videos for teachers in higher education. Sign in with your email to watch."
   link: "https://gurusetu.com/"
   button: "Visit GuruSetu"
   topics:
@@ -27,5 +28,6 @@
 - name: "CBPAI"
   icon: "ph-sparkle"
   about: "Capacity Building Programme on Artificial Intelligence, from Vicharanashala, IIT Ropar, under MMTTP, UGC. A two-week FDP for faculty from all disciplines, with self-paced learning and live sessions. Registration is open, and new registrations join the next cohort."
+  short: "A two-week FDP on AI for faculty from all disciplines, under MMTTP, UGC. New registrations join the next cohort."
   link: "https://forms.gle/JXtBeZcvU4kg5Dzg6"
   button: "Register for CBPAI"

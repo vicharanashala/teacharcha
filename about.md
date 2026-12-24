@@ -2,14 +2,15 @@
 layout: page
 title: About Teacharcha
 permalink: /about/
+kicker: About
+heading: A place for what teachers learn from one another
+lead: Much of that learning stays inside one staffroom or one programme. Teacharcha gives it a place to live and be found.
 description: What Teacharcha is, what it holds and who looks after it.
 ---
 
-Teachers learn a great deal from one another, yet much of that learning stays inside one staffroom or one programme. Teacharcha gives it a place to live and be found.
-
 ## Our goal
 
-No teacher should have to figure it out alone. Teacharcha helps teachers think through real situations, learn from good readings, share their work and [find others in their discipline]({{ '/community/' | relative_url }}).
+No teacher should have to figure it out alone. Teacharcha helps teachers think through real situations, learn from good readings, share their work, [work through problems in small circles]({{ '/circles/' | relative_url }}) and [find others in their discipline]({{ '/community/' | relative_url }}).
 
 ## What it holds
 

@@ -5,6 +5,7 @@ ai_note: "This story was written by AI. Please don't treat it as a rule."
 title: "Report number 41"
 teaser: "It's 9:40 at night, and Asha ma'am has reached a report that is far too good for the student who wrote it. What would you do?"
 scene: "report-41-scene.svg"
+scene_focus: "62% 50%"
 scene_description: "A teacher's desk at night, lit by a lamp, with a tall pile of reports, a cup of chai and a clock showing 9:40."
 categories: ["Teaching and learning", "Assessments", "Technology"]
 added: "2026-11-23"
@@ -92,6 +93,7 @@ chapters:
     answer: "One paragraph: what did AI give you, what did you change, and why?"
 
   - day: "Three weeks later"
+    short: "3 weeks later"
     title: "Lalita's viva"
     story:
       - "Lalita tells Asha that the AI's explanation of her error didn't match what she saw at the pendulum, so she worked out her own. Two others copied a friend's prompts, so not everything worked. But Lalita argued with the machine, and Asha heard it."

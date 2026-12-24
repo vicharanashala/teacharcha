@@ -1,0 +1,33 @@
+---
+layout: mist
+look: home
+title: Home
+description: Classroom situations, teacher circles, faculty trainings and teachers' own work. Maintained by Vicharanashala, the Lab for Education Design at IIT Ropar.
+---
+<div class="hero"><div><h1>Every teacher knows the "what do I do now?" moment.</h1><p class="lead">Work through it with a small circle of teachers like you.</p>
+<a class="btn" href="{{ '/circles/' | relative_url }}">Find your circle</a><a class="alt" href="{{ '/situations/' | relative_url }}">Try a situation first</a></div>
+<div class="stage"><span class="ring r1"></span><span class="ring r2"></span><div class="ask" id="ask"></div><p class="re"></p><p class="re"></p><p class="re"></p><p class="re"></p><span class="eg">An example of what a circle might sound like</span></div></div>
+<section class="people"><div class="in"><h2 class="rv">No teacher should have to figure it out alone.</h2><p class="t rv">Each circle has six to eight teachers and one of us.</p>
+{% include faces.html %}</div></section>
+<section class="hour"><div class="in"><h2 class="rv">One hour, every two weeks.</h2>
+<ol class="line rv"><li><small>10 min</small><strong>Look back</strong><span>What did you try?</span></li><li><small>15 min</small><strong>One real problem</strong><span>One teacher tells it. Others ask.</span></li><li><small>25 min</small><strong>Think together</strong><span>What worked, and what failed.</span></li><li><small>10 min</small><strong>Choose one step</strong><span>Small enough for this week.</span></li></ol>
+<a class="btn" href="{{ '/circles/' | relative_url }}">See how a circle works</a></div></section>
+{% assign latest = site.resources | sort: "added" | reverse | first %}
+{% if latest %}
+<section class="moment"><div class="in"><img class="rv" src="{{ '/assets/images/resources/' | append: latest.scene | relative_url }}" alt="{{ latest.scene_description | escape }}"><div class="rv"><h2>{{ latest.home_heading | default: latest.title | escape }}</h2><p class="t">{{ latest.home_text | default: latest.teaser | escape }}</p>
+<div class="opts">{% for choice in latest.choices %}<a href="{{ latest.url | relative_url }}?c={{ forloop.index0 }}">{{ choice.label | escape }}</a>{% endfor %}</div><a class="alt more" style="margin-left:0" href="{{ '/situations/' | relative_url }}">See all situations</a></div></div></section>
+{% endif %}
+{% assign upcoming = site.data.trainings.programmes | where: "running", false %}{% assign themes = upcoming | group_by: "theme" | sort: "size" | reverse %}{% assign shown = 0 %}
+<section class="train"><div class="in"><div class="num rv">{{ upcoming.size }}</div><div class="rv"><h2>faculty trainings coming up across India.</h2><p class="t">Gathered from public pages and updated every morning.</p><div class="chips">{% for theme in themes %}{% if theme.name != "Multidisciplinary and general" and shown < 8 %}{% assign shown = shown | plus: 1 %}<a href="{{ '/trainings/' | relative_url }}?theme={{ theme.name | url_encode }}">{{ theme.name | escape }} <b>{{ theme.size }}</b></a>{% endif %}{% endfor %}</div></div></div></section>
+<section class="end"><div class="in"><h2 class="rv">Who teaches your subject in other colleges?</h2><p class="t rv">Join the community, and we will help you find each other.</p><a class="btn" href="{{ '/community/' | relative_url }}">Join the community</a></div></section>
+<script>
+(function(){var T=[
+["Nobody answered my question today.","Did they get a minute to think first?","I let pairs talk, then I ask again.","Mine write one line before anyone speaks.","What was the question?"],
+["Was this report written by AI?","Ask the student to explain one paragraph.","What did your instructions allow?","I now ask for a rough draft too.","What else could explain it?"],
+["How do I reach the back bench?","I start my round from the back.","Are they this quiet in the lab too?","I learn five names a week.","Have you asked them?"]];
+var ask=document.getElementById('ask'),re=[].slice.call(document.querySelectorAll('.re')),n=0,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+re.forEach(function(r){r.style.margin=0});
+function show(){var t=T[n%T.length];ask.innerHTML='<small>A teacher says</small>'+t[0];ask.style.opacity=1;re.forEach(function(r,i){r.textContent=t[i+1];setTimeout(function(){r.classList.add('on')},still?0:900+i*1100)});
+if(!still)setTimeout(function(){re.forEach(function(r){r.classList.remove('on')});ask.style.opacity=0;n++;setTimeout(show,900)},9500)}
+show()})();
+</script>

@@ -30,23 +30,26 @@ suggest a resource, contact the lab through https://vicharanashala.ai/contact/.
 
 ## How the site is built
 
-This is a simple website, not an app. It uses Jekyll, the same tool and the same look
-as the lab website, and GitHub publishes it automatically.
+This is a simple website, not an app. It uses Jekyll, the same tool as the lab
+website, and GitHub publishes it automatically.
 
 | To change... | Edit this file |
 |---|---|
 | The projects shown | `_data/projects.yml` (steps are at the top of that file) |
 | The readings shown | one file per reading in `_resources/` (copy `_copy-me.md`; steps are inside) |
 | The visit counter | `goatcounter` in `_config.yml` |
-| The Resources category buttons | `_data/resource_categories.yml` |
-| The home page | `index.md` |
+| The people who run circles | `_data/circles.yml` |
+| The Circles page | `circles.html` (its form link is `circles_form` in `_config.yml`) |
+| GuruSetu and CBPAI on Trainings | `_data/training.yml` |
+| The home page | `index.html` |
 | The About page | `about.md` |
 | The menu at the top | `_includes/header.html` |
 | The site title and description | `_config.yml` |
-| Colours, fonts and spacing | `_sass/minima.scss` (copied from the lab website) |
+| Colours, header and footer | `assets/css/frame.css` |
+| The look of Home, Situations, Circles and stories | `assets/css/` (`mist.css` is shared; each page has its own small file) |
+| The look of Trainings, Projects, Community and About | `_sass/teacharcha.scss` |
 
 Changes to `main` appear on the website within a few minutes.
 
-**Keeping the look in step with the lab site:** the styles in `_sass/` were copied
-from the `vicharanashala-ai` repository on 14 October 2026. If the lab site's look
-changes, copy the updated `_sass/` folder across.
+Teacharcha has had its own mist blue look since December 2026. `_sass/minima.scss` was
+first copied from the lab website and is still used by Trainings, Projects, Community and About.

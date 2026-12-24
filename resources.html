@@ -1,88 +1,18 @@
 ---
-layout: default
-title: Resources
+layout: null
 permalink: /resources/
-description: Training programmes and FDPs for teachers, with readings, podcasts and videos.
+sitemap: false
 ---
-
-{% assign upcoming = site.data.trainings.programmes | where: "running", false %}
-<section class="ta-page-hero">
-  <p class="ta-kicker">Resources</p>
-  <h1>What do you need today?</h1>
-  <p>A full programme to grow with, or one good idea to take into tomorrow's class.</p>
-</section>
-
-<nav class="ta-paths" aria-label="Types of resources">
-  <a class="ta-path" href="#training">
-    <i class="ph ph-graduation-cap" aria-hidden="true"></i>
-    <span><strong>Training programmes and FDPs</strong><small>{{ upcoming.size }} upcoming, updated daily</small></span>
-    <i class="ph ph-arrow-down ta-path-go" aria-hidden="true"></i>
-  </a>
-  <a class="ta-path ta-path-warm" href="#readings">
-    <i class="ph ph-book-open-text" aria-hidden="true"></i>
-    <span><strong>Readings, podcasts and videos</strong><small>Start with a classroom situation</small></span>
-    <i class="ph ph-arrow-down ta-path-go" aria-hidden="true"></i>
-  </a>
-</nav>
-
-<section class="ta-section" id="training">
-  <h2>Training programmes and FDPs</h2>
-  <article class="ta-training">
-    <i class="ph ph-calendar-check" aria-hidden="true"></i>
-    <div>
-      <h3>Find a faculty training</h3>
-      <p>{{ upcoming.size }} upcoming refresher courses, short-term programmes and FDPs from across India, gathered from public pages and updated every day. Search by topic, mode or month.</p>
-      <a class="ta-button" href="{{ '/trainings/' | relative_url }}">See all current trainings</a>
-    </div>
-  </article>
-  {% include training.html %}
-</section>
-
-<section class="ta-section" id="readings">
-  <h2>Readings, podcasts and videos</h2>
-  <p>Step into a classroom moment, make your call, then see what a good reading adds to it. Podcasts and videos are coming soon.</p>
-
-  {% include cast.html %}
-
-  {% assign shown = site.resources %}
-  {% if shown and shown.size > 0 %}
-    {% assign newest = shown | sort: "added" | reverse %}
-    <div class="ta-filter" role="group" aria-label="Filter situations by category">
-      <button type="button" data-filter="" aria-pressed="true">All</button>
-      {% for category in site.data.resource_categories %}
-        <button type="button" data-filter="{{ category | escape }}" aria-pressed="false">{{ category | escape }}</button>
-      {% endfor %}
-    </div>
-    <div class="ta-resource-list">
-      {% for resource in newest %}
-        {% include resource-card.html resource=resource %}
-      {% endfor %}
-    </div>
-    <div class="ta-empty" id="ta-filter-empty" hidden>
-      <i class="ph ph-books" aria-hidden="true"></i>
-      <p role="status">Situations in this category are on their way.</p>
-    </div>
-    <script>
-      (function () {
-        var buttons = document.querySelectorAll('.ta-filter button');
-        var cards = document.querySelectorAll('.ta-resource');
-        var empty = document.getElementById('ta-filter-empty');
-        buttons.forEach(function (button) {
-          button.addEventListener('click', function () {
-            var wanted = button.getAttribute('data-filter');
-            var visible = 0;
-            buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === button ? 'true' : 'false'); });
-            cards.forEach(function (card) {
-              var match = !wanted || card.getAttribute('data-categories').split('|').indexOf(wanted) !== -1;
-              card.hidden = !match;
-              if (match) { visible += 1; }
-            });
-            empty.hidden = visible !== 0;
-          });
-        });
-      })();
-    </script>
-  {% endif %}
-</section>
-
-{% include come-back.html %}
+<!DOCTYPE html>
+<!-- The old Resources page. Its contents moved to Situations and Trainings; this keeps old links working. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>This page has moved | Teacharcha</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ '/situations/' | absolute_url }}">
+  <script>location.replace(location.hash === '#training' ? "{{ '/trainings/' | relative_url }}" : "{{ '/situations/' | relative_url }}");</script>
+  <noscript><meta http-equiv="refresh" content="0; url={{ '/situations/' | relative_url }}"></noscript>
+</head>
+<body><p>This page has moved to <a href="{{ '/situations/' | relative_url }}">Situations</a> and <a href="{{ '/trainings/' | relative_url }}">Trainings</a>.</p></body>
+</html>

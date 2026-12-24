@@ -6,8 +6,8 @@
     .l { font-size: 15px; font-weight: 600; }
     .s { font-size: 13.5px; }
     .box { fill: #fff; stroke: #c9c9c4; stroke-width: 1.4; }
-    .good { fill: #e8f3f3; stroke: #1f6f74; stroke-width: 1.6; }
-    .bad { fill: #fdf1e5; stroke: #b5651d; stroke-width: 1.6; stroke-dasharray: 5 4; }
+    .good { fill: #eaf1f7; stroke: #3f6c93; stroke-width: 1.6; }
+    .bad { fill: #fbf5ee; stroke: #9a5f33; stroke-width: 1.6; stroke-dasharray: 5 4; }
     .a { stroke: #555; stroke-width: 1.8; fill: none; marker-end: url(#m); }
   </style>
   <defs><marker id="m" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#555"/></marker></defs>
@@ -20,7 +20,7 @@
   <path class="a" d="M134 142 C160 142 158 94 184 94"/>
   <path class="a" d="M134 170 C160 170 158 236 184 236"/>
 
-  <text class="l" x="188" y="58" style="fill:#b5651d">Crutch</text>
+  <text class="l" x="188" y="58" style="fill:#9a5f33">Crutch</text>
   <rect class="box" x="188" y="68" width="150" height="56" rx="7"/>
   <text class="s" x="263" y="92" text-anchor="middle">AI writes</text>
   <text class="s" x="263" y="111" text-anchor="middle">the analysis</text>
@@ -32,7 +32,7 @@
   <text class="s" x="660" y="92" text-anchor="middle">She can't</text>
   <text class="s" x="660" y="111" text-anchor="middle">explain it</text>
 
-  <text class="l" x="188" y="204" style="fill:#1f6f74">Scaffold</text>
+  <text class="l" x="188" y="204" style="fill:#3f6c93">Scaffold</text>
   <rect class="box" x="188" y="214" width="150" height="58" rx="7"/>
   <text class="s" x="263" y="239" text-anchor="middle">AI explains</text>
   <text class="s" x="263" y="258" text-anchor="middle">the manual</text>

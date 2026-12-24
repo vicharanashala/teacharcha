@@ -1,0 +1,10 @@
+/* The frame of every page: colours, header and footer. Change a colour here and it changes everywhere. */
+:root{--bg:#eaf1f7;--bg2:#d9e6f1;--ink:#263a4d;--soft:#51677b;--btn:#3f6c93;--card:#fff;--tint:#c6d9e9}
+.mh{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem;padding:14px 35px;background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif}
+.mh>a{display:block;line-height:0}.mh img{display:block;height:46px;width:auto}
+.mh .mh-name{padding-left:1rem;border-left:1px solid var(--tint);color:var(--ink);font-size:1.35rem;font-weight:600;line-height:2.1;letter-spacing:-.02em;text-decoration:none}
+.mh nav{display:flex;gap:1.6rem;margin-left:auto;font-size:.97rem}.mh nav a{color:var(--soft);text-decoration:none}.mh nav a:hover{color:var(--ink)}.mh nav a[aria-current]{color:var(--ink);font-weight:600}
+.mh button{display:none;margin-left:auto;padding:.55rem 1.1rem;border:0;border-radius:99px;background:#fff;color:var(--ink);font:inherit;font-weight:500;cursor:pointer}
+.mf{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;padding:1.6rem 35px;background:#fff;color:var(--soft);font:400 15.6px/1.6 Inter,system-ui,sans-serif}.mf a{color:var(--ink);text-decoration:underline}.mf p{margin:0}
+.mh a:focus-visible,.mh button:focus-visible,.mf a:focus-visible{outline:3px solid #d99a6c;outline-offset:3px}
+@media(max-width:1000px){.mh{padding:13px 18px}.mh img{height:38px}.mh-js button{display:block}.mh nav{width:100%;margin:0;flex-wrap:wrap;gap:.3rem 1.4rem}.mh-js nav{display:none;flex-direction:column;gap:0;padding:.3rem 0 .4rem}.mh-js.open nav{display:flex}.mh-js nav a{padding:.65rem 0;border-top:1px solid var(--tint)}.mf{padding:1.6rem 18px}}
