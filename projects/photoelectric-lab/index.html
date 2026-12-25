@@ -26,7 +26,7 @@ header{padding:25px 5vw 18px;border-bottom:1px solid var(--line);display:flex;ju
 <div class="grid">
 <div class="card"><h2>Experiment controls</h2>
 <div class="label"><span>Target metal</span></div><select id="metal"><option value="2.14">Cesium · φ = 2.14 eV</option><option value="2.30">Potassium · φ = 2.30 eV</option><option value="2.75">Sodium · φ = 2.75 eV</option><option value="4.30">Zinc · φ = 4.30 eV</option><option value="4.70">Copper · φ = 4.70 eV</option></select>
-<div class="label"><span>Light frequency</span><b id="freqLabel">650 THz</b></div><input id="freq" type="range" min="350" max="900" step="5" value="650">
+<div class="label"><span>Light frequency</span><b id="freqLabel">650 THz</b></div><input id="freq" type="range" min="350" max="1300" step="5" value="650">
 <div class="label"><span>Light intensity</span><b id="intLabel">60%</b></div><input id="intensity" type="range" min="10" max="100" step="5" value="60">
 <div class="label"><span>Collector voltage</span><b id="voltLabel">0.000 V</b></div><input id="voltage" type="range" min="-4" max="4" step="0.01" value="0">
 <div class="fine-controls"><label for="voltageStep">Adjustment precision</label><select id="voltageStep"><option value="0.1">Coarse · 0.1 V</option><option value="0.01" selected>Medium · 0.01 V</option><option value="0.001">Fine · 0.001 V</option></select><button class="secondary" id="voltageDown" type="button">− Step</button><button class="secondary" id="voltageUp" type="button">+ Step</button></div>
@@ -73,15 +73,15 @@ function drawAnalysis(){
  let c=$("analysisCanvas"),ctx=c.getContext("2d");ctx.clearRect(0,0,c.width,c.height);
  let L=60,R=25,T=20,B=40,W=c.width-L-R,H=c.height-T-B;
  ctx.strokeStyle="#52677f";ctx.beginPath();ctx.moveTo(L,T);ctx.lineTo(L,T+H);ctx.lineTo(L+W,T+H);ctx.stroke();
- ctx.fillStyle="#a9bfd6";ctx.font="13px Arial";ctx.fillText("Stopping potential magnitude (V)",5,16);ctx.fillText("Frequency (THz)",L+W/2,T+H+28);ctx.fillText("350",L,T+H+18);ctx.fillText("900",L+W,T+H+18);
+ ctx.fillStyle="#a9bfd6";ctx.font="13px Arial";ctx.fillText("Stopping potential magnitude (V)",5,16);ctx.fillText("Frequency (THz)",L+W/2,T+H+28);ctx.fillText("350",L,T+H+18);ctx.fillText("1300",L+W-8,T+H+18);
  let pts=records.map(r=>({x:r.fTHz,y:r.measuredVs}));let fit=null;
  if(pts.length>=2&&new Set(records.map(r=>r.metal)).size===1){let mx=pts.reduce((a,p)=>a+p.x,0)/pts.length,my=pts.reduce((a,p)=>a+p.y,0)/pts.length,num=pts.reduce((a,p)=>a+(p.x-mx)*(p.y-my),0),den=pts.reduce((a,p)=>a+(p.x-mx)**2,0);if(den>0)fit={s:num/den,b:my-(num/den)*mx};}
  // Scale includes observed points AND the fitted line endpoints so the line cannot be clipped.
- let maxY=Math.max(1,...pts.map(p=>p.y),...(fit?[fit.s*350+fit.b,fit.s*900+fit.b].map(v=>Math.max(0,v)):[]));maxY=Math.ceil(maxY*1.12*2)/2;
+ let maxY=Math.max(1,...pts.map(p=>p.y),...(fit?[fit.s*350+fit.b,fit.s*1300+fit.b].map(v=>Math.max(0,v)):[]));maxY=Math.ceil(maxY*1.12*2)/2;
  for(let j=0;j<=4;j++){let y=T+H*j/4;ctx.strokeStyle="#253c56";ctx.beginPath();ctx.moveTo(L,y);ctx.lineTo(L+W,y);ctx.stroke();ctx.fillText((maxY*(1-j/4)).toFixed(1),20,y+4)}
- ctx.fillStyle="#ffc86b";pts.forEach(p=>{let x=L+W*(p.x-350)/550,y=T+H*(1-p.y/maxY);ctx.beginPath();ctx.arc(x,y,5,0,Math.PI*2);ctx.fill()});
+ ctx.fillStyle="#ffc86b";pts.forEach(p=>{let x=L+W*(p.x-350)/950,y=T+H*(1-p.y/maxY);ctx.beginPath();ctx.arc(x,y,5,0,Math.PI*2);ctx.fill()});
  $("npoints").textContent=pts.length;
- if(fit){ctx.strokeStyle="#5de0e6";ctx.lineWidth=2;ctx.beginPath();let x1=350,y1=fit.s*x1+fit.b,x2=900,y2=fit.s*x2+fit.b;ctx.moveTo(L,T+H*(1-y1/maxY));ctx.lineTo(L+W,T+H*(1-y2/maxY));ctx.stroke();$("slope").textContent=fit.s.toFixed(5)+" V/THz";let hEst=fit.s/1e12*e,error=Math.abs(hEst-hSI)/hSI*100;$("hest").textContent=hEst.toExponential(3)+" J·s";$("error").textContent=error.toFixed(2)+"%"}
+ if(fit){ctx.strokeStyle="#5de0e6";ctx.lineWidth=2;ctx.beginPath();let x1=fit.s>0?Math.min(1300,Math.max(350,-fit.b/fit.s)):350,y1=fit.s*x1+fit.b,x2=1300,y2=fit.s*x2+fit.b;ctx.moveTo(L+W*(x1-350)/950,T+H*(1-y1/maxY));ctx.lineTo(L+W,T+H*(1-y2/maxY));ctx.stroke();$("slope").textContent=fit.s.toFixed(5)+" V/THz";let hEst=fit.s/1e12*e,error=Math.abs(hEst-hSI)/hSI*100;$("hest").textContent=hEst.toExponential(3)+" J·s";$("error").textContent=error.toFixed(2)+"%"}
  else if(pts.length>=2&&new Set(records.map(r=>r.metal)).size>1){$("slope").textContent="Mixed metals";$("hest").textContent="Clear or use one metal";$("error").textContent="Not valid"}
  else{$("slope").textContent="—";$("hest").textContent="—";$("error").textContent="—"}
 }
@@ -89,7 +89,7 @@ function renderRecords(){if(!records.length){$("trials").innerHTML='<tr><td cols
 $("predStop").onclick=()=>{let d=calc();if(!d.emission){$("status").textContent="No predicted stopping potential: frequency is below threshold.";return}$("voltage").value=(-d.vs).toFixed(2);calc();$("status").textContent="Collector voltage set to the model-predicted stopping potential for comparison. This is a reference value, not an independent measurement."};
 $("record").onclick=()=>{let d=calc();if(!d.emission){$("status").textContent="Trial not recorded: no photoemission at this frequency.";return}if(d.V>=0||d.current>0.1){$("status").textContent="Trial not recorded. Use a negative collector voltage and adjust until photocurrent is 0.0% (≤0.1%), then record.";return}if(records.length && records.some(r=>r.metal!==metals[d.phi])){if(!confirm("Planck constant analysis is intended for one metal at a time. Record this trial anyway? The fit will be disabled until the data are filtered or cleared."))return}
 records.push({metal:metals[d.phi],phi:d.phi,fTHz:d.fTHz,I:d.I,measuredVs:Math.abs(d.V),current:d.current,vs:d.vs});renderRecords();$("status").textContent="Trial recorded. Try another frequency while keeping the same metal and intensity."};
-$("csv").onclick=()=>{let csv="Trial,Metal,Frequency_THz,Intensity_percent,WorkFunction_eV,MeasuredStoppingPotential_V,ModelStoppingPotential_V,MeasurementDifference_V,Current_percent\\n"+records.map((r,i)=>`${i+1},${r.metal},${r.fTHz},${r.I},${r.phi},${r.measuredVs},${r.vs},${(r.measuredVs-r.vs).toFixed(3)},${r.current}`).join("\\n");let blob=new Blob([csv],{type:"text/csv"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="quantum_lab_trials.csv";a.click();URL.revokeObjectURL(a.href)};
+$("csv").onclick=()=>{let csv="Trial,Metal,Frequency_THz,Intensity_percent,WorkFunction_eV,MeasuredStoppingPotential_V,ModelStoppingPotential_V,MeasurementDifference_V,Current_percent\n"+records.map((r,i)=>`${i+1},${r.metal},${r.fTHz},${r.I},${r.phi},${r.measuredVs},${r.vs},${(r.measuredVs-r.vs).toFixed(3)},${r.current}`).join("\n");let blob=new Blob([csv],{type:"text/csv"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="quantum_lab_trials.csv";a.click();URL.revokeObjectURL(a.href)};
 $("clear").onclick=()=>{records=[];renderRecords();calc()};$("reset").onclick=()=>{$("freq").value=650;$("intensity").value=60;$("voltage").value=0;calc()};
 ["metal","freq","intensity","voltage"].forEach(id=>$(id).addEventListener("input",calc));
 const voltageStepControl=$("voltageStep");voltageStepControl.addEventListener("change",()=>{$("voltage").step=voltageStepControl.value;calc();});
