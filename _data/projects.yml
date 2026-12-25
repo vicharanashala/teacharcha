@@ -58,3 +58,14 @@
   link: "https://vicharanashala.github.io/teacharcha/projects/photoelectric-lab/"
   image: "photoelectric-lab.png"
   permission_given: true   # by email, 24 December 2026, with name and credentials
+
+- title: "DSM vs ICD: A Teaching Resource"
+  teacher: "Dr. Sudha R"
+  institution: "PSGR Krishnammal College for Women, Coimbatore"
+  subject: "Psychology"
+  level: "First-year postgraduate"
+  type: "Teaching pack"
+  summary: "Two manuals can give one person two different diagnoses. Students compare DSM-5-TR and ICD-11 through a handout and six fictional cases, then take a 15-question quiz. Fits one or two sessions, with answer keys and an editable Word copy."
+  link: "https://vicharanashala.github.io/teacharcha/projects/dsm-vs-icd/"
+  image: "dsm-vs-icd.png"
+  permission_given: true   # by email, 25 December 2026, with name and institution
