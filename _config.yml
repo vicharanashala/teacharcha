@@ -15,7 +15,7 @@ goatcounter: ""
 community_form: "https://docs.google.com/forms/d/e/1FAIpQLSfIac0q8LhGrmOu1TAXfT3lr6KWkgrKZYvJAZ9XRO_bONCOaQ/viewform"
 
 # Charcha Circles form. While it is empty, the Circles buttons use the community form above.
-circles_form: ""
+circles_form: "https://docs.google.com/forms/d/e/1FAIpQLSeDMmY8BwxhEl0dDjziCIRO_l47B8vD_EtO3h7IPiNptv7L9g/viewform"
 
 # Each reading is one file in the _resources folder.
 collections:

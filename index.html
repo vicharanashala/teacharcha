@@ -8,11 +8,11 @@ description: Classroom situations, teacher circles, faculty trainings and teache
 <a class="btn" href="{{ '/circles/' | relative_url }}">Find your circle</a><a class="alt" href="{{ '/situations/' | relative_url }}">Try a situation first</a></div>
 <div class="stage"><span class="ring r1"></span><span class="ring r2"></span><div class="ask" id="ask"></div><p class="re"></p><p class="re"></p><p class="re"></p><p class="re"></p><span class="eg">An example of what a circle might sound like</span></div></div>
 <section class="why"><div class="in rv"><h2>We want to bring the good teachers of this country to one place, and let change begin in their classrooms.</h2><div class="say"><p>Teaching well takes courage, and it is easier in good company.</p><p>Here, we support one another to transform our classrooms.</p></div><p class="np">Teacharcha is not for profit. <a href="{{ '/about/' | relative_url }}">Why we are doing this</a></p></div></section>
-<section class="people"><div class="in"><h2 class="rv">No teacher should have to figure it out alone.</h2><p class="t rv">Each circle has six to eight teachers and one of us.</p>
+<section class="people"><div class="in"><h2 class="rv">No teacher should have to figure it out alone.</h2><p class="t rv">Work on a shared problem with a small group, or drop in to an open circle and simply talk.</p>
 {% include faces.html %}</div></section>
 <section class="hour"><div class="in"><h2 class="rv">One hour, every two weeks.</h2>
-<ol class="line rv"><li><small>10 min</small><strong>Look back</strong><span>What did you try?</span></li><li><small>15 min</small><strong>One real problem</strong><span>One teacher tells it. Others ask.</span></li><li><small>25 min</small><strong>Think together</strong><span>What worked, and what failed.</span></li><li><small>10 min</small><strong>Choose one step</strong><span>Small enough for this week.</span></li></ol>
-<a class="btn" href="{{ '/circles/' | relative_url }}">See how a circle works</a></div></section>
+<ol class="line rv"><li><small>10 min</small><strong>Look back</strong><span>What did you try?</span></li><li><small>20 min</small><strong>One real problem</strong><span>One teacher tells it. Others only ask.</span></li><li><small>15 min</small><strong>What I did</strong><span>Stories from others who faced it.</span></li><li><small>15 min</small><strong>Advice, and one step</strong><span>Small enough for this week.</span></li></ol>
+<a class="btn" href="{{ '/circles/' | relative_url }}">See both kinds of circle</a></div></section>
 {% assign latest = site.resources | sort: "added" | reverse | first %}
 {% if latest %}
 <section class="moment"><div class="in"><img class="rv" src="{{ '/assets/images/resources/' | append: latest.scene | relative_url }}" alt="{{ latest.scene_description | escape }}"><div class="rv"><h2>{{ latest.home_heading | default: latest.title | escape }}</h2><p class="t">{{ latest.home_text | default: latest.teaser | escape }}</p>
