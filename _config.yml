@@ -18,7 +18,7 @@ community_form: "https://docs.google.com/forms/d/e/1FAIpQLSfIac0q8LhGrmOu1TAXfT3
 circles_form: "https://docs.google.com/forms/d/e/1FAIpQLSeDMmY8BwxhEl0dDjziCIRO_l47B8vD_EtO3h7IPiNptv7L9g/viewform"
 
 # Share your project form. While it is empty, the Projects button opens the lab's contact page.
-projects_form: ""
+projects_form: "https://docs.google.com/forms/d/e/1FAIpQLSf09_7PNPQgHt8CMnRNeDimgPhW9xo1WoFEBM-K3zNqpsG1-A/viewform"
 
 # Each reading is one file in the _resources folder.
 collections:
