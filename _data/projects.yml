@@ -47,3 +47,14 @@
   link: "https://vicharanashala.github.io/teacharcha/projects/mutual-fund-lab/"
   image: "mutual-fund-lab.png"
   permission_given: true   # by email, 24 December 2026, with name and institution
+
+- title: "Photoelectric Effect Lab"
+  teacher: "Dr. Genius Walia"
+  institution: "Guru Kashi University, Talwandi Sabo"
+  subject: "Physics"
+  level: ""
+  type: "Virtual lab"
+  summary: "Students change the light and the metal, find the stopping voltage, and use their own readings to estimate Planck's constant. Includes a step-by-step guide, discussion questions and a short quiz. For the main experiment, use cesium, potassium or sodium."
+  link: "https://vicharanashala.github.io/teacharcha/projects/photoelectric-lab/"
+  image: "photoelectric-lab.png"
+  permission_given: true   # by email, 24 December 2026, with name and credentials
