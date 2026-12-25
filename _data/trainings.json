@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4354
+   "count": 4357
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -11,20 +11,6 @@
   }
  },
  "programmes": [
-  {
-   "title": "Faculty Induction Programme",
-   "organiser": "Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-11-27",
-   "end": "2026-12-24",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
   {
    "title": "Faculty Induction Programme",
    "organiser": "Bangalore University",
@@ -152,48 +138,6 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "Contemporary & Emerging Areas of IKS",
-   "organiser": "Shri Lal Bahadur Shastri National Sanskrit University (Central University), New Delhi",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-10",
-   "end": "2026-12-24",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261215135639.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
-   "title": "Interdisciplinary Refresher Course on Language and Society",
-   "organiser": "Babasaheb Bhimrao Ambedkar Bihar University, Muzaffarpur",
-   "type": "Refresher Course",
-   "mode": "Physical",
-   "start": "2026-12-11",
-   "end": "2026-12-24",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Languages, literature and arts"
-  },
-  {
-   "title": "Climate Change",
-   "organiser": "Utkal University, Bhubaneswar",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-11",
-   "end": "2026-12-24",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Environment and sustainability"
-  },
-  {
    "title": "Faculty Induction Programme (Guru Dakshta) (FIP-O-03)",
    "organiser": "Central University of Gujarat",
    "type": "Faculty Induction Programme",
@@ -220,20 +164,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "AI, data and digital"
-  },
-  {
-   "title": "Radio Astronomy Winter School",
-   "organiser": "Inter University Centre for Astronomy and Astrophysics, Pune",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-14",
-   "end": "2026-12-24",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261218142153.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Multidisciplinary and general"
   },
   {
    "title": "Inter Disciplinary Refresher Course in Social Sciences (Economics, Political Science, History, Sociology, Social Work, Journalism and Mass Communication, Anthropology, Philosophy and Library and Infor",
@@ -320,34 +250,6 @@
    "theme": "AI, data and digital"
   },
   {
-   "title": "Rethinking Teaching and Learning in the NEP 2020 Era",
-   "organiser": "Tezpur University, Tezpur",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-17",
-   "end": "2026-12-24",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Teaching, curriculum and NEP"
-  },
-  {
-   "title": "STC on Indian Knowledge System",
-   "organiser": "University of North Bengal, Siliguri",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-17",
-   "end": "2026-12-24",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
    "title": "Refresher Course on \"Teacher and Higher Education: Present Challenges and Future Prospects in the Context of NEP 2020\"",
    "organiser": "Assam University, Silchar",
    "type": "Refresher Course",
@@ -369,20 +271,6 @@
    "start": "2026-12-18",
    "end": "2026-12-30",
    "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261216145928.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
-   "title": "TEACHING WITH TECHNOLOGY IN HIGHER EDUCATION",
-   "organiser": "University of Madras",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-18",
-   "end": "2026-12-24",
-   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -740,6 +628,20 @@
    "theme": "Environment and sustainability"
   },
   {
+   "title": "Capacity Building Program on Artificial Intelligence (Foundation)-Batch-III",
+   "organiser": "IIT Ropar",
+   "type": "Capacity Building: Artificial Intelligence",
+   "mode": "Online",
+   "start": "2027-01-04",
+   "end": "2027-01-17",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261224173627.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "AI, data and digital"
+  },
+  {
    "title": "Genome Engineering Technologies: Concepts, Applications and Recent Advances",
    "organiser": "Indian Institute of Technology Mandi",
    "type": "Refresher Course",
@@ -1074,6 +976,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Teaching, curriculum and NEP"
+  },
+  {
+   "title": "Sanskrit se Sanskriti (IDC)",
+   "organiser": "Centre for Professional Development in Higher Education (CPDHE), University of Delhi",
+   "type": "Refresher Course",
+   "mode": "Physical",
+   "start": "2027-01-05",
+   "end": "2027-01-18",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Indian Knowledge Systems"
   },
   {
    "title": "Fifteenth Faculty Induction Programme",
@@ -2350,6 +2266,20 @@
    "theme": "Teaching, curriculum and NEP"
   },
   {
+   "title": "Politics, Governance and International Relations in the Contemporary World: Trends, Challenges and Future Perspectives",
+   "organiser": "Central University of Andhra Pradesh",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2027-01-27",
+   "end": "2027-02-11",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261224120826.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Leadership and administration"
+  },
+  {
    "title": "Indian Knowledge System",
    "organiser": "Mahatma Gandhi Kashi Vidyapeeth , Varanasi",
    "type": "Short Term Programme / FDP",
@@ -3014,6 +2944,20 @@
    "mode": "Hybrid",
    "start": "2027-02-04",
    "end": "2027-03-04",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
+  },
+  {
+   "title": "Faculty Induction Programme (FIP-12)",
+   "organiser": "Centre for Professional Development in Higher Education (CPDHE), University of Delhi",
+   "type": "Faculty Induction Programme",
+   "mode": "Hybrid",
+   "start": "2027-02-04",
+   "end": "2027-03-03",
    "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
@@ -3946,6 +3890,20 @@
    "theme": "Social sciences, commerce and law"
   },
   {
+   "title": "Short Term Course on Health, Well-being and Life Skills",
+   "organiser": "Karnataka University, Dharwad",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-03-01",
+   "end": "2027-03-08",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Wellbeing, health and yoga"
+  },
+  {
    "title": "Refresher Course In Botany",
    "organiser": "Kumaun University",
    "type": "Refresher Course",
@@ -4144,20 +4102,6 @@
   {
    "title": "Short term Programme in Mental Health & Well Being",
    "organiser": "Gandhigram Rural Institute - Deemed to be University",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2027-03-15",
-   "end": "2027-03-20",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Wellbeing, health and yoga"
-  },
-  {
-   "title": "Short Term Course on Health, Well-being and Life Skills",
-   "organiser": "Karnataka University, Dharwad",
    "type": "Short Term Programme / FDP",
    "mode": "Online",
    "start": "2027-03-15",
