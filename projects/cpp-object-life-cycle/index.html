@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Object Life Cycle: Constructors and Destructors in C++</title>
+<meta name="claude:search" content="An interactive C++ explainer for undergraduate or diploma OOP classes. Step through short programs and watch objects being created and destroyed on a stack, with a console showing constructor and destructor messages. Includes a five-question predict-the-output worksheet with answers, a class activity and teacher notes. Similar to a code tracer or visualiser.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f2f6f5;--surface:#fff;--ink:#12272c;--muted:#4d6468;--line:#cddad8;--make:#0f766e;--make-bg:#d5efeb;--kill:#a4430a;--kill-bg:#fbe3d2;--code-bg:#102a2e;--code-ink:#e3f1ef;--hl:#2b5b61;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1819;--surface:#162426;--ink:#e3efed;--muted:#9bb2b4;--line:#2a3f42;--make:#4fd1c0;--make-bg:#12413d;--kill:#f5a468;--kill-bg:#4a2a14;--code-bg:#0a1415;--code-ink:#dcebe9;--hl:#1f4a50;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1819;--surface:#162426;--ink:#e3efed;--muted:#9bb2b4;--line:#2a3f42;--make:#4fd1c0;--make-bg:#12413d;--kill:#f5a468;--kill-bg:#4a2a14;--code-bg:#0a1415;--code-ink:#dcebe9;--hl:#1f4a50;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-size:24px;margin:48px 0 10px}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lead{font-size:19px;color:var(--muted)}
+.meta{font:14px/1.5 system-ui,sans-serif;color:var(--muted);margin-bottom:22px}
+code,pre{font-family:ui-monospace,Menlo,Consolas,monospace}
+.picker{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button{font:600 15px system-ui,sans-serif;border:1.5px solid var(--make);background:var(--surface);color:var(--ink);padding:9px 14px;border-radius:8px;cursor:pointer}
+button:hover{background:var(--make-bg)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--make);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--make);color:var(--bg)}
+button:disabled{opacity:.4;cursor:default}
+.lab{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+@media (max-width:760px){.lab{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.panel h3{font:600 14px system-ui,sans-serif;color:var(--muted);margin-bottom:10px}
+.code{background:var(--code-bg);color:var(--code-ink);border-radius:8px;padding:10px 0;overflow-x:auto;font-size:14px;line-height:1.7}
+.code div{padding:0 12px;white-space:pre;border-left:4px solid transparent}
+.code div.on{background:var(--hl);border-left-color:var(--make)}
+.code .ln{color:#7f9a9c;display:inline-block;width:2ch;margin-right:12px}
+.stack{min-height:150px;display:flex;flex-direction:column-reverse;gap:6px;border-bottom:4px solid var(--ink);padding-bottom:6px}
+.obj{font:600 15px ui-monospace,Menlo,monospace;background:var(--make-bg);border:2px solid var(--make);border-radius:6px;padding:8px 12px}
+.obj.new{animation:pop .35s}
+@keyframes pop{from{transform:translateY(-14px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.obj.new{animation:none}}
+.empty{font:14px system-ui,sans-serif;color:var(--muted);align-self:center;margin:auto}
+.base{font:12px system-ui,sans-serif;color:var(--muted);margin:4px 0 14px}
+.console{background:var(--code-bg);color:var(--code-ink);border-radius:8px;padding:10px 12px;min-height:110px;font:14px/1.7 ui-monospace,Menlo,monospace}
+.console .c{color:#6fe0d0}.console .d{color:#ffb27a}
+.note{font:15px/1.5 system-ui,sans-serif;margin:12px 0 0;padding:10px 12px;border-radius:8px;background:var(--make-bg);min-height:46px}
+.note.kill{background:var(--kill-bg)}
+.ctrl{display:flex;gap:8px;margin-top:14px;align-items:center;flex-wrap:wrap}
+.ctrl span{font:14px system-ui,sans-serif;color:var(--muted)}
+.cls{margin:14px 0}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+summary{cursor:pointer;font:600 16px system-ui,sans-serif}
+details pre{background:var(--code-bg);color:var(--code-ink);padding:10px 12px;border-radius:8px;overflow-x:auto;font-size:14px;margin:10px 0}
+.ans{font:15px/1.5 system-ui,sans-serif;border-left:4px solid var(--make);padding:4px 0 4px 12px;margin-top:8px}
+ul,ol{max-width:68ch;padding-left:22px}
+li{margin-bottom:6px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;font:15px/1.4 system-ui,sans-serif;min-width:420px}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:left}
+th{background:var(--make-bg)}
+footer{font:14px system-ui,sans-serif;color:var(--muted);margin-top:50px;border-top:1px solid var(--line);padding-top:14px}
+@media print{button{display:none}details{break-inside:avoid}details>*{display:block}}
+</style>
+</head>
+<body>
+<main>
+<h1>Object life cycle: when do constructors and destructors run?</h1>
+<p class="lead">Step through three short C++ programs. Watch objects pile up on the stack as they are created, and come off in reverse order as they are destroyed.</p>
+<p class="meta">Subject: OOP with C++ | Level: undergraduate / diploma | Topic: Constructors and destructors (syllabus unit 2.6) | Time: about 40 minutes</p>
+
+<h2>What students will learn</h2>
+<ul>
+<li>A constructor runs automatically when an object is created; a destructor runs automatically when it goes out of scope.</li>
+<li>Local objects are destroyed in the reverse order of their creation.</li>
+<li>Global objects are created before <code>main</code> starts and destroyed after it ends.</li>
+</ul>
+
+<h2>1. The class used in every example</h2>
+<div class="code cls" aria-label="Box class code" id="cls"></div>
+
+<h2>2. Step through a program</h2>
+<div class="picker" role="group" aria-label="Choose a program" id="picker"></div>
+<div class="lab">
+  <div class="panel"><h3>Program (main)</h3><div class="code" id="code"></div></div>
+  <div>
+    <div class="panel"><h3>Objects alive in memory (last created on top)</h3>
+      <div class="stack" id="stack"></div><div class="base">memory</div>
+      <h3>Console output</h3><div class="console" id="con" aria-live="polite"></div>
+    </div>
+  </div>
+</div>
+<p class="note" id="note">Press Next step to begin.</p>
+<div class="ctrl">
+  <button id="back">Back</button><button id="next">Next step</button><button id="reset">Start again</button><span id="count"></span>
+</div>
+
+<h2>3. Worksheet: predict the output</h2>
+<p>Each question uses the <code>Box</code> class above, with the same constructor and destructor messages. Write your answer first, then open the answer.</p>
+<div id="ws"></div>
+
+<h2>4. Class activity (15 minutes)</h2>
+<ol>
+<li>Mark a floor area as the scope: a rectangle with chalk or tape. This is the block between <code>{</code> and <code>}</code>.</li>
+<li>Pick volunteers to be objects. As the teacher reads each line of code aloud, a volunteer steps into the area and says "Created", plus their object name.</li>
+<li>When the teacher reads the closing brace, the last one in must be the first one out, saying "Destroyed". The class notices the reverse order.</li>
+<li>Repeat with a nested block (a smaller rectangle inside the first) to match program 2 above.</li>
+</ol>
+
+<h2>Notes for teachers</h2>
+<div class="tbl"><table>
+<tr><th>Common mistake</th><th>What to say</th></tr>
+<tr><td>Destructors run in the same order as constructors</td><td>They run in reverse, like a stack of plates.</td></tr>
+<tr><td>Destructors can take arguments</td><td>No. A destructor has no parameters, no return type, and a class has only one.</td></tr>
+<tr><td>Objects made with <code>new</code> are destroyed at the closing brace</td><td>No. They live until <code>delete</code> is called (worksheet question 4).</td></tr>
+<tr><td>Copying an object prints "Created" again</td><td>Only if the copy constructor prints it. The default copy constructor is silent (question 5).</td></tr>
+</table></div>
+<p style="margin-top:14px">To run the examples, compile with <code>g++ box.cpp -o box</code> after adding <code>#include &lt;iostream&gt;</code> and <code>using namespace std;</code>. Always compile and test each program yourself before class.</p>
+
+<footer>Draft made with AI assistance and checked by the teacher. Free to copy and adapt for classroom use. No student data is included in this page.</footer>
+</main>
+
+<script>
+var CLS=['class Box {','  string n;','public:','  Box(string s) {','    n = s;','    cout << "Created " << n << endl;','  }','  ~Box() {','    cout << "Destroyed " << n << endl;','  }','};'];
+var P=[
+{name:"Program 1: two local objects",lines:['int main() {','  Box a("A");','  Box b("B");','  cout << "End of main" << endl;','}'],
+ steps:[[1,"Created A",["A"],"Line 1 creates object a, so its constructor runs and prints a message."],[2,"Created B",["A","B"],"Object b is created. It sits on top of a."],[3,"End of main",["A","B"],"Ordinary output. No constructor or destructor runs here."],[4,"Destroyed B",["A"],"The closing brace ends the scope. The last object created, b, is destroyed first.",1],[4,"Destroyed A",[],"Then a is destroyed. Creation order A, B; destruction order B, A.",1]]},
+{name:"Program 2: an inner block",lines:['int main() {','  Box a("A");','  {','    Box b("B");','    cout << "Inside block" << endl;','  }','  Box c("C");','  cout << "End of main" << endl;','}'],
+ steps:[[1,"Created A",["A"],"Object a is created in the outer scope."],[3,"Created B",["A","B"],"Object b is created inside the inner block."],[4,"Inside block",["A","B"],"Ordinary output."],[5,"Destroyed B",["A"],"The inner block ends, so b is destroyed right away, while a stays alive.",1],[6,"Created C",["A","C"],"Object c is created after the block."],[7,"End of main",["A","C"],"Ordinary output."],[8,"Destroyed C",["A"],"main ends. c was created last, so it goes first.",1],[8,"Destroyed A",[],"Finally a is destroyed.",1]]},
+{name:"Program 3: a global object",lines:['Box g("G");','int main() {','  cout << "Start of main" << endl;','  Box a("A");','  cout << "End of main" << endl;','}'],
+ steps:[[0,"Created G",["G"],"A global object is created before main even starts."],[2,"Start of main",["G"],"Now main begins."],[3,"Created A",["G","A"],"Local object a is created."],[4,"End of main",["G","A"],"Ordinary output."],[5,"Destroyed A",["G"],"The local object is destroyed when main ends.",1],[5,"Destroyed G",[],"The global object is destroyed last, after main has finished.",1]]}];
+var Q=[
+["Q1. What does this print?","Box a(\"X\");\nBox b(\"Y\");\nBox c(\"Z\");","Created X, Created Y, Created Z, then at the end of main: Destroyed Z, Destroyed Y, Destroyed X. Destruction is in reverse order."],
+["Q2. What does this print?","Box a(\"P\");\n{\n  Box b(\"Q\");\n}\ncout << \"Done\" << endl;","Created P, Created Q, Destroyed Q, Done, Destroyed P. Q is destroyed at the inner closing brace, before Done is printed."],
+["Q3. Can a destructor take parameters or be overloaded? Why or why not?","","No. A destructor has no parameters and no return type, so a class can have only one. It is called automatically, so there is no way to pass it arguments."],
+["Q4. What does this print, and what problem does it show?","Box *p = new Box(\"H\");\ncout << \"End\" << endl;","Created H, End. The destructor never runs because delete p was not called. The object stays in memory: a memory leak. Adding delete p; would print Destroyed H."],
+["Q5. The class has no copy constructor of its own. What does this print?","Box a(\"A\");\nBox b = a;","Created A, Destroyed A, Destroyed A. The default copy constructor makes b silently, with no Created message, but both objects are destroyed and each prints a message."]];
+var cur=0,idx=0,$=function(i){return document.getElementById(i)};
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function drawCls(){$("cls").innerHTML=CLS.map(function(l,i){return '<div><span class="ln">'+(i+1)+'</span>'+esc(l)+'</div>'}).join("")}
+function render(){
+ var p=P[cur],st=idx>0?p.steps[idx-1]:null;
+ $("code").innerHTML=p.lines.map(function(l,i){return '<div class="'+(st&&st[0]===i?'on':'')+'"><span class="ln">'+(i+1)+'</span>'+esc(l)+'</div>'}).join("");
+ var alive=st?st[2]:[];
+ $("stack").innerHTML=alive.length?alive.map(function(o,i){var n=st&&i===alive.length-1&&!st[4]&&st[1].indexOf("Created")===0;return '<div class="obj'+(n?' new':'')+'">'+o+'</div>'}).join(""):'<div class="empty">no objects yet</div>';
+ $("con").innerHTML=p.steps.slice(0,idx).map(function(s){var d=s[1].indexOf("Destroyed")===0,c=s[1].indexOf("Created")===0;return '<div class="'+(c?'c':d?'d':'')+'">'+s[1]+'</div>'}).join("");
+ var n=$("note");n.className="note"+(st&&st[4]?" kill":"");n.textContent=st?st[3]:"Press Next step to begin.";
+ $("back").disabled=idx===0;$("next").disabled=idx===p.steps.length;
+ $("count").textContent="Step "+idx+" of "+p.steps.length;
+}
+function pick(i){cur=i;idx=0;var b=document.querySelectorAll("#picker button");for(var k=0;k<b.length;k++)b[k].setAttribute("aria-pressed",k===i);render()}
+P.forEach(function(p,i){var b=document.createElement("button");b.textContent=p.name;b.onclick=function(){pick(i)};$("picker").appendChild(b)});
+$("next").onclick=function(){if(idx<P[cur].steps.length){idx++;render()}};
+$("back").onclick=function(){if(idx>0){idx--;render()}};
+$("reset").onclick=function(){idx=0;render()};
+$("ws").innerHTML=Q.map(function(q){return '<details><summary>'+esc(q[0])+'</summary>'+(q[1]?'<pre>'+esc(q[1])+'</pre>':'')+'<details><summary>Show answer</summary><div class="ans">'+esc(q[2])+'</div></details></details>'}).join("");
+drawCls();pick(0);
+</script>
+</body>
+</html>

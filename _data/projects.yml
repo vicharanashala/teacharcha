@@ -69,3 +69,14 @@
   link: "https://vicharanashala.github.io/teacharcha/projects/dsm-vs-icd/"
   image: "dsm-vs-icd.png"
   permission_given: true   # by email, 25 December 2026, with name and institution
+
+- title: "C++ Object Life Cycle"
+  teacher: "B. M. Sontakke"
+  institution: ""   # wants it shown; asked by email which institution to add
+  subject: "Computer Science"
+  level: "Undergraduate and diploma"
+  type: "Interactive lesson"
+  summary: "When does C++ create an object, and when does it destroy it? Students step through three short programs and watch it happen, then predict the output of five more. Includes a 15-minute class activity and teacher notes, for about 40 minutes in all."
+  link: "https://vicharanashala.github.io/teacharcha/projects/cpp-object-life-cycle/"
+  image: "cpp-object-life-cycle.png"
+  permission_given: true   # by email, 25 December 2026, with name and institution
