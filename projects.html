@@ -18,3 +18,12 @@ description: Teaching and learning resources made by teachers and shared on Teac
 {% else %}
   {% include projects-empty.html %}
 {% endif %}
+
+{% assign share_link = "https://vicharanashala.ai/contact/" %}{% if site.projects_form and site.projects_form != "" %}{% assign share_link = site.projects_form %}{% endif %}
+<aside class="ta-join" id="share">
+  <div>
+    <h2>Made something for your class?</h2>
+    <p>Share it with other college teachers. The lab team reads it first, and nothing goes up without your permission.</p>
+  </div>
+  <a class="ta-button ta-button-warm" href="{{ share_link }}" target="_blank" rel="noopener noreferrer">Share your project<span class="ta-visually-hidden"> (opens in a new tab)</span></a>
+</aside>

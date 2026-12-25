@@ -91,7 +91,7 @@ home_text: Rohan stopped lecturing three weeks ago. What would you do?
 reading_title: Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom
 source: Louis Deslauriers, Logan McCarty, Kelly Miller, Kristina Callaghan and Greg Kestin, PNAS, 2019 (open access, CC BY-NC-ND 4.0)
 link: https://doi.org/10.1073/pnas.1821936116
-reading_intro: The authors randomly placed 149 physics students at Harvard in an active class or a polished lecture on the same material. The study covers two class meetings. It doesn't look at complaint letters or feedback forms, and it doesn't say what to do for students who do worse.
+reading_intro: The study covers 149 physics students at Harvard and two class meetings. Each student had one active class and one polished lecture, on two topics. Which came first was decided at random. It doesn't look at complaint letters or feedback forms, and it doesn't say what to do for students who do worse.
 in_one_line: Students in the active class learned more, but felt they had learned less.
 ideas:
 - day: Monday, 9 pm

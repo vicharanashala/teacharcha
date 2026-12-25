@@ -14,19 +14,25 @@ Teacharcha has one shared purpose: to bring the good teachers of this country to
 
 Teaching well takes courage, and it is easier in good company. Here, we offer one another support to transform our classrooms.
 
-Teacharcha is completely not for profit.
+Teacharcha is not for profit.
 
 ## What you can do here
 
-Think through [real situations]({{ '/situations/' | relative_url }}), [work through problems in small circles]({{ '/circles/' | relative_url }}), [share your work]({{ '/projects/' | relative_url }}) and [find others in your discipline]({{ '/community/' | relative_url }}). Much of what teachers learn stays inside one staffroom. Teacharcha gives it a place to live and be found.
+Think through [classroom situations]({{ '/situations/' | relative_url }}), [work through problems in small circles]({{ '/circles/' | relative_url }}), [share your work]({{ '/projects/' | relative_url }}) and [find others in your discipline]({{ '/community/' | relative_url }}). Much of what teachers learn stays inside one staffroom. Teacharcha gives it a place to live and be found.
 
 ## What it holds
 
-The site will grow in stages. It begins with projects that teachers make in the lab's programmes, credited as each teacher chooses, and short notes on readings in AI in education, teaching and learning. Each note links to the original work, and all rights stay with its authors and publishers. A podcast and more lab videos will follow.
+**Situations.** Short classroom stories. The stories and their people are invented, and written with AI. Each one comes with a short note on a published reading and a link to the original work. All rights stay with its authors and publishers.
+
+**Circles.** Small groups of teachers who meet online. The first ones are coming soon.
+
+**Projects.** Resources made by teachers, credited as each teacher chooses.
+
+**Trainings.** Faculty programmes across India, gathered from public pages.
 
 ## How projects are chosen
 
-Teachers review one another's work during the programme and can recommend a resource. The lab team reads the recommended resources and selects what appears here. A project is shown only with its teacher's permission.
+Some projects come from the lab's programmes. Teachers review one another's work during the programme and can recommend a resource. Any college teacher can also [share a project directly]({{ '/projects/' | relative_url }}#share). The lab team reads each one and selects what appears here. A project is shown only with its teacher's permission.
 
 ## Who looks after it
 

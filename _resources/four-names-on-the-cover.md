@@ -72,7 +72,7 @@ chapters:
 - day: Friday
   title: The part you didn't write
   story:
-  - The report keeps its marks. For the last ten, Asha asks each of them to explain a part they didn't write. Gayatri explains Neeraj's well. Neeraj can't explain hers. He says he never read it to the end.
+  - The report keeps its marks. For the last ten, Asha asks each of them to explain someone else's work. Gayatri explains Neeraj's report well. Asha hands Neeraj the section Gayatri had sent him. He can't explain it. He says he never read it to the end.
   - Tarun and Pooja lose the most. They say nobody told them this would happen.
   question: Were Tarun and Pooja treated fairly?
   answer: They did little. They were also judged by a rule that came after the work was done.

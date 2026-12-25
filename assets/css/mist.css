@@ -53,3 +53,6 @@ a:focus-visible{outline:3px solid #d99a6c;outline-offset:3px}
 .moment .in,.train .in{grid-template-columns:minmax(0,1fr);gap:1.8rem}}
 /* Home: why Teacharcha exists */
 .why{background:#fff;padding-bottom:3rem}.why h2{max-width:19em;font-size:clamp(2rem,4.6vw,3.9rem)}.say{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;max-width:52rem;margin-top:2.6rem;padding-top:2rem;border-top:3px solid #d99a6c}.say p{margin:0;font-size:1.3rem;line-height:1.45}.np{margin:2.2rem 0 0;color:var(--soft)}.np a{color:var(--ink);text-underline-offset:4px}@media(max-width:800px){.say{grid-template-columns:1fr;gap:1rem}.say p{font-size:1.15rem}}
+
+/* "Coming soon" line under the main buttons */
+.hero .soon{margin:18px 0 0;font-size:.95rem;opacity:.85}
