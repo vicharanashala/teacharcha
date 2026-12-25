@@ -3,14 +3,22 @@ layout: page
 title: About Teacharcha
 permalink: /about/
 kicker: About
-heading: A place for what teachers learn from one another
-lead: Much of that learning stays inside one staffroom or one programme. Teacharcha gives it a place to live and be found.
+heading: Bringing the good teachers of this country to one place
+lead: So that change can begin in their classrooms.
 description: What Teacharcha is, what it holds and who looks after it.
 ---
 
-## Our goal
+## Why we are here
 
-No teacher should have to figure it out alone. Teacharcha helps teachers think through real situations, learn from good readings, share their work, [work through problems in small circles]({{ '/circles/' | relative_url }}) and [find others in their discipline]({{ '/community/' | relative_url }}).
+Teacharcha has one shared purpose: to bring the good teachers of this country to one place, and to let change begin in their classrooms.
+
+Teaching well takes courage, and it is easier in good company. Here, we offer one another support to transform our classrooms.
+
+Teacharcha is completely not for profit.
+
+## What you can do here
+
+Think through [real situations]({{ '/situations/' | relative_url }}), [work through problems in small circles]({{ '/circles/' | relative_url }}), [share your work]({{ '/projects/' | relative_url }}) and [find others in your discipline]({{ '/community/' | relative_url }}). Much of what teachers learn stays inside one staffroom. Teacharcha gives it a place to live and be found.
 
 ## What it holds
 
