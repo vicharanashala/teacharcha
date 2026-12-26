@@ -1,6 +1,6 @@
 <!-- The people who run the circles. The details come from _data/circles.yml. -->
-<div class="faces">
+<div class="faces{% if site.data.circles.size == 4 %} four{% endif %}">
   {% for person in site.data.circles %}
-  <figure class="rv"><div class="ph"><img src="{{ '/assets/images/people/' | append: person.photo | relative_url }}" alt="{{ person.name | escape }}"{% if person.focus %} style="object-position:{{ person.focus }}"{% endif %}></div><figcaption><strong>{{ person.name | escape }}</strong><span>{{ person.role | escape }}</span></figcaption></figure>
+  <figure class="rv"><div class="ph"><img src="{{ '/assets/images/people/' | append: person.photo | relative_url }}" alt="{{ person.name | escape }}"{% if person.focus %} style="object-position:{{ person.focus }}"{% endif %}></div><figcaption><strong>{{ person.name | escape }}</strong><span>{{ person.role | escape }}</span>{% if person.place %}<span>{{ person.place | escape }}</span>{% endif %}</figcaption></figure>
   {% endfor %}
 </div>

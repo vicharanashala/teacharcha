@@ -56,3 +56,8 @@ a:focus-visible{outline:3px solid #d99a6c;outline-offset:3px}
 
 /* "Coming soon" line under the main buttons */
 .hero .soon{margin:18px 0 0;font-size:.95rem;opacity:.85}
+
+/* Four people: one row on a computer, two by two on a phone */
+.faces.four{grid-template-columns:repeat(4,1fr);max-width:1080px;gap:1.8rem}
+.faces.four figure:nth-child(3){margin-top:-1.2rem;margin-bottom:1.2rem}
+@media(max-width:800px){.faces.four{grid-template-columns:1fr 1fr;gap:1.8rem 1rem}.faces.four figure:nth-child(n){margin:0}}
