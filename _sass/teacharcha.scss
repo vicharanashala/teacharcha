@@ -1178,3 +1178,17 @@ body { color: #263a4d; background: #fff; }
 .ta-button-light, .ta-button-light:visited, .ta-button-quiet, .ta-button-quiet:visited { border-color: #c6d9e9; background: #fff; color: #263a4d; }
 .ta-net { polygon, path { stroke: #a9c6de; } span { background: #fff; color: #3f6c93; } .ta-net-hub { background: #3f6c93; color: #fff; box-shadow: 0 0 0 8px rgba(63, 108, 147, 0.15); } }
 .ta-project img { object-position: 50% 0; }
+
+/* Projects page: discipline buttons and feedback */
+.ta-filter { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.7rem; }
+.ta-filter[hidden], .ta-project[hidden] { display: none; }
+.ta-filter button { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 40px; padding: 0.35rem 0.5rem 0.35rem 0.9rem; border: 1px solid #b9cbdb; border-radius: 99px; background: #fff; color: #24384c; font: inherit; font-size: 0.92rem; cursor: pointer; }
+.ta-filter button:hover { border-color: #3f6c93; }
+.ta-filter button[aria-pressed="true"] { background: #3f6c93; border-color: #3f6c93; color: #fff; }
+.ta-filter button:focus-visible { outline: 3px solid #d99a6c; outline-offset: 2px; }
+.ta-filter-n { min-width: 1.6rem; padding: 0.05rem 0.4rem; border-radius: 99px; background: #eaf1f8; color: #24384c; font-size: 0.82rem; font-weight: 600; text-align: center; }
+.ta-filter-say { color: #46596c; font-size: 0.92rem; margin-bottom: 1rem; }
+.ta-project-body .ta-project-fix { margin-top: 0.5rem; color: #5f5f5f; font-size: 0.82rem; }
+.ta-fix { margin: 2rem 0; padding: 1.2rem 1.3rem; border: 1px solid #cfdeea; border-radius: 12px; background: #fff; }
+.ta-fix h2 { font-size: 1.25rem; margin: 0 0 0.4rem; }
+.ta-fix p { margin-bottom: 0.6rem; }

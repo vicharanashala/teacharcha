@@ -1,0 +1,1 @@
+{% assign fb = "https://vicharanashala.ai/contact/" %}{% if site.feedback_form and site.feedback_form != "" %}{% assign fb = site.feedback_form %}{% if include.title and site.feedback_entry != "" %}{% assign t = include.title | url_encode %}{% assign fb = fb | append: "?usp=pp_url&" | append: site.feedback_entry | append: "=" | append: t %}{% endif %}{% endif %}{{ fb }}
