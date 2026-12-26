@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4357
+   "count": 4358
   },
   "NITTTR Chandigarh": {
    "ok": true,
-   "count": 53
+   "count": 54
   }
  },
  "programmes": [
@@ -374,6 +374,20 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Leadership and administration"
+  },
+  {
+   "title": "Traditional Indian Music and Holistic Healing: A Psychological Perspective",
+   "organiser": "Indian Institute of Technology Kharagpur, Kharagpur",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2026-12-26",
+   "end": "2026-12-31",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261225152628.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": true,
+   "theme": "Social sciences, commerce and law"
   },
   {
    "title": "Refresher Course in Commerce and Management",
@@ -1858,6 +1872,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Languages, literature and arts"
+  },
+  {
+   "title": "AI Sovereignty, Security and Local LLM Deployment",
+   "organiser": "NITTTR Chandigarh",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-01-18",
+   "end": "2027-01-22",
+   "brochure": "https://fdp.nitttrchd.ac.in/fdp2025/Upload/2026-2027/ICT-68/ICT-68_ICT-68%20Course%20Contents%20and%20Outcomes%20%281%29.pdf",
+   "link": "https://fdp.nitttrchd.ac.in/fdp2025/latestcourses.php",
+   "apply_note": "Apply on the NITTTR Chandigarh site",
+   "source": "NITTTR Chandigarh",
+   "running": false,
+   "theme": "AI, data and digital"
   },
   {
    "title": "Personality Development",
