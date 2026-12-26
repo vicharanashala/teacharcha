@@ -14,7 +14,7 @@
 # - discipline puts the project under a button on the Projects page. The buttons and their
 #   numbers are made from this file. Use the same spelling every time. In use now:
 #   Agriculture and Life Sciences / Commerce and Management / Computer Science /
-#   Humanities and Social Sciences / Science and Mathematics
+#   Humanities and Social Sciences / Law / Science and Mathematics
 # - image is optional. Put the picture in assets/images/projects/ and write its file name.
 #
 # SAMPLE (this one does not appear on the site)
@@ -113,4 +113,16 @@
   summary: "Why can one neuron learn AND and OR, but never XOR? Students build a neuron with sliders, train a perceptron, and watch gradient descent settle or run away as they change the learning rate. Each of the three experiments comes with a hint."
   link: "https://vicharanashala.github.io/teacharcha/projects/neuron-lab/"
   image: "neuron-lab.png"
+  permission_given: true   # by email, 26 December 2026, with name and institution
+
+- title: "Tort Trials"
+  teacher: "Dr. R. Gomathi"
+  institution: "School of Law, SASTRA Deemed to be University, Thanjavur"
+  subject: "Law of Torts"
+  discipline: "Law"
+  level: "Undergraduate"
+  type: "Quiz game"
+  summary: "Students take the bench: decide cases from the facts, match landmark cases to the rules they made, and translate Latin maxims, with 30 seconds for each question. Every answer shows the leading authority, so they learn as they play."
+  link: "https://vicharanashala.github.io/teacharcha/projects/tort-trials/"
+  image: "tort-trials.png"
   permission_given: true   # by email, 26 December 2026, with name and institution
