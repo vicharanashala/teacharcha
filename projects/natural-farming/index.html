@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natural Farming: Principles, Inputs and Evidence | Lesson Pack for M.Sc.</title>
+<meta name="description" content="Open lesson pack for M.Sc. Agriculture and Rural Development: lesson plan, worksheet, self-check quiz and discussion case on natural farming in India.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Teacharcha">
+<meta property="og:title" content="Natural Farming: Principles, Inputs and Evidence">
+<meta property="og:description" content="A postgraduate lesson pack on natural farming, with a field practical, a quiz and a village debate. By Dr. Sudarsan Biswas.">
+<meta property="og:url" content="https://vicharanashala.github.io/teacharcha/projects/natural-farming/">
+<meta property="og:image" content="https://vicharanashala.github.io/teacharcha/assets/images/projects/natural-farming.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/teacharcha/assets/images/tab-icon.svg" type="image/svg+xml">
+<style>
+:root{--green:#2f6b3a;--green-d:#1f4a28;--green-l:#e8f2ea;--soil:#7a4e2d;--soil-l:#f6eee6;--ink:#1d2321;--muted:#5b6560;--line:#d9e0dc;--bg:#fbfcfb;--warn:#8a5a00;--warn-l:#fff5df}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+a{color:var(--green)}
+header.hero{background:var(--green-d);color:#fff;padding:48px 20px 40px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.hero .kicker{text-transform:uppercase;letter-spacing:.08em;font-size:13px;opacity:.85;margin:0 0 8px}
+.hero h1{font-size:34px;line-height:1.2;margin:0 0 12px}
+.hero p.sub{font-size:18px;opacity:.92;margin:0 0 20px;max-width:720px}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 12px;font-size:14px}
+nav.toc{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+nav.toc a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:14px;padding:6px 10px;border-radius:6px}
+nav.toc a:hover{background:var(--green-l)}
+main section{padding:36px 0;border-bottom:1px solid var(--line)}
+h2{font-size:26px;margin:0 0 6px;color:var(--green-d)}
+h2 .num{display:inline-block;background:var(--green);color:#fff;border-radius:6px;font-size:15px;padding:1px 9px;margin-right:10px;vertical-align:4px}
+h3{font-size:19px;margin:26px 0 8px}
+p.lead{color:var(--muted);margin:0 0 18px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.card h4{margin:0 0 6px;font-size:16px;color:var(--green-d)}
+.card p{margin:0;font-size:15px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:15px;margin:8px 0 4px}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--green-l);color:var(--green-d)}
+.tablewrap{overflow-x:auto}
+.note{border-left:4px solid var(--green);background:var(--green-l);padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:15.5px}
+.note.warn{border-color:var(--warn);background:var(--warn-l)}
+.note.soil{border-color:var(--soil);background:var(--soil-l)}
+ol li,ul li{margin-bottom:4px}
+.btn{display:inline-block;background:var(--green);color:#fff;border:none;border-radius:8px;padding:9px 16px;font-size:15px;cursor:pointer;text-decoration:none;font-family:inherit}
+.btn.ghost{background:#fff;color:var(--green);border:1px solid var(--green)}
+.btn:hover{filter:brightness(1.08)}
+.ws-q{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0}
+.ws-q .lines{border-bottom:1px dashed #b9c3be;height:28px}
+.answer{display:none;margin-top:10px;background:var(--soil-l);border-radius:8px;padding:10px 14px;font-size:15px}
+.show-answers .answer{display:block}
+.quiz-q{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+.quiz-q p.q{font-weight:600;margin:0 0 10px}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:8px;padding:9px 12px;margin:6px 0;font-size:15.5px;cursor:pointer;font-family:inherit;color:var(--ink)}
+.opt:hover:not([disabled]){background:var(--green-l)}
+.opt.right{background:#e3f4e6;border-color:#3d8b4d}
+.opt.wrong{background:#fbe9e7;border-color:#c0574a}
+.opt[disabled]{cursor:default}
+.fb{display:none;font-size:15px;margin-top:8px;padding:8px 12px;border-radius:8px;background:var(--green-l)}
+.score{font-size:18px;font-weight:600;margin-top:16px}
+.role{background:#fff;border:1px solid var(--line);border-top:4px solid var(--soil);border-radius:10px;padding:14px 16px}
+.role h4{margin:0 0 4px}
+.role p{margin:0;font-size:15px}
+.evidence{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.evidence .tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--soil);font-weight:700}
+footer{padding:30px 0 50px;color:var(--muted);font-size:14px}
+.refs li{margin-bottom:8px;font-size:15px}
+.print-only{display:none}
+.bl{display:inline-block;font-size:12px;line-height:1.5;padding:1px 9px;border-radius:999px;font-weight:600;white-space:nowrap;vertical-align:1px;margin-left:4px}
+.bl.rem{background:#e3eefc;color:#1d4f91}.bl.und{background:#e2f3ea;color:#1f6b45}.bl.app{background:#fff1cf;color:#6e4b00}
+.bl.ana{background:#fde5d8;color:#8a3a12}.bl.eva{background:#efe4fa;color:#5b2a86}.bl.cre{background:#fce1ea;color:#8c1d4a}
+.pyramid{display:flex;flex-direction:column;align-items:center;gap:4px;margin:10px 0 18px}
+.pyramid div{border-radius:6px;padding:7px 10px;text-align:center;font-size:14.5px;font-weight:600}
+.lvl-score{font-size:15px;margin-top:6px}
+@media (max-width:600px){.hero h1{font-size:27px}body{font-size:16px}}
+@media print{
+  nav.toc,.btn,.no-print{display:none!important}
+  header.hero{background:#fff;color:#000;padding:0 0 10px;border-bottom:2px solid #000}
+  .chip{border-color:#999}
+  body{background:#fff;font-size:12pt}
+  main section{page-break-inside:auto;padding:16px 0}
+  .quiz-q,.ws-q,.card,.role,.evidence{break-inside:avoid}
+  .print-only{display:block}
+  a{color:#000}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Open teaching resource &middot; M.Sc. Agriculture / Rural Development</p>
+    <h1>Natural Farming: Principles, Inputs and Evidence</h1>
+    <p class="sub">A ready-to-use lesson pack designed around Bloom's taxonomy, moving students from remembering the practices to designing a natural farming plan. It includes a two-session lesson plan, a field practical, a worksheet, a self-check quiz and a discussion case set in Jharkhand.</p>
+    <div class="meta">
+      <span class="chip">Level: Postgraduate</span>
+      <span class="chip">Time: 2 &times; 90 min + 2 h practical</span>
+      <span class="chip">Bloom-aligned</span>
+      <span class="chip">Licence: CC BY 4.0</span>
+      <span class="chip">Author: Dr. Sudarsan Biswas, RKMVERI Ranchi</span>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Contents">
+  <div class="wrap">
+    <a href="#overview">Overview</a>
+    <a href="#plan">Lesson plan</a>
+    <a href="#notes">Teacher notes</a>
+    <a href="#practical">Practical</a>
+    <a href="#worksheet">Worksheet</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#case">Discussion case</a>
+    <a href="#assess">Assessment</a>
+    <a href="#refs">References</a>
+    <a href="#ai">How this was made</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- 1. OVERVIEW -->
+<section id="overview">
+  <h2><span class="num">1</span>Overview</h2>
+  <p class="lead">For teachers of agronomy, soil science, organic farming and rural development courses. Use the whole pack or any one part.</p>
+
+  <h3>Learning outcomes, by Bloom's level</h3>
+  <p>The pack climbs Bloom's revised taxonomy (Anderson &amp; Krathwohl, 2001). The lower levels are covered in Session 1, application in the practical, and the higher-order levels in Session 2 and the assignment. By the end, students will be able to:</p>
+  <div class="tablewrap"><table>
+    <tr><th style="width:15%">Level</th><th>Learning outcome</th><th style="width:30%">Where it is practised and assessed</th></tr>
+    <tr><td><span class="bl rem">Remember</span></td><td><strong>Recall</strong> the four core practices, the nine NMNF principles and the main provisions of NMNF.</td><td>Mini-lecture; quiz Q1, Q5, Q6, Q11; worksheet A1</td></tr>
+    <tr><td><span class="bl und">Understand</span></td><td><strong>Explain</strong> how mulching, jeevamrit and reduced tillage change soil conditions, and <strong>distinguish</strong> natural farming from conventional and organic farming.</td><td>Hook; pair task; quiz Q2, Q3, Q7&ndash;Q10; worksheet A2, A3</td></tr>
+    <tr><td><span class="bl app">Apply</span></td><td><strong>Prepare</strong> jeevamrit and beejamrit to a written protocol, and <strong>calculate</strong> the inputs a farm needs for a season.</td><td>Field practical; worksheet B1&ndash;B3; quiz Q4, Q12</td></tr>
+    <tr><td><span class="bl ana">Analyse</span></td><td><strong>Compare</strong> protocols and observation logs, and <strong>examine</strong> why field trials and modelling studies reach different conclusions.</td><td>Report back; evidence briefing; worksheet C1, C2; quiz Q13</td></tr>
+    <tr><td><span class="bl eva">Evaluate</span></td><td><strong>Judge</strong> claims made for natural farming against evidence, and <strong>recommend</strong> a course of action for a village.</td><td>Gram sabha role-play; worksheet D1, D2; quiz Q14</td></tr>
+    <tr><td><span class="bl cre">Create</span></td><td><strong>Design</strong> a one-acre transition plan and an on-farm trial for a natural farming cluster.</td><td>Worksheet E1, E2; reflective assignment</td></tr>
+  </table></div>
+
+  <div class="pyramid" aria-label="Bloom's taxonomy pyramid">
+    <div class="bl cre" style="width:30%;margin:0">Create: design a plan</div>
+    <div class="bl eva" style="width:42%;margin:0">Evaluate: judge and recommend</div>
+    <div class="bl ana" style="width:54%;margin:0">Analyse: compare and examine</div>
+    <div class="bl app" style="width:66%;margin:0">Apply: prepare and calculate</div>
+    <div class="bl und" style="width:78%;margin:0">Understand: explain and distinguish</div>
+    <div class="bl rem" style="width:90%;margin:0">Remember: recall and name</div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><h4>Before class</h4><p>Students read the NMNF overview and one evidence paper (see References). The pre-reading takes about 30 minutes.</p></div>
+    <div class="card"><h4>Materials</h4><p>Projector, printed worksheets, and for the practical: a 200 L drum, desi cow dung and urine, jaggery, pulse flour, bund soil, a wooden stick, a jute bag and gloves.</p></div>
+    <div class="card"><h4>Prior knowledge</h4><p>Basics of soil fertility, nutrient cycling and soil microbiology. Some exposure to organic farming helps.</p></div>
+    <div class="card"><h4>Linked to CoNF training</h4><p>The topics follow Round 1 of the NMNF training module for Centres of Natural Farming (principles, soil health, cropping systems, livestock, seed, pest management and bio-inputs), so the pack can also support KVK and university master-trainer sessions.</p></div>
+    <div class="card"><h4>Adapting it</h4><p>For B.Sc. classes, stop at the Analyse level and keep the practical. For extension training, focus on the Apply level (the practical) and use the case study as the main activity.</p></div>
+  </div>
+</section>
+
+<!-- 2. LESSON PLAN -->
+<section id="plan">
+  <h2><span class="num">2</span>Lesson plan</h2>
+  <p class="lead">Two 90-minute classroom sessions and one 2-hour field practical. Timings are a guide. Each activity is tagged with the Bloom's level it targets, so the sequence climbs from Remember to Create.</p>
+
+  <h3>Session 1: What natural farming is, and how it differs</h3>
+  <div class="tablewrap"><table>
+    <tr><th style="width:12%">Time</th><th style="width:28%">Activity</th><th>What the teacher does</th><th style="width:22%">Resource</th></tr>
+    <tr><td>0&ndash;10 min</td><td>Hook<br><span class="bl und">Understand</span></td><td>Show two photos of a field, one mulched and one bare. Ask: "Which soil will be cooler and wetter at noon in May? Why does that matter for a crop?" Collect answers on the board.</td><td>Two field photos</td></tr>
+    <tr><td>10&ndash;30 min</td><td>Mini-lecture<br><span class="bl rem">Remember</span></td><td>Define natural farming and trace it from Subhash Palekar's Zero Budget Natural Farming to the National Mission on Natural Farming (NMNF). Introduce the four core practices and the nine principles used under NMNF.</td><td>Teacher notes 3.1&ndash;3.4</td></tr>
+    <tr><td>30&ndash;55 min</td><td>Pair task: comparison table<br><span class="bl und">Understand</span></td><td>Pairs fill in the blank comparison of conventional, organic and natural farming (Worksheet Part A), then compare with another pair.</td><td>Worksheet Part A</td></tr>
+    <tr><td>55&ndash;75 min</td><td>Debrief<br><span class="bl und">Understand</span></td><td>Go through the table. Stress that natural farming avoids purchased inputs, organic ones included, and relies on on-farm, livestock-based preparations and mulch.</td><td>Teacher notes 3.5</td></tr>
+    <tr><td>75&ndash;90 min</td><td>Exit check<br><span class="bl rem">Remember</span></td><td>Students take the self-check quiz on their phones and note the questions they got wrong for next session.</td><td>Quiz (section 6)</td></tr>
+  </table></div>
+
+  <h3>Field practical: Preparing jeevamrit and beejamrit (2 h)</h3>
+  <div class="tablewrap"><table>
+    <tr><th style="width:12%">Time</th><th style="width:28%">Activity</th><th>What the teacher does</th><th style="width:22%">Resource</th></tr>
+    <tr><td>0&ndash;15 min</td><td>Safety briefing<br><span class="bl und">Understand</span></td><td>Cover hygiene (gloves, handwashing, no eating during work), what each ingredient is for, and how the batch will be monitored.</td><td>Practical sheet (section 4)</td></tr>
+    <tr><td>15&ndash;75 min</td><td>Group preparation<br><span class="bl app">Apply</span></td><td>Groups of 4&ndash;5 prepare one 200 L jeevamrit batch and a small beejamrit batch, then label the drum with the date and the group name.</td><td>Ingredients, drums</td></tr>
+    <tr><td>75&ndash;105 min</td><td>Seed treatment<br><span class="bl app">Apply</span></td><td>Treat a sample of seed with beejamrit and shade-dry it. Keep an untreated lot for comparison and set up a simple germination test.</td><td>Seed, trays, beejamrit</td></tr>
+    <tr><td>105&ndash;120 min</td><td>Observation log<br><span class="bl ana">Analyse</span></td><td>Each group sets up a log for smell, froth, colour and temperature, to be filled in morning and evening until the batch is used.</td><td>Log template (section 4)</td></tr>
+  </table></div>
+
+  <h3>Session 2: Evidence, scale and a policy decision</h3>
+  <div class="tablewrap"><table>
+    <tr><th style="width:12%">Time</th><th style="width:28%">Activity</th><th>What the teacher does</th><th style="width:22%">Resource</th></tr>
+    <tr><td>0&ndash;15 min</td><td>Report back<br><span class="bl ana">Analyse</span></td><td>Groups share their jeevamrit observation logs and germination results. Ask what varied between groups, and why.</td><td>Group logs</td></tr>
+    <tr><td>15&ndash;35 min</td><td>Calculation task<br><span class="bl app">Apply</span></td><td>Students scale the recipes to farm size and season (Worksheet Part B). Draw out the manure and labour this needs.</td><td>Worksheet Part B</td></tr>
+    <tr><td>35&ndash;50 min</td><td>Evidence briefing<br><span class="bl ana">Analyse</span></td><td>Present the evidence cards: field trials showing yield gains, a modelling study warning of nitrogen limits, and a multi-state adoption survey. Ask what each study can and cannot show.</td><td>Evidence cards (section 7)</td></tr>
+    <tr><td>50&ndash;80 min</td><td>Role-play<br><span class="bl eva">Evaluate</span></td><td>Run the gram sabha role-play from the discussion case. Each group argues for one stakeholder, then the class votes on a recommendation.</td><td>Discussion case (section 7)</td></tr>
+    <tr><td>80&ndash;90 min</td><td>Wrap-up and assignment<br><span class="bl cre">Create</span></td><td>Summarise the strongest arguments on each side. Introduce the Create tasks (worksheet E1&ndash;E2) and set the reflective assignment.</td><td>Assessment (section 8)</td></tr>
+  </table></div>
+</section>
+
+<!-- 3/4. TEACHER NOTES -->
+<section id="notes">
+  <h2><span class="num">3</span>Teacher notes</h2>
+  <p class="lead">Background for the mini-lecture, with sources so you can check and update the figures.</p>
+
+  <h3>3.1 What natural farming is</h3>
+  <p>The Government of India describes natural farming as chemical-free farming. It uses methods built around local livestock and diversified crop systems, and rests on local agro-ecological principles. It grew out of the Zero Budget Natural Farming (ZBNF) movement started by Subhash Palekar in Maharashtra, and was later promoted through the Bharatiya Prakritik Krishi Paddhati (BPKP) sub-scheme and state programmes such as Andhra Pradesh Community-Managed Natural Farming (APCNF). Its roots also go back to Masanobu Fukuoka's "do-nothing" farming in Japan, which did away with tillage, fertilisers, pesticides and weeding.</p>
+  <p>Natural farming sits among several related approaches that students often confuse: certified organic farming, conservation agriculture, permaculture, biodynamic farming, regenerative agriculture and agroecology. The MANAGE study material for master trainers (2023) compares them in its first chapter, which works well as pre-reading.</p>
+
+  <h3>3.2 The National Mission on Natural Farming</h3>
+  <p>The Union Cabinet approved NMNF on 25 November 2024 as a standalone Centrally Sponsored Scheme. The targets announced at launch were:</p>
+  <ul>
+    <li>Outlay of &#8377;2,481 crore (&#8377;1,584 crore central share, &#8377;897 crore state share)</li>
+    <li>7.5 lakh hectares and 1 crore farmers, in 15,000 clusters in gram panchayats</li>
+    <li>10,000 Bio-input Resource Centres (BRCs) to supply ready-to-use inputs</li>
+    <li>30,000 Krishi Sakhis or community resource persons for awareness and handholding</li>
+  </ul>
+  <div class="note">Check the NMNF portal and recent PIB releases before teaching, since targets and progress figures get updated.</div>
+
+  <h3>3.3 From four practices to nine principles</h3>
+  <p>Palekar's system rests on <strong>four "wheels"</strong>: beejamrit, jeevamrit, acchadana (mulching) and whapasa. The draft Technical Manual on Natural Farming shared with the Centres of Natural Farming (CoNFs) under NMNF frames natural farming more broadly, as nine principles:</p>
+  <ol>
+    <li>Increase organic matter in the soil</li>
+    <li>Disturb the soil as little as possible (no tillage, or shallow tillage of 10&ndash;15 cm)</li>
+    <li>Diversify cropping systems; the MANAGE material suggests at least 8 crops on a farm over the year</li>
+    <li>Keep the soil covered all year round (365-day soil cover)</li>
+    <li>Integrate livestock</li>
+    <li>Manage pests through natural farming methods</li>
+    <li>Use no synthetic chemical inputs</li>
+    <li>Use bio-inputs made on the farm</li>
+    <li>Use locally adapted seeds</li>
+  </ol>
+  <div class="note">A good class question: which of the nine principles are unique to natural farming, and which does it share with conservation agriculture or organic farming? Most students find that only principles 5 and 8 really set it apart.</div>
+  <p>One practice to highlight for rainfed areas such as Jharkhand is <strong>pre-monsoon dry sowing (PMDS)</strong>. Seeds of 8&ndash;15 diverse crops are coated with beejamrit and sown under mulch before the monsoon, which keeps the soil covered and growing through the dry months. The crops give some food, fodder and income, and the rest goes back to the soil as green manure.</p>
+
+  <h3>3.4 The four core practices</h3>
+  <div class="grid">
+    <div class="card"><h4>Beejamrit</h4><p>A seed and seedling treatment made from desi cow dung, cow urine, lime, soil and water. It protects seeds from soil-borne and seed-borne diseases and helps germination.</p></div>
+    <div class="card"><h4>Jeevamrit</h4><p>A fermented microbial inoculant made from desi cow dung, cow urine, jaggery, pulse flour, soil and water. It is applied to soil or through irrigation to boost microbial activity. Ghanjeevamrit is a solid form that can be stored.</p></div>
+    <div class="card"><h4>Acchadana (mulching)</h4><p>Covering the soil with crop residues, other biomass or a living cover crop. This cuts evaporation, keeps the soil cooler, suppresses weeds and feeds soil life.</p></div>
+    <div class="card"><h4>Whapasa</h4><p>A soil condition with a balance of air and moisture in the pore spaces, which supports roots and microbes. It is the result of the other three practices plus reduced tillage.</p></div>
+  </div>
+  <p>Pests are managed with on-farm botanical preparations such as <em>neemastra</em>, <em>brahmastra</em> and <em>agniastra</em>, alongside crop diversity, intercropping and traps.</p>
+
+  <h3>3.5 How natural farming compares</h3>
+  <div class="tablewrap"><table>
+    <tr><th>Parameter</th><th>Conventional</th><th>Certified organic</th><th>Natural farming</th></tr>
+    <tr><td>Nutrient source</td><td>Synthetic fertilisers, some FYM</td><td>FYM, vermicompost, biofertilisers, purchased organic inputs allowed</td><td>On-farm, cow-based preparations (jeevamrit, ghanjeevamrit, beejamrit), with no purchased inputs</td></tr>
+    <tr><td>Seeds</td><td>High-yielding or hybrid</td><td>High-yielding or hybrid, untreated</td><td>Local cultivars preferred</td></tr>
+    <tr><td>Cropping system</td><td>Often monocrop</td><td>Monocrop or mixed</td><td>Intercropping, mixed and multi-tier cropping</td></tr>
+    <tr><td>Pest control</td><td>Synthetic pesticides</td><td>Biological and approved organic products</td><td>Botanical preparations (neemastra, brahmastra, agniastra), diversity</td></tr>
+    <tr><td>Market and certification</td><td>Well established</td><td>Third-party certification or PGS-India</td><td>Still developing; NMNF plans simple certification and common branding</td></tr>
+    <tr><td>Yield</td><td>High potential with inputs</td><td>Often lower during conversion</td><td>Varies by crop and site, and the evidence is debated</td></tr>
+  </table></div>
+  <p style="font-size:14px;color:var(--muted)">Adapted from the ICAR-IISS comparison (Haritdhara, 2022) and updated with NMNF provisions.</p>
+</section>
+
+<!-- 5. PRACTICAL -->
+<section id="practical">
+  <h2><span class="num">4</span>Practical sheet: jeevamrit and beejamrit</h2>
+  <p class="lead">Print this for each group.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h4>Jeevamrit (for 1 acre, one application)</h4>
+      <ul style="margin:6px 0 0;padding-left:18px;font-size:15px">
+        <li>Water: 200 L, in a 250 L drum</li>
+        <li>Fresh desi cow dung: 10 kg</li>
+        <li>Desi cow urine: 5&ndash;10 L</li>
+        <li>Jaggery: 2 kg</li>
+        <li>Pulse flour (gram, black gram or similar): 2 kg</li>
+        <li>Soil from an undisturbed bund or under a tree: one handful (about 150 g)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Beejamrit (seed treatment)</h4>
+      <ul style="margin:6px 0 0;padding-left:18px;font-size:15px">
+        <li>Desi cow dung: 5 kg, tied in a cloth bag and hung in 20 L water for 12 hours</li>
+        <li>Squeeze the bag into the water 3 times</li>
+        <li>Add a handful of undisturbed soil and 5 L cow urine</li>
+        <li>Add 50 g lime soaked overnight in 1 L water, then stir well</li>
+        <li>Coat the seed, shade-dry it and sow</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Method for jeevamrit</h3>
+  <ol>
+    <li>Dissolve the jaggery and pulse flour in a few litres of water.</li>
+    <li>Add the dung, urine and soil to the drum of water and stir thoroughly with a wooden stick.</li>
+    <li>Cover with a jute bag or cotton cloth and keep in the shade.</li>
+    <li>Stir clockwise for 5&ndash;10 minutes every morning and evening.</li>
+    <li>Apply to soil near the root zone, through irrigation water or as a diluted foliar spray, as your protocol states.</li>
+  </ol>
+
+  <h3>Protocols differ, even in official sources</h3>
+  <p>The recipe above is the widely taught one for 200 L. Official and ICAR documents give noticeably different versions, which makes a useful teaching point:</p>
+  <div class="tablewrap"><table>
+    <tr><th>Source</th><th>Water</th><th>Dung</th><th>Urine</th><th>Jaggery</th><th>Pulse flour</th><th>Ready in</th><th>Use</th></tr>
+    <tr><td>ICAR generic protocol for NF (annexure to the draft NMNF Technical Manual)</td><td>180 L</td><td>10 kg</td><td>10 L</td><td>1.5 kg</td><td>1.5 kg</td><td>3&ndash;4 days in summer, 6&ndash;7 in winter</td><td>200&ndash;600 L per acre, twice a month, through irrigation or as a foliar spray</td></tr>
+    <tr><td>Draft NMNF Technical Manual (DA&amp;FW, 2025)</td><td>100 L</td><td>10 kg</td><td>5&ndash;10 L</td><td>1 kg</td><td>1 kg</td><td>3&ndash;5 days</td><td>Soil drench or diluted foliar spray, every 15 days</td></tr>
+    <tr><td>ICAR-IISS, <em>Haritdhara</em> (2022)</td><td>200 L</td><td>10 kg</td><td>10 L</td><td>2 kg</td><td>2 kg</td><td>Day 9, usable until day 12</td><td>Field application</td></tr>
+  </table></div>
+  <div class="note soil">Have each group record which protocol it followed, then compare. Discuss why standard operating procedures matter. NMNF tasks the National Centre for Organic and Natural Farming with writing them, and the Bio-input Resource Centres will need them for quality control.</div>
+
+  <h3>Ghanjeevamrit (solid form)</h3>
+  <p>The ICAR generic protocol gives several methods. The simplest: mix 150 kg desi cow dung, 1 kg jaggery, 2 kg pulse flour and 50&ndash;100 g undisturbed soil, adding a little cow urine as needed. Dry the mixture in the shade for 2&ndash;4 days, crumble it and store it for up to 6 months. The usual rate is 800&ndash;1,000 kg per acre as a basal dose. The "best quality" method layers jeevamrit into a partly dried dung pile over 30&ndash;35 days.</p>
+
+  <div class="note warn"><strong>Safety.</strong> Cow dung and urine carry microbes. Wear gloves, wash hands with soap after handling, keep the preparations away from drinking water, and don't let students eat or drink during the practical. Label every container.</div>
+
+  <h3>Observation log</h3>
+  <div class="tablewrap"><table>
+    <tr><th>Day</th><th>Time</th><th>Smell</th><th>Froth or bubbles</th><th>Colour</th><th>Temperature</th><th>Notes</th></tr>
+    <tr><td>1</td><td>AM / PM</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>2</td><td>AM / PM</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>3</td><td>AM / PM</td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table></div>
+</section>
+
+<!-- 6. WORKSHEET -->
+<section id="worksheet">
+  <h2><span class="num">5</span>Worksheet</h2>
+  <p class="lead">Organised by Bloom's level, from Remember to Create. Print it or use it on screen. Answers and marking guidance stay hidden until you show them.</p>
+  <p class="no-print"><button class="btn ghost" id="toggleAns" type="button">Show answers</button> <button class="btn ghost" type="button" onclick="window.print()">Print this pack</button></p>
+
+  <div id="ws">
+  <h3>Part A: Remember and understand (Session 1)</h3>
+<div class="ws-q">
+    <p><strong>A1.</strong><span class="bl rem">Remember</span><br> Name the four core practices of natural farming and give the purpose of each in one line.</p>
+    <div class="lines"></div><div class="lines"></div>
+    <div class="answer">Beejamrit protects seeds and seedlings. Jeevamrit is a microbial inoculant that boosts soil biological activity. Acchadana (mulching) covers the soil to conserve moisture, keep it cool and suppress weeds. Whapasa is the balance of air and moisture in soil pores that results from the other practices.</div>
+  </div>
+<div class="ws-q">
+    <p><strong>A2.</strong><span class="bl und">Understand</span><br> For each parameter, write how conventional, organic and natural farming differ: nutrient source, seed, cropping system, pest management and certification.</p>
+    <div class="lines"></div><div class="lines"></div><div class="lines"></div>
+    <div class="answer">See the table in Teacher notes 3.5. The key point: natural farming avoids purchased inputs, organic ones included, while certified organic farming allows approved purchased organic inputs.</div>
+  </div>
+  <div class="ws-q">
+    <p><strong>A3.</strong><span class="bl und">Understand</span><br>On a hot afternoon in May, the soil under a straw mulch is several degrees cooler and noticeably wetter than bare soil next to it. Explain why, and how this links to <em>whapasa</em>.</p>
+    <div class="lines"></div><div class="lines"></div>
+    <div class="answer">The mulch shades the soil and blocks direct radiation, which lowers soil temperature. It also slows evaporation, so more water stays in the pores. Cooler, moist soil with a balance of air and water in the pores (whapasa) favours roots, microbes and earthworms, and decaying mulch adds organic matter that improves pore structure over time.</div>
+  </div>
+
+  <h3>Part B: Apply (Session 2)</h3>
+  <p style="font-size:15px;color:var(--muted)">Take the standard jeevamrit batch as 200 L per acre per application, with 10 kg dung, 2 kg jaggery and 2 kg pulse flour per batch. Take 1 ha as about 2.5 acres.</p>
+<div class="ws-q">
+    <p><strong>B1.</strong><span class="bl app">Apply</span><br> A farmer has 1 ha of paddy. How much jeevamrit, dung, jaggery and pulse flour are needed for one application?</p>
+    <div class="lines"></div><div class="lines"></div>
+    <div class="answer">2.5 batches: about 500 L jeevamrit, 25 kg dung, 5 kg jaggery and 5 kg pulse flour.</div>
+  </div>
+<div class="ws-q">
+    <p><strong>B2.</strong><span class="bl app">Apply</span><br> If jeevamrit is applied every 15 days over a 120-day crop season, how much dung does the farmer need for that 1 ha in the season?</p>
+    <div class="lines"></div><div class="lines"></div>
+    <div class="answer">120 &divide; 15 = 8 applications. 8 &times; 25 kg = 200 kg of fresh dung per hectare per season, plus 40 kg each of jaggery and pulse flour. Discuss: how many desi cows does this need, and what about the labour for preparation and stirring?</div>
+  </div>
+<div class="ws-q">
+    <p><strong>B3.</strong><span class="bl app">Apply</span><br> A brahmastra spray is diluted at 6 L per 200 L of water per acre. How much brahmastra is needed to spray 3 acres?</p>
+    <div class="lines"></div>
+    <div class="answer">6 L &times; 3 = 18 L of brahmastra, in 600 L of water.</div>
+  </div>
+
+  <h3>Part C: Analyse</h3>
+<div class="ws-q">
+    <p><strong>C1.</strong><span class="bl ana">Analyse</span><br> Look at the protocol comparison in the practical sheet. Three official or ICAR sources give different water volumes, ingredient amounts and fermentation times for jeevamrit. Suggest two reasons for the differences, and one way the Bio-input Resource Centres could ensure consistent quality.</p>
+    <div class="lines"></div><div class="lines"></div>
+    <div class="answer">Reasons: protocols come from different practitioners and regions; temperature changes how fast fermentation goes (summer versus winter); and there are few controlled studies comparing recipes. Quality ideas: a standard operating procedure, simple checks such as pH, smell and microbial counts on samples, batch labels with preparation dates, and use within a set window.</div>
+  </div>
+<div class="ws-q">
+    <p><strong>C2.</strong><span class="bl ana">Analyse</span><br> One field study in Andhra Pradesh found higher yields under natural farming, while a modelling study warned of nitrogen shortfalls at scale. Can both be right? Explain in 4&ndash;5 lines.</p>
+    <div class="lines"></div><div class="lines"></div><div class="lines"></div>
+    <div class="answer">Yes. The field trials compared plots on low-input smallholder farms over a few seasons, where mulching improved soil moisture and temperature. The modelling study asked whether natural farming could supply the nitrogen that higher-input systems use now, nationally and over the long term. Both can hold: gains for low-input farmers in the short run, and possible yield penalties in high-input systems. Good answers note the differences in scale, baseline, time frame and method.</div>
+  </div>
+
+  <h3>Part D: Evaluate</h3>
+<div class="ws-q">
+    <p><strong>D1.</strong><span class="bl eva">Evaluate</span><br> One training text for natural farming master trainers states that plants get 98% of their nutrients from air, water and sunlight, and healthy soil supplies the remaining 2%. Evaluate this claim scientifically in 5&ndash;6 lines.</p>
+    <div class="lines"></div><div class="lines"></div><div class="lines"></div>
+    <div class="answer">Partly true, but misleading. About 95% of plant dry matter is carbon, hydrogen and oxygen, which come from CO<sub>2</sub> and water, so the claim holds for <em>mass</em>. But the 14 or so essential mineral nutrients (N, P, K, Ca, Mg, S and the micronutrients) come from the soil or from biological N fixation, and crops can't grow without them. Harvests carry these nutrients off the farm, so they must be replaced over time through fixation, residues, manure or weathering. This links to the nitrogen concern raised by Smith et al. (2020). Reward answers that separate dry mass from nutrient supply.</div>
+  </div>
+  <div class="ws-q">
+    <p><strong>D2.</strong><span class="bl eva">Evaluate</span><br>At the gram sabha, a speaker says: &ldquo;Natural farming will double our paddy yields in the first year.&rdquo; Using the evidence cards in the discussion case, judge this claim. What evidence would you need before you accepted it for Boreya?</p>
+    <div class="lines"></div><div class="lines"></div><div class="lines"></div>
+    <div class="answer">The claim goes beyond the evidence. The Andhra Pradesh trials found higher yields overall, but the size varied by crop and district and the trials ran for only a few seasons. The modelling study warns of nitrogen limits, and the NAARM survey calls for long-term research. A doubling in year one is not supported. Convincing evidence would be replicated, multi-season on-farm trials in Boreya or similar upland, rainfed sites, comparing natural farming with farmers' current practice for yield, cost, labour and soil health. Strong answers weigh each source and name a specific test.</div>
+  </div>
+
+  <h3>Part E: Create</h3>
+  <div class="ws-q">
+    <p><strong>E1.</strong><span class="bl cre">Create</span><br>Design a one-year natural farming transition plan for a Boreya farmer with 1 acre of upland and two crossbred cows. Include: (a) a crop calendar with at least 8 crops, including a pre-monsoon dry sowing mix; (b) a bio-input schedule with quantities, based on the recipes in this pack; (c) where the mulch will come from; and (d) the extra labour each month and who will do it.</p>
+    <div class="lines"></div><div class="lines"></div><div class="lines"></div><div class="lines"></div><div class="lines"></div>
+    <div class="answer">There is no single right answer. Look for: at least 8 crops across PMDS, kharif and rabi (for example cereals, pulses, oilseeds, vegetables and fodder), with legumes to supply nitrogen; jeevamrit quantities worked out correctly for 1 acre (one 200 L batch per application, so about 80 kg dung over 8 applications) and checked against what two cows produce; ghanjeevamrit or mulch for the basal dose; a realistic mulch source such as crop residues, weeds or PMDS biomass; and an honest labour calendar that notes who carries the work, including women's time. Use the rubric's Create row to grade it.</div>
+  </div>
+  <div class="ws-q">
+    <p><strong>E2.</strong><span class="bl cre">Create</span><br>Design a simple on-farm trial that the KVK could run in Boreya in the first year to test natural farming against farmers' current practice. State the treatments, the number of farms or plots, and at least five things you would measure.</p>
+    <div class="lines"></div><div class="lines"></div><div class="lines"></div><div class="lines"></div>
+    <div class="answer">Good designs compare at least two treatments (natural farming versus current practice) on paired plots across several farms, for example 6&ndash;10 farmers with one plot of each. Measurements could include grain and straw yield, cost of cultivation, labour days, soil moisture and temperature, soil organic carbon, earthworm counts, pest incidence and household dietary diversity. Strong answers mention keeping records over more than one season and analysing the results with the farmers.</div>
+  </div>
+  </div>
+</section>
+
+<!-- 7. QUIZ -->
+<section id="quiz">
+  <h2><span class="num">6</span>Self-check quiz</h2>
+  <p class="lead">Fourteen questions with instant feedback, each tagged with its Bloom's level. Questions 1&ndash;12 suit the end of Session 1, and questions 13&ndash;14 the end of Session 2. At the end, students see their score by level.</p>
+  <div id="quizBox"></div>
+  <p class="score" id="score" aria-live="polite"></p>
+  <p class="no-print"><button class="btn ghost" type="button" id="resetQuiz">Start again</button></p>
+</section>
+
+<!-- 8. CASE -->
+<section id="case">
+  <h2><span class="num">7</span>Discussion case: should Boreya go natural?</h2>
+  <p class="lead">A role-play for Session 2. The setting is Boreya, a rural area of Ranchi district. The scenario and its figures are illustrative, based on conditions common in rainfed, tribal parts of the district, and do not describe real people or decisions.</p>
+
+  <div class="note soil">
+    <p style="margin:0 0 8px"><strong>The situation.</strong> Boreya has about 600 farm households, most of them Munda and Oraon families farming 0.5&ndash;1.5 acres of upland and medium land. Rainfed paddy dominates the kharif season, and much of the land stays fallow in rabi. Farmers use small amounts of urea and DAP when they can afford them. Most households keep a few cattle, often crossbreds.</p>
+    <p style="margin:0">The block office has offered to make Boreya an NMNF cluster. That means training by Krishi Sakhis, a Bio-input Resource Centre, and support to convert 125 acres in the first year. The gram sabha meets next week to decide.</p>
+  </div>
+
+  <h3>Roles</h3>
+  <div class="grid">
+    <div class="role"><h4>Krishi Sakhi</h4><p>A local woman trained in natural farming. She has seen lower input costs and better soil on demonstration plots, and wants the cluster.</p></div>
+    <div class="role"><h4>Smallholder farmer</h4><p>Farms 1 acre of upland paddy and has two crossbred cows. Worried about the labour, about yields in the first years, and whether his cows are "right" for the inputs.</p></div>
+    <div class="role"><h4>KVK scientist</h4><p>Supports trials but wants local yield and soil data before scaling up, and points out that the evidence differs by crop and region.</p></div>
+    <div class="role"><h4>Local trader / FPO head</h4><p>Asks who will buy the produce, and at what price, without certification and branding.</p></div>
+    <div class="role"><h4>Women's SHG leader</h4><p>Sees a chance to run the Bio-input Resource Centre as an enterprise, but asks who will do the extra stirring and preparation work at home.</p></div>
+  </div>
+
+  <h3>Evidence cards</h3>
+  <div class="grid">
+    <div class="evidence"><span class="tag">Field trials</span><p style="margin:4px 0 0;font-size:15px">In replicated on-farm trials across districts of Andhra Pradesh, yields under ZBNF were higher than under organic or conventional treatments overall. The authors linked the gain mainly to mulching, which gave cooler, moister soils with more earthworms. Results varied by district and crop (Duddigan et al., 2023).</p></div>
+    <div class="evidence"><span class="tag">Modelling study</span><p style="margin:4px 0 0;font-size:15px">Even at the maximum plausible nitrogen fixation, ZBNF might supply only 52&ndash;80% of the nitrogen now applied as fertiliser in India. That suggests yield penalties in higher-input systems, though possible gains for low-input farmers (Smith et al., 2020).</p></div>
+    <div class="evidence"><span class="tag">Adoption survey</span><p style="margin:4px 0 0;font-size:15px">A NITI Aayog-commissioned study by ICAR-NAARM and ICAR-CRIDA surveyed adopters and non-adopters in Andhra Pradesh, Karnataka and Maharashtra, and sampled their soils. It concluded that long-term, systematic research is still needed (Kumar et al., 2020).</p></div>
+  </div>
+
+  <h3>Discussion questions</h3>
+  <ol>
+    <li>Which evidence card is most relevant to Boreya's farmers, and why? <span class="bl ana">Analyse</span></li>
+    <li>What would have to be true for the cluster to succeed? List three conditions. <span class="bl ana">Analyse</span></li>
+    <li>Who bears the extra labour in natural farming, and is it fair? How could the plan account for it? <span class="bl eva">Evaluate</span></li>
+    <li>Design a simple on-farm trial the KVK could run in Boreya in the first year. What would you measure? <span class="bl cre">Create</span></li>
+    <li>As a group, write a two-paragraph recommendation to the gram sabha, and defend it against one objection. <span class="bl eva">Evaluate</span></li>
+  </ol>
+</section>
+
+<!-- 9. ASSESSMENT -->
+<section id="assess">
+  <h2><span class="num">8</span>Assessment</h2>
+  <p><strong>Reflective assignment (800&ndash;1,000 words):</strong> &ldquo;Natural farming for my district: an evidence-based plan.&rdquo; <span class="bl eva">Evaluate</span> <span class="bl cre">Create</span> Students choose a district they know and:</p>
+  <ol>
+    <li>describe its farming system and explain which natural farming principles fit it and which don't <span class="bl und">Understand</span> <span class="bl ana">Analyse</span></li>
+    <li>weigh at least three sources, including ones that disagree, and judge whether natural farming should be scaled up there <span class="bl eva">Evaluate</span></li>
+    <li>design a one-acre transition plan for a typical farm, with a crop calendar, a bio-input schedule and a labour estimate <span class="bl cre">Create</span></li>
+  </ol>
+  <div class="tablewrap"><table>
+    <tr><th>Criterion</th><th>Bloom's level</th><th>Excellent (4)</th><th>Good (3)</th><th>Developing (2)</th><th>Beginning (1)</th></tr>
+    <tr><td>Understanding of principles</td><td><span class="bl und">Understand</span></td><td>Explains the practices and principles and how they work together</td><td>Explains them with minor gaps</td><td>Lists them with little explanation</td><td>Confuses natural and organic farming</td></tr>
+    <tr><td>Analysis of local context</td><td><span class="bl ana">Analyse</span></td><td>Breaks down the district's crops, soils, livestock and people, and shows which principles fit</td><td>Some local analysis</td><td>Generic description</td><td>No context</td></tr>
+    <tr><td>Use of evidence</td><td><span class="bl eva">Evaluate</span></td><td>Weighs studies that disagree, notes their limits and reaches a justified judgement</td><td>Uses several sources accurately</td><td>Relies on one source or on claims</td><td>No evidence used</td></tr>
+    <tr><td>Design of the transition plan</td><td><span class="bl cre">Create</span></td><td>Original, workable plan with 8+ crops, correct input quantities and a realistic labour calendar that considers gender</td><td>Workable plan with minor errors or gaps</td><td>Partial plan, with errors in quantities</td><td>No plan, or not workable</td></tr>
+    <tr><td>Writing and citation</td><td>&ndash;</td><td>Clear structure, correct citations</td><td>Mostly clear</td><td>Hard to follow in places</td><td>Unclear, no citations</td></tr>
+  </table></div>
+  <div class="note">Suggested weighting: the higher-order criteria (Evaluate and Create) carry 60% of the marks, so students who only describe cannot score highly.</div>
+</section>
+
+<!-- 10. REFERENCES -->
+<section id="refs">
+  <h2><span class="num">9</span>References and further reading</h2>
+  <ol class="refs">
+    <li>Anderson, L. W., &amp; Krathwohl, D. R. (Eds.) (2001). <em>A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives.</em> Longman, New York.</li>
+    <li>Duddigan, S., Shaw, L. J., Sizmur, T., et al. (2023). Natural farming improves crop yield in SE India when compared to conventional or organic systems by enhancing soil quality. <em>Agronomy for Sustainable Development</em>, 43, 31. <a href="https://doi.org/10.1007/s13593-023-00884-x">doi:10.1007/s13593-023-00884-x</a></li>
+    <li>Smith, J., Yeluripati, J., Smith, P., &amp; Nayak, D. R. (2020). Potential yield challenges to scale-up of zero budget natural farming. <em>Nature Sustainability</em>, 3, 247&ndash;252. <a href="https://doi.org/10.1038/s41893-019-0469-x">doi:10.1038/s41893-019-0469-x</a></li>
+    <li>Kumar, R., et al. (2020). <em>Adoption of Natural Farming and its Effect on Crop Yield and Farmers' Livelihood in India.</em> ICAR-NAARM, Hyderabad. <a href="https://www.niti.gov.in/sites/default/files/2023-03/Adoption%20of%20Natural%20Farming%20and%20its%20Effect%20on%20Crop%20Yield%20and%20Farmers%27%20Livelihood%20in%20India.pdf">NITI Aayog PDF</a></li>
+    <li>Press Information Bureau (2024, 25 November). <em>Launch of National Mission on Natural Farming.</em> <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2077094">pib.gov.in</a></li>
+    <li>ICAR-Indian Institute of Soil Science (2022). Natural farming: A way forward to regenerative agriculture. <em>Haritdhara</em>, 5(1). <a href="https://iiss.icar.gov.in/eMagazine/v5i1/5.pdf">iiss.icar.gov.in</a></li>
+    <li>NITI Aayog (2026). <em>Empowering Farmers: Natural Farming Training Toolkit and Best Practices Guide.</em> <a href="https://www.niti.gov.in/node/2214">niti.gov.in</a></li>
+    <li>MANAGE (2023). <em>Natural Farming: Study Material for Master Trainers.</em> National Institute of Agricultural Extension Management, Hyderabad. <a href="https://www.manage.gov.in">manage.gov.in</a></li>
+    <li>Department of Agriculture &amp; Farmers Welfare (2025). <em>Draft Technical Manual on Natural Farming</em>, with annexures including the ICAR generic protocols for natural farming. Shared with the Centres of Natural Farming under NMNF.</li>
+    <li>Department of Agriculture &amp; Farmers Welfare (2025). <em>Training module for Scientists and Farmer Master Trainers at Centres of Natural Farming (CoNF) under NMNF.</em></li>
+    <li>Hari Om, Saharan, B. S., Vijay, &amp; Chahal, V. P. (2024). <em>Natural Farming and Science.</em> Twenty First Century Publications, Patiala.</li>
+    <li>Sharma, S. K., Ravisankar, N., Jain, N. K., &amp; Sarangi, S. K. (2023). Natural farming: Current status, research and case studies. <em>Indian Journal of Agronomy</em>, 68 (Special issue), S1&ndash;S15.</li>
+    <li>Biswas, S. (2026). Organic farming versus natural farming for sustainable crop production: A systematic review. <em>Journal of Experimental Agriculture International</em>, 48(7), 621&ndash;635.</li>
+  </ol>
+</section>
+
+<!-- 11. AI -->
+<section id="ai">
+  <h2><span class="num">10</span>How this resource was made</h2>
+  <p>This pack was prepared by Dr. Sudarsan Biswas (RKMVERI, Ranchi) as the capstone project for the CBPAI Foundations programme run by IIT Ropar. An AI assistant (Claude, by Anthropic) helped draft the lesson structure, align it to Bloom's taxonomy, write the quiz and case, and gather sources. The author checked the content against the references listed above, including the MANAGE study material and the NMNF training documents for Centres of Natural Farming, and adapted it to his teaching context in Jharkhand.</p>
+  <p><strong>Reuse:</strong> licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>. You may copy, adapt and share it with credit to the author. Corrections and suggestions are welcome by email at organicsudarsan@gmail.com.</p>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Natural Farming Lesson Pack &middot; Dr. Sudarsan Biswas, RKMVERI Ranchi &middot; CC BY 4.0<br>Shared on <a href="https://vicharanashala.ai/teacharcha" style="color:inherit">Teacharcha</a> with the author's permission.</div>
+</footer>
+
+<script>
+(function(){
+  var toggle=document.getElementById('toggleAns'),ws=document.getElementById('ws');
+  toggle.addEventListener('click',function(){
+    var on=ws.classList.toggle('show-answers');
+    toggle.textContent=on?'Hide answers':'Show answers';
+  });
+
+  var Q=[
+    {l:'rem',q:"Which of these is NOT one of the four core practices of natural farming?",o:["Beejamrit","Jeevamrit","Acchadana (mulching)","Vermicompost application"],a:3,f:"Vermicompost is a purchased or prepared organic input used in organic farming. The four core practices are beejamrit, jeevamrit, acchadana and whapasa."},
+    {l:'und',q:"'Whapasa' refers to:",o:["A botanical pesticide made from neem","A soil condition with a balance of air and moisture in the pores","A method of seed treatment","A solid form of jeevamrit"],a:1,f:"Whapasa is the air-moisture balance in soil pores that supports roots and microbes. It results from mulching, jeevamrit and reduced tillage."},
+    {l:'und',q:"Beejamrit is mainly used for:",o:["Foliar feeding of standing crops","Treating seeds and seedlings before sowing or transplanting","Controlling sucking pests","Raising soil pH"],a:1,f:"Beejamrit coats seeds and seedlings to protect them from soil-borne and seed-borne diseases and to help germination."},
+    {l:'app',q:"A standard jeevamrit batch for one acre uses 200 L of water and about:",o:["10 kg dung, 5–10 L urine, 2 kg jaggery, 2 kg pulse flour, a handful of soil","50 kg dung and 50 L urine","5 kg urea dissolved in cow urine","10 kg vermicompost and 2 kg neem cake"],a:0,f:"That is the commonly documented recipe. Fermentation time varies between protocols, so note which one you follow."},
+    {l:'rem',q:"The National Mission on Natural Farming was approved by the Union Cabinet in:",o:["2016","2019","November 2024","January 2026"],a:2,f:"NMNF was approved on 25 November 2024 as a standalone Centrally Sponsored Scheme."},
+    {l:'rem',q:"Under NMNF, ready-to-use natural farming inputs are to be supplied through:",o:["Fertiliser retail outlets","10,000 Bio-input Resource Centres","State seed corporations","Private agri-input companies only"],a:1,f:"NMNF plans 10,000 Bio-input Resource Centres (BRCs) to supply inputs such as jeevamrit and beejamrit."},
+    {l:'und',q:"The key difference between natural farming and certified organic farming is that natural farming:",o:["Allows small doses of synthetic fertiliser","Avoids purchased inputs, organic ones included, and relies on on-farm preparations","Requires third-party certification","Uses only hybrid seed"],a:1,f:"Certified organic farming allows approved purchased organic inputs. Natural farming aims to use on-farm, livestock-based preparations and mulch instead."},
+    {l:'und',q:"Smith et al. (2020) warned that natural farming at national scale might:",o:["Increase fertiliser imports","Supply only about 52–80% of the nitrogen now applied as fertiliser, risking yield penalties in higher-input systems","Cause soil acidification","Raise greenhouse gas emissions sharply"],a:1,f:"Their modelling suggested nitrogen limits in higher-input systems, while noting possible benefits for low-input farmers."},
+    {l:'und',q:"The 2023 field trials in Andhra Pradesh attributed the yield benefit of ZBNF mainly to:",o:["Higher doses of cow urine","Mulching, which gave cooler, moister soil with more earthworms","Use of hybrid seed","Deep ploughing"],a:1,f:"Duddigan et al. (2023) linked the yield gain mainly to mulching and its effects on soil temperature, moisture and earthworms."},
+    {l:'und',q:"Which practice is recommended in rainfed areas to keep the soil covered and growing before the monsoon?",o:["Summer deep ploughing","Pre-monsoon dry sowing (PMDS) of diverse beejamrit-coated seeds under mulch","Leaving the field fallow and bare","Burning crop residues"],a:1,f:"PMDS sows 8–15 diverse crops before the monsoon. It supports year-round soil cover and later serves as green manure."},
+    {l:'rem',q:"According to the MANAGE study material, a farm practising natural farming should aim to grow at least how many crops over the year?",o:["2","4","8","20"],a:2,f:"The MANAGE material recommends at least 8 crops over the year: the more diverse, the better."},
+    {l:'app',q:"A farmer needs jeevamrit for 2 acres for one application. How much pulse flour is needed?",o:["2 kg","4 kg","10 kg","20 kg"],a:1,f:"One acre needs one 200 L batch with 2 kg pulse flour, so 2 acres need 4 kg."},
+    {l:'ana',q:"A field trial in Andhra Pradesh found higher yields under natural farming, while a national modelling study predicted yield penalties. Which explanation best accounts for the difference?",o:["One of the studies must contain an error","The trials compared low-input smallholder plots over a few seasons, while the model asked whether NF could match the nitrogen used in higher-input systems nationally","Natural farming only works in Andhra Pradesh","Modelling studies are always less reliable than field trials"],a:1,f:"The studies asked different questions at different scales, baselines and time frames, so both can be right."},
+    {l:'eva',q:"Which evidence would best support a decision to scale up natural farming across Boreya?",o:["A video of one successful farmer from another state","Replicated, multi-season on-farm trials in Boreya comparing NF with current practice for yield, cost, labour and soil health","A government target for the number of NF clusters","The opinion of the most experienced farmer in the village"],a:1,f:"Local, replicated, multi-season comparisons on the outcomes farmers care about give the strongest basis for a decision."}
+  ];
+  var LV={rem:'Remember',und:'Understand',app:'Apply',ana:'Analyse',eva:'Evaluate',cre:'Create'},byL={};
+  var box=document.getElementById('quizBox'),scoreEl=document.getElementById('score'),answered=0,correct=0;
+  function render(){
+    box.innerHTML='';answered=0;correct=0;scoreEl.textContent='';byL={};
+    Q.forEach(function(item,i){
+      var d=document.createElement('div');d.className='quiz-q';
+      var p=document.createElement('p');p.className='q';p.textContent=(i+1)+'. '+item.q;var c=document.createElement('span');c.className='bl '+item.l;c.textContent=LV[item.l];p.appendChild(document.createTextNode(' '));p.appendChild(c);d.appendChild(p);
+      var fb=document.createElement('div');fb.className='fb';
+      var btns=[];
+      item.o.forEach(function(opt,j){
+        var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=opt;
+        b.addEventListener('click',function(){
+          btns.forEach(function(x){x.disabled=true});
+          byL[item.l]=byL[item.l]||[0,0];byL[item.l][1]++;if(j===item.a){byL[item.l][0]++;}
+          if(j===item.a){b.classList.add('right');correct++;fb.textContent='Correct. '+item.f;}
+          else{b.classList.add('wrong');btns[item.a].classList.add('right');fb.textContent='Not quite. '+item.f;}
+          fb.style.display='block';answered++;
+          if(answered===Q.length){scoreEl.textContent='Your score: '+correct+' out of '+Q.length+'.';var parts=[];['rem','und','app','ana','eva'].forEach(function(k){if(byL[k])parts.push(LV[k]+' '+byL[k][0]+'/'+byL[k][1]);});var dv=document.createElement('div');dv.className='lvl-score';dv.textContent='By Bloom\'s level: '+parts.join(' \u00b7 ')+'. Revisit the levels where you dropped marks.';scoreEl.appendChild(dv);}
+        });
+        btns.push(b);d.appendChild(b);
+      });
+      d.appendChild(fb);box.appendChild(d);
+    });
+  }
+  render();
+  document.getElementById('resetQuiz').addEventListener('click',render);
+})();
+</script>
+</body>
+</html>

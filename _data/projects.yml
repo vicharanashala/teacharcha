@@ -80,3 +80,14 @@
   link: "https://vicharanashala.github.io/teacharcha/projects/cpp-object-life-cycle/"
   image: "cpp-object-life-cycle.png"
   permission_given: true   # by email, 25 December 2026, with name and institution
+
+- title: "Natural Farming: Principles, Inputs and Evidence"
+  teacher: "Dr. Sudarsan Biswas"
+  institution: "RKMVERI, Ranchi"
+  subject: "Agriculture"
+  level: "Postgraduate"
+  type: "Lesson pack"
+  summary: "Should a village switch to natural farming? Students prepare the inputs by hand, weigh studies that disagree, and argue the case in a gram sabha role-play. Two 90-minute sessions and a 2-hour practical, with a worksheet, a quiz and a marking rubric."
+  link: "https://vicharanashala.github.io/teacharcha/projects/natural-farming/"
+  image: "natural-farming.png"
+  permission_given: true   # by email, 25 December 2026, with name and institution
