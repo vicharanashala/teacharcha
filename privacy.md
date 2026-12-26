@@ -10,7 +10,7 @@ description: What Teacharcha collects through its forms, who reads it and how to
 
 ## When you fill in a form
 
-We keep only what you write. Your name and email are optional in the community and circles forms. We use your email only to write to you about what you asked for. The answers are kept in an IIT Ropar Google account, and only the lab team reads them.
+We keep only what you write. In the community form, your name and email are optional. The circles form asks for your email only if you want to join a circle, and does not ask for your name. The project form needs both, so that we can credit you and write to you. We use your email only to write to you about what you asked for. The answers are kept in an IIT Ropar Google account, and only the lab team reads them.
 
 ## When we show your words or your work
 
