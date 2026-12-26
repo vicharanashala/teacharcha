@@ -1,21 +1,29 @@
-# Facilitators shown on the Circles page. To add one, copy a block and change the details.
+# People shown on the Circles page and Home, in alphabetical order by first name. To add one, copy a block and change the details.
 # Names, roles and photos follow the lab website's team page.
 # Show a person here only after they have agreed to run a circle.
-- name: "Sudarshan Iyengar"
-  role: "Professor, IIT Ropar"
-  photo: "s-r-s-iyengar.jpg"
-  focus: "50% 10%"  # which part of the photo to keep in view
-- name: "Pavani Ayinampudi"
-  role: "Program Architect"
-  place: "Vicharanashala Lab for Education Design, IIT Ropar"
-  photo: "pavani-ayinampudi.jpg"
-- name: "Prakash Hegade"
-  role: "Learning Systems Scientist"
-  place: "Vicharanashala Lab for Education Design, IIT Ropar"
-  photo: "prakash-hegade.jpg"
-  focus: "42% 30%"
+# "linkedin" is optional. Add it only when the person has given or confirmed the link.
 - name: "Amrita Murthy"
   role: "Learning Designer"
   place: "Vicharanashala Lab for Education Design, IIT Ropar"
   photo: "amrita-murthy.jpg"
   focus: "50% 20%"
+- name: "P. R. Naren"
+  role: "Dean, Capacity Building & Digital Transformation"
+  place: "SASTRA Deemed to be University"
+  photo: "p-r-naren.jpg"
+- name: "Pavani Ayinampudi"
+  role: "Program Architect"
+  place: "Vicharanashala Lab for Education Design, IIT Ropar"
+  photo: "pavani-ayinampudi.jpg"
+  linkedin: "https://www.linkedin.com/in/pavani-ayinampudi/"
+- name: "Prakash Hegade"
+  role: "Learning Systems Scientist"
+  place: "Vicharanashala Lab for Education Design, IIT Ropar"
+  photo: "prakash-hegade.jpg"
+  linkedin: "https://www.linkedin.com/in/prakash-hegade-16879917/"
+  focus: "42% 30%"
+- name: "Sudarshan Iyengar"
+  role: "Professor, IIT Ropar"
+  photo: "s-r-s-iyengar.jpg"
+  linkedin: "https://www.linkedin.com/in/sudarshan-iyengar-3560b8145/"
+  focus: "50% 10%"  # which part of the photo to keep in view

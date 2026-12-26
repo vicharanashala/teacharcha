@@ -1,6 +1,23 @@
-<!-- The people who run the circles. The details come from _data/circles.yml. -->
-<div class="faces{% if site.data.circles.size == 4 %} four{% endif %}">
+<!-- People you will meet in the circles, one after the other. The details come from _data/circles.yml.
+     Without scripts, or if the visitor has asked for less motion, all the photos show together. -->
+<div class="faces" id="faces" role="group" aria-label="People you will meet">
   {% for person in site.data.circles %}
-  <figure class="rv"><div class="ph"><img src="{{ '/assets/images/people/' | append: person.photo | relative_url }}" alt="{{ person.name | escape }}"{% if person.focus %} style="object-position:{{ person.focus }}"{% endif %}></div><figcaption><strong>{{ person.name | escape }}</strong><span>{{ person.role | escape }}</span>{% if person.place %}<span>{{ person.place | escape }}</span>{% endif %}</figcaption></figure>
+  <figure><div class="ph"><img src="{{ '/assets/images/people/' | append: person.photo | relative_url }}" alt="{{ person.name | escape }}"{% if person.focus %} style="object-position:{{ person.focus }}"{% endif %}></div><figcaption><div class="nm"><strong>{{ person.name | escape }}</strong>{% if person.linkedin %}<a class="li" href="{{ person.linkedin }}" target="_blank" rel="noopener noreferrer" aria-label="{{ person.name | escape }} on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect width="24" height="24" rx="4" fill="currentColor"/><path fill="#fff" d="M5 9.5h3V19H5zM6.5 4.8a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10 9.5h2.9v1.3c.5-.9 1.5-1.6 3-1.6 2.7 0 3.6 1.6 3.6 4.3V19h-3v-4.9c0-1.4-.4-2.3-1.6-2.3-1.3 0-1.9.9-1.9 2.4V19h-3z"/></svg></a>{% endif %}</div><span>{{ person.role | escape }}</span>{% if person.place %}<span>{{ person.place | escape }}</span>{% endif %}</figcaption></figure>
   {% endfor %}
 </div>
+<script>(function(){
+  var box=document.getElementById('faces'),f=[].slice.call(box.querySelectorAll('figure')),n=0,timer,paused=false,seen=false,held=false;
+  if(f.length<2||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  box.classList.add('live');
+  var bar=document.createElement('div');bar.className='dots';
+  var stop=document.createElement('button');stop.type='button';stop.className='stop';
+  function label(){stop.textContent=paused?'Play':'Pause'}
+  var dots=f.map(function(x,i){var b=document.createElement('button');b.type='button';b.className='dot';b.setAttribute('aria-label','Show '+x.querySelector('strong').textContent);b.onclick=function(){show(i);paused=true;label();run()};bar.appendChild(b);return b});
+  stop.onclick=function(){paused=!paused;label();run()};label();bar.appendChild(stop);box.after(bar);
+  function show(i){var old=n;n=(i+f.length)%f.length;f.forEach(function(x,k){x.classList.toggle('on',k===n);x.classList.toggle('off',k===old&&k!==n);dots[k].setAttribute('aria-current',k===n)})}
+  function run(){clearInterval(timer);if(!paused&&seen&&!held)timer=setInterval(function(){show(n+1)},3500)}
+  show(0);
+  box.addEventListener('focusin',function(){held=true;run()});box.addEventListener('focusout',function(){held=false;run()});
+  box.onmouseenter=function(){held=true;run()};box.onmouseleave=function(){held=false;run()};
+  if('IntersectionObserver' in window)new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting;run()},{threshold:.3}).observe(box);else{seen=true;run()}
+})();</script>
