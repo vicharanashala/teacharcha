@@ -91,3 +91,14 @@
   link: "https://vicharanashala.github.io/teacharcha/projects/natural-farming/"
   image: "natural-farming.png"
   permission_given: true   # by email, 25 December 2026, with name and institution
+
+- title: "Neuron Lab"
+  teacher: "Dr. Monika Tiwari"
+  institution: "Shanti Business School, Ahmedabad"
+  subject: "Computer Science"
+  level: "Undergraduate"
+  type: "Virtual lab"
+  summary: "Why can one neuron learn AND and OR, but never XOR? Students build a neuron with sliders, train a perceptron, and watch gradient descent settle or run away as they change the learning rate. Each of the three experiments comes with a hint."
+  link: "https://vicharanashala.github.io/teacharcha/projects/neuron-lab/"
+  image: "neuron-lab.png"
+  permission_given: true   # by email, 26 December 2026, with name and institution
