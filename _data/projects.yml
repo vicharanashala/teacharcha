@@ -138,3 +138,15 @@
   link: "https://vicharanashala.github.io/teacharcha/projects/hydraulic-machines/"
   image: "hydraulic-machines.png"
   permission_given: true   # by email, 27 December 2026, with name and institution
+
+- title: "Machine Learning, without the maths"
+  teacher: "Kamal Preet Singh"
+  institution: "SGT University, Gurugram"
+  subject: "Machine Learning"
+  discipline: "Computer Science"
+  level: "B.Sc. IT, Semester 5"
+  type: "Class notes"
+  summary: "What happened, what will happen, what should we do? Students sort a shop manager's six questions into types of analytics and learning, with no formulas. Ends with five questions to check themselves."
+  link: "https://vicharanashala.github.io/teacharcha/projects/machine-learning-without-maths/"
+  image: "machine-learning-without-maths.png"
+  permission_given: true   # by email, 27 December 2026, with name and institution
