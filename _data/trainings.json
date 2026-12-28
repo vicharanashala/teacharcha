@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4359
+   "count": 4361
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -358,7 +358,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Social sciences, commerce and law"
   },
   {
@@ -372,7 +372,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Sciences and engineering"
   },
   {
@@ -386,7 +386,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
@@ -400,7 +400,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Teaching, curriculum and NEP"
   },
   {
@@ -414,7 +414,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Languages, literature and arts"
   },
   {
@@ -428,7 +428,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Teaching, curriculum and NEP"
   },
   {
@@ -656,20 +656,6 @@
    "theme": "Sciences and engineering"
   },
   {
-   "title": "STP for Non-Teaching",
-   "organiser": "Jamia Millia Islamia",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2027-01-04",
-   "end": "2027-01-09",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Teaching, curriculum and NEP"
-  },
-  {
    "title": "Short Term Course on Artificial Intelligence for Teaching and Research",
    "organiser": "Karnataka University, Dharwad",
    "type": "Short Term Programme / FDP",
@@ -724,6 +710,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Indian Knowledge Systems"
+  },
+  {
+   "title": "Online STC on Academic Writing and Publication",
+   "organiser": "Maulana Azad National Urdu University, Hyderabad",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-01-04",
+   "end": "2027-01-09",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261228121941.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Research methods and writing"
   },
   {
    "title": "Learning Physics through Experiments",
@@ -976,20 +976,6 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Frontiers in Physical and Chemical Science",
-   "organiser": "Hansraj College, New Delhi",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2027-01-05",
-   "end": "2027-01-11",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Sciences and engineering"
   },
   {
    "title": "Artificial Intelligence & Its Application in Engineering Domain",
@@ -1370,6 +1356,20 @@
    "theme": "Sciences and engineering"
   },
   {
+   "title": "STP for Non-Teaching",
+   "organiser": "Jamia Millia Islamia",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-01-09",
+   "end": "2027-01-14",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Teaching, curriculum and NEP"
+  },
+  {
    "title": "Institutional Leadership and ranking strategies",
    "organiser": "Bhagat Phool Singh Mahila Vishwavidyalaya, Sonipat",
    "type": "Refresher Course",
@@ -1438,6 +1438,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Environment and sustainability"
+  },
+  {
+   "title": "Online Faculty Induction Programme",
+   "organiser": "Maulana Azad National Urdu University, Hyderabad",
+   "type": "Faculty Induction Programme",
+   "mode": "Online",
+   "start": "2027-01-11",
+   "end": "2027-01-09",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261228120735.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
   },
   {
    "title": "Startups and Innovation Management for Rural Entrepreneurship",
@@ -2644,6 +2658,20 @@
    "theme": "New teacher induction"
   },
   {
+   "title": "Online Short Term Course on Ecology & Environmental Sciences",
+   "organiser": "Maulana Azad National Urdu University, Hyderabad",
+   "type": "Short Term Programme / FDP",
+   "mode": "Online",
+   "start": "2027-02-01",
+   "end": "2027-02-06",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261228121516.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Environment and sustainability"
+  },
+  {
    "title": "AI and Computational Tools for Multidisciplinary Engineering Applications",
    "organiser": "NITTTR Chandigarh",
    "type": "Short Term Programme / FDP",
@@ -3036,20 +3064,6 @@
    "theme": "Indian Knowledge Systems"
   },
   {
-   "title": "Fifth Faculty Induction Programme (Offline)",
-   "organiser": "Gandhigram Rural Institute - Deemed to be University",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2027-02-08",
-   "end": "2027-03-11",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "New teacher induction"
-  },
-  {
    "title": "CBPAI Advance",
    "organiser": "IIT Ropar",
    "type": "Capacity Building: Artificial Intelligence",
@@ -3216,6 +3230,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Indian Knowledge Systems"
+  },
+  {
+   "title": "Fifth Faculty Induction Programme (Offline)",
+   "organiser": "Gandhigram Rural Institute - Deemed to be University",
+   "type": "Faculty Induction Programme",
+   "mode": "Physical",
+   "start": "2027-02-10",
+   "end": "2027-03-08",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
   },
   {
    "title": "Startup Thinking and Innovative Practices",
