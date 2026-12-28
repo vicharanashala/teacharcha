@@ -13,7 +13,7 @@
 # - Projects appear on the site in the same order as in this file.
 # - discipline puts the project under a button on the Projects page. The buttons and their
 #   numbers are made from this file. Use the same spelling every time. In use now:
-#   Agriculture and Life Sciences / Commerce and Management / Computer Science /
+#   Agriculture and Life Sciences / Commerce and Management / Computer Science / Engineering /
 #   Humanities and Social Sciences / Law / Science and Mathematics
 # - image is optional. Put the picture in assets/images/projects/ and write its file name.
 #
@@ -81,7 +81,7 @@
 
 - title: "C++ Object Life Cycle"
   teacher: "B. M. Sontakke"
-  institution: ""   # wants it shown; asked by email which institution to add
+  institution: "COCSIT, Latur"
   subject: "Computer Science"
   discipline: "Computer Science"
   level: "Undergraduate and diploma"
@@ -126,3 +126,15 @@
   link: "https://vicharanashala.github.io/teacharcha/projects/tort-trials/"
   image: "tort-trials.png"
   permission_given: true   # by email, 26 December 2026, with name and institution
+
+- title: "Hydraulic Machines Simulator"
+  teacher: "Dr. Abhishek Pandey"
+  institution: "GLBITM, Greater Noida"
+  subject: "Mechanical Engineering"
+  discipline: "Engineering"
+  level: "Second-year B.Tech"
+  type: "Simulator"
+  summary: "Why does a turbine give less power than the formula promises? Students change the head, flow and speed of three turbines and two pumps, and watch the velocity triangles, efficiency and warnings respond. The assumptions behind the model are listed."
+  link: "https://vicharanashala.github.io/teacharcha/projects/hydraulic-machines/"
+  image: "hydraulic-machines.png"
+  permission_given: true   # by email, 27 December 2026, with name and institution
