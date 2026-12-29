@@ -9,7 +9,7 @@ layout: default
     {% if page.lead %}<p>{{ page.lead | escape }}</p>{% endif %}
   </header>
   {% include page-quote.html %}
-  <div class="post-content">
+  <div class="post-content{% if page.wide %} ta-wide{% endif %}">
     {{ content }}
   </div>
 

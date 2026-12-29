@@ -150,3 +150,15 @@
   link: "https://vicharanashala.github.io/teacharcha/projects/machine-learning-without-maths/"
   image: "machine-learning-without-maths.png"
   permission_given: true   # by email, 27 December 2026, with name and institution
+
+- title: "Interactive Software Testing Lab"
+  teacher: "Ms. C. Reikha"
+  institution: "Krishnasamy College of Engineering and Technology, Cuddalore"
+  subject: "Software Testing"
+  discipline: "Computer Science"
+  level: "M.E."
+  type: "Virtual lab"
+  summary: "Is 17 a good test for a form that accepts ages 18 to 60? Students design test cases, build decision tables, follow an ATM session step by step, and log defects. Each of the four activities ends with five questions to check themselves."
+  link: "https://vicharanashala.github.io/teacharcha/projects/software-testing-lab/"
+  image: "software-testing-lab.png"
+  permission_given: true   # by email, 28 and 29 December 2026, with name and institution, without the student marks part

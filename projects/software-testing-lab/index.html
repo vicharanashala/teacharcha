@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Software Testing Lab</title>
+<meta name="description" content="Design tests, build decision tables, follow an ATM session and log defects. By C. Reikha.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Teacharcha">
+<meta property="og:title" content="Interactive Software Testing Lab">
+<meta property="og:description" content="Design tests, build decision tables, follow an ATM session and log defects. By C. Reikha.">
+<meta property="og:url" content="https://vicharanashala.github.io/teacharcha/projects/software-testing-lab/">
+<meta property="og:image" content="https://vicharanashala.github.io/teacharcha/assets/images/projects/software-testing-lab.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="750">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/teacharcha/assets/images/tab-icon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f2f6f4;--surface:#fff;--ink:#14211c;--muted:#4b5d56;--line:#cfdcd6;--accent:#0b6e55;--accentbg:#dff1ea;--bad:#a3322a;--badbg:#f8e3e0;--head:Georgia,serif;--body:system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0e1714;--surface:#16231f;--ink:#e3efe9;--muted:#9db3aa;--line:#2b3d37;--accent:#5fd3ae;--accentbg:#173a30;--bad:#f09a91;--badbg:#3d1f1c;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 var(--body)}a{color:var(--accent)}button,input,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:.55rem .85rem}button.primary{background:var(--accent);border-color:var(--accent);color:white}button:disabled{opacity:.5;cursor:not-allowed}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.wrap{max-width:68rem;margin:auto;padding:0 1.2rem}header{background:var(--surface);border-bottom:1px solid var(--line)}header .wrap{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;padding-top:.7rem;padding-bottom:.7rem}.brand{font-weight:750;margin-right:auto}nav{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.92rem}nav a{text-decoration:none;color:var(--muted)}main{padding:2rem 0 3rem}h1,h2{font-family:var(--head);line-height:1.15}h1{font-size:clamp(2rem,5vw,3rem);margin:.2rem 0 .7rem}h2{font-size:1.6rem;margin:.2rem 0 .6rem}h3{margin:.3rem 0 .5rem}.muted,.hint{color:var(--muted)}.intro{max-width:52rem;margin-bottom:1.5rem}.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0}.tabs button[aria-selected=true]{background:var(--accentbg);border-color:var(--accent);color:var(--ink);font-weight:700}.panel{display:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.2rem;margin-top:.8rem}.panel.active{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}.field{display:grid;gap:.25rem;margin:.6rem 0}.field label{font-weight:650}.field input,.field select{width:100%;max-width:28rem;padding:.55rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}.result{margin-top:1rem;padding:.9rem 1rem;border-radius:8px;background:var(--accentbg);border:1px solid var(--line)}.error{background:var(--badbg)}.tablewrap{overflow-x:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;min-width:34rem}th,td{padding:.55rem .65rem;border:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--accentbg)}.rule{font-family:ui-monospace,monospace;font-weight:700}.checkrow{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.checkrow input{width:auto}.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.12rem .55rem;font-size:.82rem;color:var(--muted)}.step{border-left:3px solid var(--accent);padding:.3rem .8rem;margin:.7rem 0}.sr{position:absolute;left:-9999px}footer{border-top:1px solid var(--line);padding:1.3rem 0;color:var(--muted);font-size:.9rem}@media(max-width:600px){.panel{padding:.9rem}.tabs button{flex:1 1 100%}table{font-size:.9rem}}
+
+p, li { text-align: justify; text-justify: inter-word; }
+.course-brand{white-space:nowrap;font-size:clamp(.55rem,1.35vw,1rem);letter-spacing:.015em;max-width:100%;flex-shrink:1}
+
+header .wrap{display:flex;flex-direction:column;align-items:center;gap:.65rem}header nav{width:100%;justify-content:center}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="brand course-brand">CP25C08 · ADVANCED SOFTWARE TESTING AND QUALITY ASSURANCE</span></div></header>
+<main class="wrap">
+<div class="intro"><h1>Interactive Testing Lab</h1><p class="muted">Practise three core techniques used to design and evaluate software tests. Enter values, generate test ideas and inspect the reasoning. These are learning simulations, not substitutes for testing a real application.</p></div>
+<div class="tabs" role="tablist" aria-label="Testing activities">
+<button role="tab" id="tab-design" aria-controls="design" aria-selected="true">1. Test Case Design</button>
+<button role="tab" id="tab-decision" aria-controls="decision" aria-selected="false">2. Decision Table</button>
+<button role="tab" id="tab-state" aria-controls="state" aria-selected="false">3. State Transition</button>
+<button role="tab" id="tab-quality" aria-controls="quality" aria-selected="false">4. Defects & Execution</button>
+
+</div>
+<section class="panel active" id="design" role="tabpanel" aria-labelledby="tab-design">
+<h2>Test Case Design Simulator</h2><p class="muted">Practise Equivalence Partitioning (EP) and Boundary Value Analysis (BVA). Choose a ready-made requirement or define your own numeric range, then generate test cases and evaluate a sample input.</p>
+<div class="grid">
+<div class="field"><label for="designPreset">Practice scenario</label><select id="designPreset"><option value="age">Age eligibility (18–60)</option><option value="marks">Assessment marks (0–100)</option><option value="password">Password length (8–16)</option><option value="custom">Custom numeric requirement</option></select></div>
+<div class="field"><label for="fieldName">Field / requirement name</label><input id="fieldName" type="text" value="Age" maxlength="40"></div>
+<div class="field"><label for="technique">Design technique</label><select id="technique"><option value="boundary">Boundary Value Analysis</option><option value="equivalence">Equivalence Partitioning</option></select></div>
+<div class="field"><label for="minAge">Minimum valid value</label><input id="minAge" type="number" value="18" step="1"></div>
+<div class="field"><label for="maxAge">Maximum valid value</label><input id="maxAge" type="number" value="60" step="1"></div>
+<div class="field"><label for="sampleAge">Try an input value</label><input id="sampleAge" type="number" value="17" step="any"></div>
+</div>
+<div class="step" id="requirementPreview"><strong>Requirement:</strong> Age must be a whole number from 18 through 60, inclusive.</div>
+<div class="actions"><button class="primary" id="generateTests">Generate test cases</button><button id="resetDesign">Reset scenario</button></div>
+<div id="designOutput" aria-live="polite" class="result">Choose a scenario and generate test cases.</div><div class="step"><h3>Test Case Design · Predict and check</h3><p class="hint">Predict boundary and equivalence-partition outcomes. Five questions; 5 marks per correct first answer.</p><div id="designQuestions"></div><div class="actions"><button class="primary" id="designCheck" type="button">Check answers</button><button id="designRetry" type="button">Retry for practice</button></div><div class="result" id="designFeedback" aria-live="polite">Answer all five questions.</div></div>
+</section>
+<section class="panel" id="decision" role="tabpanel" aria-labelledby="tab-decision">
+<h2>Decision Table Generator</h2><p class="muted">Default scenario: a user can access a learning portal only when the account is active and the password is correct. A one-time password (OTP) is required when two-factor authentication (2FA) is enabled. Edit the condition labels and expected actions to adapt the exercise.</p>
+<h3>Configure the decision table</h3>
+<div class="grid">
+<div class="field"><label for="condAccount">Condition 1 label</label><input id="condAccount" value="Account status" maxlength="45"></div>
+<div class="field"><label for="condPassword">Condition 2 label</label><input id="condPassword" value="Password" maxlength="45"></div>
+<div class="field"><label for="condTwofa">Condition 3 label</label><input id="condTwofa" value="2FA setting" maxlength="45"></div>
+<div class="field"><label for="condOtp">Condition 4 label</label><input id="condOtp" value="OTP result" maxlength="45"></div>
+<div class="field"><label for="grantLabel">Positive outcome</label><input id="grantLabel" value="Grant access" maxlength="45"></div>
+<div class="field"><label for="denyLabel">Negative outcome</label><input id="denyLabel" value="Deny access" maxlength="45"></div>
+</div>
+<h3>Evaluate a selected combination</h3>
+<div class="grid">
+<div class="field"><label for="account">Account status</label><select id="account"><option value="active">Active</option><option value="inactive">Inactive</option></select></div>
+<div class="field"><label for="password">Password</label><select id="password"><option value="correct">Correct</option><option value="incorrect">Incorrect</option></select></div>
+<div class="field"><label for="twofa">2FA setting</label><select id="twofa"><option value="enabled">Enabled</option><option value="disabled">Disabled</option></select></div>
+<div class="field"><label for="otp">OTP result</label><select id="otp"><option value="valid">Valid</option><option value="invalid">Invalid</option><option value="not-entered">Not entered</option></select></div>
+</div>
+<div class="actions"><button class="primary" id="evaluateDecision">Evaluate combination</button><button id="showRules">Generate and minimise rules</button><button id="generateDecisionTests">Generate test cases</button><button id="resetDecision">Reset</button></div>
+<div id="decisionOutput" aria-live="polite" class="result">Select conditions and evaluate the rule.</div>
+<div id="rulesOutput" aria-live="polite"></div><div id="decisionTestsOutput" aria-live="polite"></div><div class="step"><h3>Decision Table · Predict and check</h3><p class="hint">Predict access outcomes for authentication combinations. Five questions; 5 marks per correct first answer.</p><div id="decisionQuestions"></div><div class="actions"><button class="primary" id="decisionCheck" type="button">Check answers</button><button id="decisionRetry" type="button">Retry for practice</button></div><div class="result" id="decisionFeedback" aria-live="polite">Answer all five questions.</div></div>
+</section>
+<section class="panel" id="state" role="tabpanel" aria-labelledby="tab-state">
+<h2>State Transition Activity</h2><p class="muted">Explore the ATM session model, track PIN attempts and test valid and invalid events. Three incorrect PIN attempts retain the card. A correct PIN moves the session to PIN Verified.</p>
+<h3>ATM state diagram</h3>
+<div class="tablewrap"><svg viewBox="0 0 760 300" role="img" aria-label="ATM state transition diagram from Card Inserted through PIN Verified, Transaction Selected, Cash Dispensed and Card Ejected; three incorrect PIN attempts lead to Card Retained." style="width:100%;min-width:600px;height:auto;background:var(--bg);border:1px solid var(--line);border-radius:8px">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="var(--accent)"/></marker></defs>
+<g fill="var(--accentbg)" stroke="var(--accent)" stroke-width="2"><rect x="15" y="105" width="112" height="48" rx="9"/><rect x="165" y="105" width="112" height="48" rx="9"/><rect x="315" y="105" width="132" height="48" rx="9"/><rect x="485" y="105" width="112" height="48" rx="9"/><rect x="635" y="105" width="112" height="48" rx="9"/><rect x="165" y="220" width="112" height="48" rx="9"/></g>
+<g fill="var(--ink)" font-size="12" text-anchor="middle"><text x="71" y="133">Card Inserted</text><text x="221" y="133">PIN Verified</text><text x="381" y="133">Transaction</text><text x="381" y="147">Selected</text><text x="541" y="133">Cash Dispensed</text><text x="691" y="133">Card Ejected</text><text x="221" y="248">Card Retained</text></g>
+<g stroke="var(--accent)" stroke-width="2" fill="none" marker-end="url(#arr)"><path d="M127 129 H165"/><path d="M277 129 H315"/><path d="M447 129 H485"/><path d="M597 129 H635"/><path d="M71 153 V244 H165"/></g>
+<g fill="var(--muted)" font-size="11" text-anchor="middle"><text x="146" y="117">Correct PIN</text><text x="221" y="202">3 wrong PIN attempts</text><text x="296" y="117">Select transaction</text><text x="466" y="117">Dispense cash</text><text x="616" y="117">Finish</text></g>
+</svg></div>
+<div class="grid">
+<div class="field"><label for="currentState">Current state</label><select id="currentState"><option>Card Inserted</option><option>PIN Verified</option><option>Transaction Selected</option><option>Cash Dispensed</option><option>Card Ejected</option><option>Card Retained</option></select></div>
+<div class="field"><label for="event">Event</label><select id="event"><option value="correct-pin">Correct PIN</option><option value="wrong-pin">Incorrect PIN</option><option value="select-transaction">Select transaction</option><option value="dispense-cash">Dispense cash</option><option value="finish">Finish transaction</option><option value="cancel">Cancel / unsupported event</option></select></div>
+</div>
+<p><strong>Incorrect PIN attempts:</strong> <span id="pinAttempts" class="pill">0 of 3</span></p>
+<div class="actions"><button class="primary" id="checkTransition">Check transition</button><button id="challengeTransition">Give me an invalid-transition challenge</button><button id="resetState">Reset scenario</button></div>
+<div id="stateOutput" aria-live="polite" class="result">Choose a current state and event to validate a transition.</div>
+<div id="challengeOutput" aria-live="polite" class="step">Challenge: request a challenge to practise identifying an undefined transition.</div><div class="step"><h3>State Transition · Predict and check</h3><p class="hint">Predict valid transitions and resulting ATM states. Five questions; 5 marks per correct first answer.</p><div id="stateQuestions"></div><div class="actions"><button class="primary" id="stateCheck" type="button">Check answers</button><button id="stateRetry" type="button">Retry for practice</button></div><div class="result" id="stateFeedback" aria-live="polite">Answer all five questions.</div></div>
+</section>
+<section class="panel" id="quality" role="tabpanel" aria-labelledby="tab-quality">
+<h2>Defect Reporting and Test Execution</h2>
+<p class="muted">Practise recording software defects and executing test cases. Add a test case, record its actual result and status, then log defects with severity and priority. Records are held in this browser page session and are not sent to a server.</p>
+<h3>Test execution register</h3>
+<div class="grid">
+<div class="field"><label for="execId">Test case ID</label><input id="execId" value="TC-001" maxlength="20"></div>
+<div class="field"><label for="execTitle">Test scenario</label><input id="execTitle" placeholder="e.g. Login with valid credentials" maxlength="100"></div>
+<div class="field"><label for="execExpected">Expected result</label><input id="execExpected" placeholder="e.g. User reaches dashboard" maxlength="180"></div>
+<div class="field"><label for="execActual">Actual result</label><input id="execActual" placeholder="Enter observed result" maxlength="180"></div>
+<div class="field"><label for="execStatus">Execution status</label><select id="execStatus"><option value="Not Run">Not Run</option><option value="Pass">Pass</option><option value="Fail">Fail</option><option value="Blocked">Blocked</option></select></div>
+</div>
+<div class="actions"><button class="primary" id="addExecution">Add execution record</button><button id="clearExecutions">Clear execution register</button></div>
+<div id="executionFeedback" class="result" aria-live="polite">No test executions recorded yet.</div>
+<div id="executionSummary" class="grid" aria-live="polite"></div>
+<div class="tablewrap"><table><thead><tr><th>ID</th><th>Scenario</th><th>Expected</th><th>Actual</th><th>Status</th></tr></thead><tbody id="executionRows"><tr><td colspan="5">No records yet.</td></tr></tbody></table></div>
+<h3>Defect report form</h3>
+<div class="grid">
+<div class="field"><label for="defectId">Defect ID</label><input id="defectId" value="BUG-001" maxlength="20"></div>
+<div class="field"><label for="defectTitle">Defect title</label><input id="defectTitle" placeholder="Short, specific summary" maxlength="120"></div>
+<div class="field"><label for="defectModule">Module / feature</label><input id="defectModule" placeholder="e.g. Login" maxlength="60"></div>
+<div class="field"><label for="defectSeverity">Severity (impact)</label><select id="defectSeverity"><option>Critical</option><option>High</option><option selected>Medium</option><option>Low</option></select></div>
+<div class="field"><label for="defectPriority">Priority (urgency)</label><select id="defectPriority"><option>Urgent</option><option>High</option><option selected>Medium</option><option>Low</option></select></div>
+<div class="field"><label for="defectStatus">Defect status</label><select id="defectStatus"><option>New</option><option>Assigned</option><option>Fixed</option><option>Retest</option><option>Closed</option><option>Reopened</option></select></div>
+</div>
+<div class="field"><label for="defectSteps">Steps to reproduce</label><input id="defectSteps" placeholder="1. Open login page  2. Enter..." maxlength="300"></div>
+<div class="grid">
+<div class="field"><label for="defectExpected">Expected behaviour</label><input id="defectExpected" placeholder="What should happen?" maxlength="180"></div>
+<div class="field"><label for="defectActual">Actual behaviour</label><input id="defectActual" placeholder="What happened instead?" maxlength="180"></div>
+</div>
+<div class="actions"><button class="primary" id="addDefect">Log defect</button><button id="clearDefects">Clear defect log</button></div>
+<div id="defectFeedback" class="result" aria-live="polite">No defects logged yet.</div>
+<div class="tablewrap"><table><thead><tr><th>Defect ID</th><th>Title / module</th><th>Severity</th><th>Priority</th><th>Status</th><th>Reproduction details</th></tr></thead><tbody id="defectRows"><tr><td colspan="6">No defects logged yet.</td></tr></tbody></table></div>
+<div class="step"><strong>Remember:</strong> Severity describes the impact of a defect on the system or user. Priority describes how urgently it should be fixed. A high-severity defect is not automatically the highest-priority item in every project context.</div><div class="step"><h3>Defect Reporting & Execution · Predict and check</h3><p class="hint">Predict execution outcomes and classify defects. Five questions; 5 marks per correct first answer.</p><div id="qualityQuestions"></div><div class="actions"><button class="primary" id="qualityCheck" type="button">Check answers</button><button id="qualityRetry" type="button">Retry for practice</button></div><div class="result" id="qualityFeedback" aria-live="polite">Answer all five questions.</div></div>
+</section>
+
+</main><footer class="course-footer" style="text-align:center;padding:18px 16px 28px;font-size:.85rem;line-height:1.7;color:var(--muted)"><div class="course-footer-inner">Anna University, Chennai · M.E. Computer Science and Engineering · Regulations 2025 · CP25C08</div>By Ms. C. Reikha, Associate Professor, Department of Computer Science &amp; Engineering, Krishnasamy College of Engineering and Technology, Cuddalore.<br>Shared on <a href="https://vicharanashala.ai/teacharcha">Teacharcha</a> with the author's permission. We left out the student details and marks part, with the author's agreement.<br><a href="https://docs.google.com/forms/d/e/1FAIpQLSf1iBKNPiKY_jACVp_5xStXpz-mM_Z0VojSBtO2coRw5McpQg/viewform?usp=pp_url&amp;entry.1922006811=Interactive+Software+Testing+Lab" target="_blank" rel="noopener">Send feedback on this project</a></footer>
+<script>
+const tabs=[...document.querySelectorAll('[role="tab"]')],panels=[...document.querySelectorAll('[role="tabpanel"]')];
+tabs.forEach((tab,i)=>tab.addEventListener('click',()=>{tabs.forEach((t,j)=>{t.setAttribute('aria-selected',String(i===j));panels[j].classList.toggle('active',i===j)});}));
+const themeToggle=document.getElementById('theme');
+if(themeToggle)themeToggle.addEventListener('click',()=>{const root=document.documentElement;root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';});
+const $=id=>document.getElementById(id);
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const designPresets={age:{name:'Age',min:18,max:60,sample:17},marks:{name:'Assessment marks',min:0,max:100,sample:101},password:{name:'Password length',min:8,max:16,sample:7}};
+function updateRequirement(){
+ const name=$('fieldName').value.trim()||'Input',min=$('minAge').value,max=$('maxAge').value;
+ $('requirementPreview').innerHTML='<strong>Requirement:</strong> '+esc(name)+' must be a whole number from '+esc(min)+' through '+esc(max)+', inclusive.';
+}
+$('designPreset').addEventListener('change',()=>{
+ const preset=designPresets[$('designPreset').value];
+ if(preset){$('fieldName').value=preset.name;$('minAge').value=preset.min;$('maxAge').value=preset.max;$('sampleAge').value=preset.sample;}
+ updateRequirement();
+});
+['fieldName','minAge','maxAge'].forEach(id=>$(id).addEventListener('input',()=>{$('designPreset').value='custom';updateRequirement();}));
+$('generateTests').addEventListener('click',()=>{
+ const min=Number($('minAge').value),max=Number($('maxAge').value),sample=$('sampleAge').value,name=$('fieldName').value.trim()||'Input';
+ if(!$('minAge').value||!$('maxAge').value||!Number.isSafeInteger(min)||!Number.isSafeInteger(max)||min>=max){$('designOutput').className='result error';$('designOutput').textContent='Enter whole-number limits, with the minimum less than the maximum.';return;}
+ let rows=[];
+ if($('technique').value==='boundary'){
+  const vals=[min-1,min,min+1,max-1,max,max+1];
+  rows=vals.map((v,i)=>({value:v,expected:v>=min&&v<=max?'Accept':'Reject',why:['Below minimum boundary','At minimum boundary','Just above minimum boundary','Just below maximum boundary','At maximum boundary','Above maximum boundary'][i]}));
+ }else{
+  rows=[{value:min-1,expected:'Reject',why:'Representative of the invalid partition below the minimum'},{value:min,expected:'Accept',why:'Representative of the valid partition'},{value:max,expected:'Accept',why:'Representative of the valid partition'},{value:max+1,expected:'Reject',why:'Representative of the invalid partition above the maximum'}];
+ }
+ const sampleValid=sample!==''&&Number.isFinite(Number(sample))&&Number.isInteger(Number(sample))&&Number(sample)>=min&&Number(sample)<=max;
+ const sampleText=sample!==''?'<p><strong>Sample evaluation — '+esc(name)+' = '+esc(sample)+':</strong> '+(sampleValid?'<strong>Accept</strong>':'<strong>Reject</strong>')+(Number.isInteger(Number(sample))?'':' (whole-number input required)')+'</p>':'<p class="hint">Enter a sample value above to evaluate it against the requirement.</p>';
+ $('designOutput').className='result';
+ $('designOutput').innerHTML='<p><strong>'+rows.length+' generated test cases for '+esc(name)+'</strong></p><p class="hint">Requirement: valid whole-number values are from '+min+' to '+max+', inclusive.</p><div class="tablewrap"><table><thead><tr><th>Test case</th><th>Input</th><th>Expected result</th><th>Test basis</th></tr></thead><tbody>'+rows.map((r,i)=>'<tr><td>TC-'+String(i+1).padStart(2,'0')+'</td><td>'+r.value+'</td><td>'+r.expected+'</td><td>'+r.why+'</td></tr>').join('')+'</tbody></table></div>'+sampleText+'<p class="hint">'+($('technique').value==='boundary'?'BVA checks values immediately below, at and immediately above each limit.':'EP divides the input domain into valid and invalid groups; representative values are selected from each group. The two valid representatives show the inclusive endpoints.')+'</p>';
+});
+$('resetDesign').addEventListener('click',()=>{
+ $('designPreset').value='age';$('fieldName').value='Age';$('technique').value='boundary';$('minAge').value=18;$('maxAge').value=60;$('sampleAge').value=17;updateRequirement();
+ $('designOutput').className='result';$('designOutput').textContent='Choose a scenario and generate test cases.';
+});
+updateRequirement();
+function decision(){
+ const a=$('account').value,p=$('password').value,t=$('twofa').value,o=$('otp').value;
+ if(a!=='active')return {access:'deny',reason:'The account is inactive; authentication cannot proceed.'};
+ if(p!=='correct')return {access:'deny',reason:'The password is incorrect.'};
+ if(t==='enabled'&&o!=='valid')return {access:'deny',reason:o==='not-entered'?'A valid OTP is required but has not been entered.':'The OTP is invalid.'};
+ return {access:'grant',reason:t==='enabled'?'Account and password are valid, and OTP verification succeeded.':'Account and password are valid; 2FA is disabled.'};
+}
+const decisionDomains=[['active','inactive'],['correct','incorrect'],['enabled','disabled'],['valid','invalid','not-entered']];
+const decisionNames=()=>[$('condAccount').value.trim()||'Condition 1',$('condPassword').value.trim()||'Condition 2',$('condTwofa').value.trim()||'Condition 3',$('condOtp').value.trim()||'Condition 4'];
+const decisionLabels=()=>({grant:$('grantLabel').value.trim()||'Grant access',deny:$('denyLabel').value.trim()||'Deny access'});
+const outcomeFor=(a,p,t,o)=>{if(a!=='active'||p!=='correct'||(t==='enabled'&&o!=='valid'))return 'deny';return 'grant';};
+const allDecisionCombos=()=>decisionDomains[0].flatMap(a=>decisionDomains[1].flatMap(p=>decisionDomains[2].flatMap(t=>decisionDomains[3].map(o=>[a,p,t,o]))));
+function compactDecisionRules(){
+ const rules=[
+ {v:['inactive','*','*','*'],out:'deny',why:'Inactive account always blocks access'},
+ {v:['active','incorrect','*','*'],out:'deny',why:'Incorrect password blocks access'},
+ {v:['active','correct','enabled','invalid'],out:'deny',why:'Invalid OTP blocks access when 2FA is enabled'},
+ {v:['active','correct','enabled','not-entered'],out:'deny',why:'Missing OTP blocks access when 2FA is enabled'},
+ {v:['active','correct','enabled','valid'],out:'grant',why:'All enabled authentication checks pass'},
+ {v:['active','correct','disabled','*'],out:'grant',why:'2FA is disabled; account and password checks pass'}
+ ];
+ return rules;
+}
+function renderDecisionRules(){
+ const names=decisionNames(),labels=decisionLabels(),rules=compactDecisionRules(),combos=allDecisionCombos();
+ const covered=new Set();
+ rules.forEach((r,ri)=>combos.forEach((c,i)=>{if(r.v.every((x,j)=>x==='*'||x===c[j]))covered.add(i);}));
+ $('rulesOutput').innerHTML='<h3>Generated and minimised decision rules</h3><p class="hint">The original decision space contains 2 × 2 × 2 × 3 = 24 combinations. A “–” is a don’t-care condition: its value does not affect the rule outcome. Equivalent outcomes have been consolidated into six readable rules.</p><div class="tablewrap"><table><thead><tr><th>Rule</th>'+names.map(n=>'<th>'+esc(n)+'</th>').join('')+'<th>Expected action</th><th>Rule meaning</th></tr></thead><tbody>'+rules.map((r,i)=>'<tr><td>R'+(i+1)+'</td>'+r.v.map(v=>'<td>'+(v==='*'?'–':esc(v))+'</td>').join('')+'<td><strong>'+esc(labels[r.out])+'</strong></td><td>'+r.why+'</td></tr>').join('')+'</tbody></table></div><p><strong>Decision table coverage:</strong> '+covered.size+' / '+combos.length+' combinations = '+Math.round(covered.size/combos.length*100)+'%. <span class="pill">Complete rule coverage</span></p><p class="hint">The OTP condition is redundant (don’t care) when 2FA is disabled, and also when an earlier condition already determines denial.</p>';
+ return {rules,combos,covered};
+}
+$('evaluateDecision').addEventListener('click',()=>{const r=decision(),labels=decisionLabels();$('decisionOutput').className='result'+(r.access==='grant'?'':' error');$('decisionOutput').innerHTML='<strong>'+esc(labels[r.access])+'</strong><p>'+r.reason+'</p>';});
+$('showRules').addEventListener('click',renderDecisionRules);
+$('generateDecisionTests').addEventListener('click',()=>{
+ const {rules,combos,covered}=renderDecisionRules(),names=decisionNames(),labels=decisionLabels();
+ const tests=rules.map((r,i)=>{const vals=r.v.map((v,j)=>v==='*'?decisionDomains[j][0]:v);return {rule:'R'+(i+1),vals,out:r.out};});
+ $('decisionTestsOutput').innerHTML='<h3>Test cases generated from minimised rules</h3><p class="hint">One representative test is generated for each rule. Together, these tests exercise all six rule conditions and the complete set of 24 combinations represented by the rules.</p><div class="tablewrap"><table><thead><tr><th>Test ID</th><th>Rule</th>'+names.map(n=>'<th>'+esc(n)+'</th>').join('')+'<th>Expected action</th></tr></thead><tbody>'+tests.map((t,i)=>'<tr><td>DT-'+String(i+1).padStart(2,'0')+'</td><td>'+t.rule+'</td>'+t.vals.map(v=>'<td>'+esc(v)+'</td>').join('')+'<td>'+esc(labels[t.out])+'</td></tr>').join('')+'</tbody></table></div><p><strong>Rule-space coverage:</strong> '+covered.size+' of '+combos.length+' combinations ('+Math.round(covered.size/combos.length*100)+'%).</p>';
+});
+$('resetDecision').addEventListener('click',()=>{
+ $('condAccount').value='Account status';$('condPassword').value='Password';$('condTwofa').value='2FA setting';$('condOtp').value='OTP result';$('grantLabel').value='Grant access';$('denyLabel').value='Deny access';
+ $('account').value='active';$('password').value='correct';$('twofa').value='enabled';$('otp').value='valid';
+ $('decisionOutput').className='result';$('decisionOutput').textContent='Select conditions and evaluate the rule.';$('rulesOutput').innerHTML='';$('decisionTestsOutput').innerHTML='';
+});
+let pinAttempts=0;
+const transitions={'Card Inserted|correct-pin':'PIN Verified','PIN Verified|select-transaction':'Transaction Selected','Transaction Selected|dispense-cash':'Cash Dispensed','Cash Dispensed|finish':'Card Ejected'};
+function updateAttempts(){$('pinAttempts').textContent=pinAttempts+' of 3';}
+$('checkTransition').addEventListener('click',()=>{
+ const from=$('currentState').value,event=$('event').value;
+ if(from==='Card Inserted'&&event==='wrong-pin'){
+  pinAttempts=Math.min(3,pinAttempts+1);updateAttempts();
+  if(pinAttempts===3){$('stateOutput').className='result';$('stateOutput').innerHTML='<strong>Valid transition</strong><p>Three incorrect PIN attempts → <strong>Card Retained</strong>.</p><p>The ATM retains the card after the third unsuccessful attempt.</p>';$('currentState').value='Card Retained';}
+  else{$('stateOutput').className='result error';$('stateOutput').innerHTML='<strong>PIN rejected — attempt '+pinAttempts+' of 3</strong><p>The session remains in Card Inserted. '+(3-pinAttempts)+' attempt(s) remain before the card is retained.</p>';}
+  return;
+ }
+ const to=transitions[from+'|'+event];
+ $('stateOutput').className='result'+(to?'':' error');
+ $('stateOutput').innerHTML=to?'<strong>Valid transition</strong><p>'+esc(from)+' → <strong>'+esc(to)+'</strong></p><p>The selected event is allowed from the current state in this simplified model.</p>':'<strong>Invalid / undefined transition</strong><p>No transition is defined for <strong>'+esc(from)+'</strong> with this event.</p><p>Explain why this event is not permitted, or identify a missing transition in the specification.</p>';
+ if(to){$('currentState').value=to;if(to==='PIN Verified')pinAttempts=0;updateAttempts();}
+});
+$('challengeTransition').addEventListener('click',()=>{
+ const challenges=[['PIN Verified','dispense-cash','Cash Dispensed'],['Card Ejected','select-transaction','Transaction Selected'],['Card Retained','correct-pin','PIN Verified'],['Transaction Selected','correct-pin','PIN Verified']];
+ const c=challenges[Math.floor(Math.random()*challenges.length)];
+ $('currentState').value=c[0];$('event').value=c[1];
+ $('challengeOutput').innerHTML='<strong>Challenge:</strong> Is “'+esc(c[1].replaceAll('-',' '))+'” valid from <strong>'+esc(c[0])+'</strong>? Predict the result, then select “Check transition”.';
+});
+$('resetState').addEventListener('click',()=>{
+ pinAttempts=0;updateAttempts();$('currentState').value='Card Inserted';$('event').value='correct-pin';
+ $('stateOutput').className='result';$('stateOutput').textContent='Choose a current state and event to validate a transition.';
+ $('challengeOutput').textContent='Challenge: request a challenge to practise identifying an undefined transition.';
+});
+
+const executionRecords=[];
+const defectRecords=[];
+const safeCell=value=>esc(value||'—');
+function renderExecutionRecords(){
+ const counts={Pass:0,Fail:0,Blocked:0,'Not Run':0};
+ executionRecords.forEach(r=>counts[r.status]++);
+ $('executionRows').innerHTML=executionRecords.length?executionRecords.map(r=>'<tr><td>'+safeCell(r.id)+'</td><td>'+safeCell(r.title)+'</td><td>'+safeCell(r.expected)+'</td><td>'+safeCell(r.actual)+'</td><td><strong>'+r.status+'</strong></td></tr>').join(''):'<tr><td colspan="5">No records yet.</td></tr>';
+ $('executionSummary').innerHTML=Object.entries(counts).map(([k,v])=>'<div class="result"><strong>'+k+'</strong><br><span style="font-size:1.5rem">'+v+'</span></div>').join('')+'<div class="result"><strong>Total executed records</strong><br><span style="font-size:1.5rem">'+executionRecords.length+'</span></div>';
+}
+$('addExecution').addEventListener('click',()=>{
+ const r={id:$('execId').value.trim(),title:$('execTitle').value.trim(),expected:$('execExpected').value.trim(),actual:$('execActual').value.trim(),status:$('execStatus').value};
+ if(!r.id||!r.title||!r.expected){$('executionFeedback').className='result error';$('executionFeedback').textContent='Enter a test case ID, scenario and expected result before adding a record.';return;}
+ if(executionRecords.some(x=>x.id.toLowerCase()===r.id.toLowerCase())){$('executionFeedback').className='result error';$('executionFeedback').textContent='That test case ID already exists. Use a unique ID.';return;}
+ if(r.status!=='Not Run'&&!r.actual){$('executionFeedback').className='result error';$('executionFeedback').textContent='Enter the actual result when recording a Pass, Fail or Blocked execution.';return;}
+ executionRecords.push(r);renderExecutionRecords();$('executionFeedback').className='result';$('executionFeedback').textContent='Execution record '+r.id+' added.';
+ $('execId').value='TC-'+String(executionRecords.length+1).padStart(3,'0');$('execTitle').value='';$('execExpected').value='';$('execActual').value='';$('execStatus').value='Not Run';
+});
+$('clearExecutions').addEventListener('click',()=>{executionRecords.length=0;renderExecutionRecords();$('executionFeedback').textContent='Execution register cleared.';});
+function renderDefects(){
+ $('defectRows').innerHTML=defectRecords.length?defectRecords.map(d=>'<tr><td>'+safeCell(d.id)+'</td><td><strong>'+safeCell(d.title)+'</strong><br>'+safeCell(d.module)+'</td><td>'+d.severity+'</td><td>'+d.priority+'</td><td>'+d.status+'</td><td><strong>Steps:</strong> '+safeCell(d.steps)+'<br><strong>Expected:</strong> '+safeCell(d.expected)+'<br><strong>Actual:</strong> '+safeCell(d.actual)+'</td></tr>').join(''):'<tr><td colspan="6">No defects logged yet.</td></tr>';
+}
+$('addDefect').addEventListener('click',()=>{
+ const d={id:$('defectId').value.trim(),title:$('defectTitle').value.trim(),module:$('defectModule').value.trim(),severity:$('defectSeverity').value,priority:$('defectPriority').value,status:$('defectStatus').value,steps:$('defectSteps').value.trim(),expected:$('defectExpected').value.trim(),actual:$('defectActual').value.trim()};
+ if(!d.id||!d.title||!d.steps||!d.expected||!d.actual){$('defectFeedback').className='result error';$('defectFeedback').textContent='Complete the defect ID, title, reproduction steps, expected behaviour and actual behaviour.';return;}
+ if(defectRecords.some(x=>x.id.toLowerCase()===d.id.toLowerCase())){$('defectFeedback').className='result error';$('defectFeedback').textContent='That defect ID already exists. Use a unique ID.';return;}
+ defectRecords.push(d);renderDefects();$('defectFeedback').className='result';$('defectFeedback').textContent='Defect '+d.id+' logged successfully in this session.';
+ $('defectId').value='BUG-'+String(defectRecords.length+1).padStart(3,'0');$('defectTitle').value='';$('defectModule').value='';$('defectSteps').value='';$('defectExpected').value='';$('defectActual').value='';
+});
+$('clearDefects').addEventListener('click',()=>{defectRecords.length=0;renderDefects();$('defectFeedback').textContent='Defect log cleared.';});
+renderExecutionRecords();renderDefects();
+
+
+const predictionBanks={
+design:[['For range 18–60, expected result for 17?',['Accept','Reject','Review'],'Reject'],['For range 18–60, expected result for 18?',['Reject','Accept','Review'],'Accept'],['For range 18–60, expected result for 61?',['Accept','Reject','Review'],'Reject'],['Which set checks both boundaries and neighbours?',['18, 60','17, 18, 19, 59, 60, 61','0, 30, 100'],'17, 18, 19, 59, 60, 61'],['For range 18–60, value 35 belongs to which partition?',['Valid','Below minimum','Above maximum'],'Valid']],
+decision:[['Inactive account with otherwise valid credentials?',['Grant access','Deny access','Retry OTP'],'Deny access'],['Active account but incorrect password?',['Grant access','Deny access','Ignore password'],'Deny access'],['2FA enabled and OTP invalid?',['Grant access','Deny access','Skip OTP'],'Deny access'],['2FA disabled, account active and password correct?',['Deny access','Grant access','Block account'],'Grant access'],['When 2FA is disabled, OTP is which condition?',['Always decisive','Don’t-care','Account status'],'Don’t-care']],
+state:[['Card Inserted + correct PIN leads to?',['PIN Verified','Card Retained','Cash Dispensed'],'PIN Verified'],['PIN Verified + select transaction leads to?',['Card Ejected','Transaction Selected','Card Retained'],'Transaction Selected'],['Transaction Selected + dispense cash leads to?',['Cash Dispensed','PIN Verified','Card Inserted'],'Cash Dispensed'],['Card Ejected + select transaction is?',['Valid','Invalid / undefined','Valid with OTP'],'Invalid / undefined'],['After three incorrect PIN attempts?',['PIN Verified','Card Retained','Transaction Selected'],'Card Retained']],
+quality:[['Actual result matches expected result. Status?',['Pass','Fail','Blocked'],'Pass'],['Test cannot run because a required service is unavailable. Status?',['Pass','Fail','Blocked'],'Blocked'],['Complete loss of a critical function suggests what severity?',['Low','Critical','Cosmetic'],'Critical'],['Severity describes what?',['Urgency','Impact','Reporter'],'Impact'],['A useful defect report includes?',['Title only','Steps, expected and actual behaviour','Priority only'],'Steps, expected and actual behaviour']]};
+const predictionScores={design:0,decision:0,state:0,quality:0};
+const predictionSubmitted={design:false,decision:false,state:false,quality:false};
+function renderPrediction(k){$(k+'Questions').innerHTML=predictionBanks[k].map((q,i)=>'<div class="field"><label for="'+k+'Ans'+i+'">'+(i+1)+'. '+esc(q[0])+'</label><select id="'+k+'Ans'+i+'"><option value="">Choose prediction</option>'+q[1].map(v=>'<option>'+esc(v)+'</option>').join('')+'</select></div>').join('');$(k+'Check').disabled=false;$(k+'Feedback').textContent='Answer all five questions, then check.';predictionSubmitted[k]=false;}
+function syncPredictionScores(){}
+function checkPrediction(k){if(predictionSubmitted[k])return;const answers=predictionBanks[k].map((q,i)=>$(k+'Ans'+i).value);if(answers.some(x=>!x)){$(k+'Feedback').className='result error';$(k+'Feedback').textContent='Answer all five questions before checking.';return;}let score=0;const review=predictionBanks[k].map((q,i)=>{const ok=answers[i]===q[2];if(ok)score++;return '<li>Q'+(i+1)+': '+(ok?'Correct':'Expected: '+esc(q[2]))+'</li>';}).join('');predictionScores[k]=score*5;predictionSubmitted[k]=true;$(k+'Feedback').className='result';$(k+'Feedback').innerHTML='<strong>First-attempt score: '+predictionScores[k]+' / 25</strong><ol>'+review+'</ol><p>Retry is available for practice.</p>';$(k+'Check').disabled=true;syncPredictionScores();}
+['design','decision','state','quality'].forEach(k=>{renderPrediction(k);$(k+'Check').addEventListener('click',()=>checkPrediction(k));$(k+'Retry').addEventListener('click',()=>renderPrediction(k));});
+
+</script>
+
+</body>
+</html>

@@ -1192,3 +1192,14 @@ body { color: #263a4d; background: #fff; }
 .ta-fix { margin: 2rem 0; padding: 1.2rem 1.3rem; border: 1px solid #cfdeea; border-radius: 12px; background: #fff; }
 .ta-fix h2 { font-size: 1.25rem; margin: 0 0 0.4rem; }
 .ta-fix p { margin-bottom: 0.6rem; }
+
+/* Projects page: full width, three cards in a row on a computer, two on a tablet, one on a phone */
+.post-content.ta-wide {
+  max-width: none;
+  .ta-project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ta-project img { height: 170px; }
+  .ta-fix p { max-width: 46rem; }
+  .ta-join p { max-width: 40rem; }
+}
+@media (max-width: 960px) { .post-content.ta-wide .ta-project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .post-content.ta-wide .ta-project-grid { grid-template-columns: minmax(0, 1fr); } }
