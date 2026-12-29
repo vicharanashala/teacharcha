@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4361
+   "count": 4363
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -11,20 +11,6 @@
   }
  },
  "programmes": [
-  {
-   "title": "Faculty Induction Programme",
-   "organiser": "Bangalore University",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2026-11-30",
-   "end": "2026-12-28",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
   {
    "title": "Faculty Induction Programme",
    "organiser": "Andhra University, Vishakhapatnam",
@@ -136,20 +122,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "Inter Disciplinary Refresher Course in Social Sciences (Economics, Political Science, History, Sociology, Social Work, Journalism and Mass Communication, Anthropology, Philosophy and Library and Infor",
-   "organiser": "Karnataka University, Dharwad",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-14",
-   "end": "2026-12-28",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Social sciences, commerce and law"
   },
   {
    "title": "Faculty Induction Program (Guru Dakshta)",
@@ -442,7 +414,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
@@ -456,7 +428,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "New teacher induction"
   },
   {
@@ -1513,7 +1485,7 @@
    "title": "Health and longevity (MD)",
    "organiser": "Saurashtra University",
    "type": "Refresher Course",
-   "mode": "Hybrid",
+   "mode": "Physical",
    "start": "2027-01-11",
    "end": "2027-01-23",
    "brochure": "",
@@ -1578,6 +1550,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "New teacher induction"
+  },
+  {
+   "title": "Refresher Course in Indian Knowledge System",
+   "organiser": "Utkal University, Bhubaneswar",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2027-01-11",
+   "end": "2027-01-24",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Indian Knowledge Systems"
   },
   {
    "title": "Indian Knowledge Systems and Cultural Studies",
@@ -1732,6 +1718,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Languages, literature and arts"
+  },
+  {
+   "title": "Interdisciplinary Refresher Course in Biological Sciences",
+   "organiser": "Berhampur University, Berhampur",
+   "type": "Refresher Course",
+   "mode": "Online",
+   "start": "2027-01-18",
+   "end": "2027-02-02",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261229124714.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Sciences and engineering"
   },
   {
    "title": "Indian knowledge System",
@@ -2003,10 +2003,10 @@
    "title": "Faculty Induction Programme",
    "organiser": "Shri Mata Vaishno Devi University, Jammu",
    "type": "Faculty Induction Programme",
-   "mode": "Online",
+   "mode": "Physical",
    "start": "2027-01-18",
    "end": "2027-02-18",
-   "brochure": "",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261228132210.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -2236,20 +2236,6 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Leadership and administration"
-  },
-  {
-   "title": "STC on Research Methods & Methodology in Social Sciences",
-   "organiser": "University of North Bengal, Siliguri",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2027-01-21",
-   "end": "2027-01-29",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Research methods and writing"
   },
   {
    "title": "Managing Individuals & Teams in the AI Era: Theory Building and High Impact Research Publication Strategies",
@@ -2530,6 +2516,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "New teacher induction"
+  },
+  {
+   "title": "STC on Research Methods & Methodology in Social Sciences",
+   "organiser": "University of North Bengal, Siliguri",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-01-29",
+   "end": "2027-02-04",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261228160201.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Research methods and writing"
   },
   {
    "title": "Data-Driven Decision-Making and Business Analytics",
