@@ -32,7 +32,7 @@ Think through [classroom situations]({{ '/situations/' | relative_url }}), [work
 
 ## How projects are chosen
 
-Some projects come from the lab's programmes. Teachers review one another's work during the programme and can recommend a resource. Any college teacher can also [share a project directly]({{ '/projects/' | relative_url }}#share). The lab team reads each one and selects what appears here. A project is shown only with its teacher's permission.
+Some projects come from the lab's programmes. Teachers review one another's work during the programme and can recommend a resource. Any college teacher can also [share a project directly]({{ '/projects/' | relative_url }}#share). Each one is checked with the help of AI before it appears here. A project is shown only with its teacher's permission.
 
 ## Who looks after it
 
