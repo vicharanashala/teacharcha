@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
@@ -26,34 +26,6 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "Faculty Induction Programme (Guru Dakshta) (FIP-O-04)",
-   "organiser": "Central University of Gujarat",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-12-01",
-   "end": "2026-12-29",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
-   "title": "19th Faculty Induction Programme",
-   "organiser": "Guru Ghasidas Vishwavidyalaya, Bilaspur",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-12-01",
-   "end": "2026-12-29",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
    "title": "Faculty Induction Programme (Guru-Dakshata) (24 Days)",
    "organiser": "Indira Gandhi National Tribal University, Amarkantak",
    "type": "Faculty Induction Programme",
@@ -61,34 +33,6 @@
    "start": "2026-12-01",
    "end": "2026-12-30",
    "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
-   "title": "Online Faculty Induction Programme Dec 2026",
-   "organiser": "Karnataka University, Dharwad",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-12-01",
-   "end": "2026-12-29",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
-   "title": "Guru Dakshta(FIP)",
-   "organiser": "Indian Institute of Technology Kharagpur, Kharagpur",
-   "type": "Faculty Induction Programme",
-   "mode": "Physical",
-   "start": "2026-12-02",
-   "end": "2026-12-29",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261208104004.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -150,20 +94,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Indian Knowledge Systems"
-  },
-  {
-   "title": "Refresher Course in Education",
-   "organiser": "University of Jammu",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-15",
-   "end": "2026-12-29",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Teaching, curriculum and NEP"
   },
   {
    "title": "Indian Philosophy of Recent Past",
@@ -248,20 +178,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "STEM -2",
-   "organiser": "INDIAN INSTITUTE OF TECHNOLOGY, CHENNAI",
-   "type": "Capacity Building: STEM",
-   "mode": "Physical",
-   "start": "2026-12-21",
-   "end": "2026-12-29",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
   },
   {
    "title": "STP on AI-Enabled Quantitative and Qualitative Data Analysis in Social Science Research",
@@ -2650,7 +2566,7 @@
    "mode": "Hybrid",
    "start": "2027-02-01",
    "end": "2027-02-27",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261021144522.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
