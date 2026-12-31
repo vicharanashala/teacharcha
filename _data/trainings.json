@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4363
+   "count": 4362
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -11,34 +11,6 @@
   }
  },
  "programmes": [
-  {
-   "title": "Faculty Induction Programme",
-   "organiser": "Andhra University, Vishakhapatnam",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-12-01",
-   "end": "2026-12-30",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
-  {
-   "title": "Faculty Induction Programme (Guru-Dakshata) (24 Days)",
-   "organiser": "Indira Gandhi National Tribal University, Amarkantak",
-   "type": "Faculty Induction Programme",
-   "mode": "Online",
-   "start": "2026-12-01",
-   "end": "2026-12-30",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "New teacher induction"
-  },
   {
    "title": "19th Faculty Induction Programme",
    "organiser": "Sardar Patel University",
@@ -96,20 +68,6 @@
    "theme": "Indian Knowledge Systems"
   },
   {
-   "title": "Indian Philosophy of Recent Past",
-   "organiser": "Dr. Harisingh Gour Vishwavidyalaya",
-   "type": "Refresher Course",
-   "mode": "Hybrid",
-   "start": "2026-12-16",
-   "end": "2026-12-30",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
    "title": "ADVANCED RESEARCH METHODOLOGY(STATISTICAL MODELING DATA ANALYTICS AND QUALITY PUBLICATION",
    "organiser": "Indian Institute of Technology Patna, Patna",
    "type": "Refresher Course",
@@ -117,34 +75,6 @@
    "start": "2026-12-17",
    "end": "2026-12-31",
    "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
-   "title": "Refresher Course on \"Teacher and Higher Education: Present Challenges and Future Prospects in the Context of NEP 2020\"",
-   "organiser": "Assam University, Silchar",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-18",
-   "end": "2026-12-30",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Teaching, curriculum and NEP"
-  },
-  {
-   "title": "Financial Analytics for Entrepreneurship: AI-Driven Insights and Strategic Decision-Making",
-   "organiser": "Indian Institute of Technology Kharagpur, Kharagpur",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-18",
-   "end": "2026-12-30",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261216145928.pdf",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -180,20 +110,6 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "STP on AI-Enabled Quantitative and Qualitative Data Analysis in Social Science Research",
-   "organiser": "Iswar Saran PG College, University of Allahabad, Prayagraj",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-21",
-   "end": "2026-12-30",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261201134716.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
    "title": "Refresher Course in Emerging Paradigms in English Literary Studies and Theory",
    "organiser": "University of Allahabad",
    "type": "Refresher Course",
@@ -206,20 +122,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Languages, literature and arts"
-  },
-  {
-   "title": "Accreditation and Ranking",
-   "organiser": "Coimbatore Institute of Technology, Coimbatore",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2026-12-24",
-   "end": "2026-12-30",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Leadership and administration"
   },
   {
    "title": "Traditional Indian Music and Holistic Healing: A Psychological Perspective",
@@ -416,20 +318,6 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "Multidisciplinary and general"
-  },
-  {
-   "title": "Interdisciplinary Life Sciences",
-   "organiser": "Central University of Haryana",
-   "type": "Refresher Course",
-   "mode": "Physical",
-   "start": "2027-01-04",
-   "end": "2027-01-16",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261126134735.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Sciences and engineering"
   },
   {
    "title": "Artificial Intelligence and Higher Education",
@@ -3106,10 +2994,10 @@
    "theme": "Sciences and engineering"
   },
   {
-   "title": "Online Short Term Programme on Leadership Development",
+   "title": "Residential Short Term Programme on Leadership Development",
    "organiser": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
    "type": "Short Term Programme / FDP",
-   "mode": "Online",
+   "mode": "Physical",
    "start": "2027-02-08",
    "end": "2027-02-13",
    "brochure": "",
@@ -3694,10 +3582,10 @@
    "theme": "Sciences and engineering"
   },
   {
-   "title": "Online Short Term Programme on Cyber Security",
+   "title": "Residential Short Term Programme on Cyber Security",
    "organiser": "Rashtrasant Tukadoji Maharaj Nagpur University, Nagpur",
    "type": "Short Term Programme / FDP",
-   "mode": "Online",
+   "mode": "Physical",
    "start": "2027-02-22",
    "end": "2027-02-27",
    "brochure": "",
