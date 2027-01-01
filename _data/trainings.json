@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "NITTTR Chandigarh": {
    "ok": true,
-   "count": 54
+   "count": 33
   }
  },
  "programmes": [
@@ -54,34 +54,6 @@
    "theme": "New teacher induction"
   },
   {
-   "title": "Multidisciplinary Dimensions of Sanskrit: Knowledge, Research and Contemporary Applications",
-   "organiser": "National Sanskrit University , Tirupati",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-15",
-   "end": "2026-12-31",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Indian Knowledge Systems"
-  },
-  {
-   "title": "ADVANCED RESEARCH METHODOLOGY(STATISTICAL MODELING DATA ANALYTICS AND QUALITY PUBLICATION",
-   "organiser": "Indian Institute of Technology Patna, Patna",
-   "type": "Refresher Course",
-   "mode": "Online",
-   "start": "2026-12-17",
-   "end": "2026-12-31",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "AI, data and digital"
-  },
-  {
    "title": "Research Methodology (Saturday only)",
    "organiser": "Indian Institute of Teacher Education (IITE), Gandhinagar",
    "type": "Short Term Programme / FDP",
@@ -124,20 +96,6 @@
    "theme": "Languages, literature and arts"
   },
   {
-   "title": "Traditional Indian Music and Holistic Healing: A Psychological Perspective",
-   "organiser": "Indian Institute of Technology Kharagpur, Kharagpur",
-   "type": "Short Term Programme / FDP",
-   "mode": "Online",
-   "start": "2026-12-26",
-   "end": "2026-12-31",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20261225152628.pdf",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Social sciences, commerce and law"
-  },
-  {
    "title": "Refresher Course in Commerce and Management",
    "organiser": "Bangalore University",
    "type": "Refresher Course",
@@ -150,20 +108,6 @@
    "source": "UGC MMTTP portal",
    "running": true,
    "theme": "Social sciences, commerce and law"
-  },
-  {
-   "title": "Chemical, Metallurgical and Material Science",
-   "organiser": "Indian Institute of Technology (BHU), Varanasi",
-   "type": "Indian Knowledge Systems",
-   "mode": "Hybrid",
-   "start": "2026-12-28",
-   "end": "2026-12-31",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": true,
-   "theme": "Sciences and engineering"
   },
   {
    "title": "Quantum Computing and Communication: Hands-on Learning",
@@ -260,7 +204,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "New teacher induction"
   },
   {
@@ -274,7 +218,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "AI, data and digital"
   },
   {
