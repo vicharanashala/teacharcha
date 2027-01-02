@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "sources": {
   "UGC MMTTP portal": {
    "ok": true,
-   "count": 4362
+   "count": 4363
   },
   "NITTTR Chandigarh": {
    "ok": true,
@@ -232,7 +232,7 @@
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
-   "running": false,
+   "running": true,
    "theme": "Indian Knowledge Systems"
   },
   {
@@ -242,7 +242,7 @@
    "mode": "Online",
    "start": "2027-01-04",
    "end": "2027-01-09",
-   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20260406152539.pdf",
+   "brochure": "",
    "link": "https://mmc.ugc.ac.in/",
    "apply_note": "Apply on the UGC MMTTP portal",
    "source": "UGC MMTTP portal",
@@ -962,20 +962,6 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "New teacher induction"
-  },
-  {
-   "title": "One-Week Short Term Programme for Non-Teaching Staff",
-   "organiser": "Sri Guru Tegh Bahadur Khalsa College, New Delhi",
-   "type": "Short Term Programme / FDP",
-   "mode": "Physical",
-   "start": "2027-01-07",
-   "end": "2027-01-14",
-   "brochure": "",
-   "link": "https://mmc.ugc.ac.in/",
-   "apply_note": "Apply on the UGC MMTTP portal",
-   "source": "UGC MMTTP portal",
-   "running": false,
-   "theme": "Teaching, curriculum and NEP"
   },
   {
    "title": "Refresher Course in Tribal identity, existence and development in Bharat (Multidisciplinary)",
@@ -1774,6 +1760,20 @@
    "source": "UGC MMTTP portal",
    "running": false,
    "theme": "AI, data and digital"
+  },
+  {
+   "title": "One-Week Short Term Programme for Non-Teaching Staff",
+   "organiser": "Sri Guru Tegh Bahadur Khalsa College, New Delhi",
+   "type": "Short Term Programme / FDP",
+   "mode": "Physical",
+   "start": "2027-01-18",
+   "end": "2027-01-23",
+   "brochure": "",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "Teaching, curriculum and NEP"
   },
   {
    "title": "Emerging Trends in Indian Knowledge Systems under NEP 2020",
@@ -2630,6 +2630,20 @@
    "theme": "Multidisciplinary and general"
   },
   {
+   "title": "Faculty Induction Programme (Residential Mode)",
+   "organiser": "Maharaja Sayaji Rao University, Gujarat",
+   "type": "Faculty Induction Programme",
+   "mode": "Physical",
+   "start": "2027-02-02",
+   "end": "2027-03-01",
+   "brochure": "https://mmc.ugc.ac.in/Uploads/Course/Materials_20270101155821.pdf",
+   "link": "https://mmc.ugc.ac.in/",
+   "apply_note": "Apply on the UGC MMTTP portal",
+   "source": "UGC MMTTP portal",
+   "running": false,
+   "theme": "New teacher induction"
+  },
+  {
    "title": "28th Faculty Induction Programme (FIP)",
    "organiser": "Ranchi University",
    "type": "Faculty Induction Programme",
@@ -3092,7 +3106,7 @@
    "theme": "Research methods and writing"
   },
   {
-   "title": "Short Term Programme/Faculty Development",
+   "title": "Emerging Trends in Academia",
    "organiser": "Central University of Himachal Pradesh",
    "type": "Short Term Programme / FDP",
    "mode": "Online",
